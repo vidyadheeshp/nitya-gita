@@ -1,0 +1,61 @@
+{
+  "chapter": 1,
+  "name": { "sa": "अर्जुनविषादयोगः", "en": "Arjuna Vishada Yoga: Arjuna's despondency", "kn": "ಅರ್ಜುನವಿಷಾದಯೋಗ" },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "धृतराष्ट्र उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "धर्मक्षेत्रे कुरुक्षेत्रे",
+        "समवेता युयुत्सवः",
+        "मामकाः पाण्डवाश्चैव",
+        "किमकुर्वत सञ्जय"
+      ],
+      "intro": {
+        "en": "The Gita opens in the palace at Hastinapura. The blind king Dhritarashtra asks Sanjaya, who has been granted the sight to see the battlefield from afar. This is the only shloka Dhritarashtra speaks in the whole Gita.",
+        "kn": "ಗೀತೆಯು ಹಸ್ತಿನಾಪುರದ ಅರಮನೆಯಲ್ಲಿ ಆರಂಭವಾಗುತ್ತದೆ. ದೂರದಿಂದಲೇ ಯುದ್ಧಭೂಮಿಯನ್ನು ನೋಡುವ ದಿವ್ಯದೃಷ್ಟಿಯನ್ನು ಪಡೆದ ಸಂಜಯನನ್ನು ಕುರುಡನಾದ ರಾಜ ಧೃತರಾಷ್ಟ್ರನು ಪ್ರಶ್ನಿಸುತ್ತಾನೆ. ಇಡೀ ಗೀತೆಯಲ್ಲಿ ಧೃತರಾಷ್ಟ್ರನು ಹೇಳುವ ಶ್ಲೋಕ ಇದೊಂದೇ."
+      },
+      "padaccheda": "धृतराष्ट्रः उवाच । धर्मक्षेत्रे कुरुक्षेत्रे समवेताः युयुत्सवः मामकाः पाण्डवाः च एव किम् अकुर्वत सञ्जय",
+      "sandhi": [
+        { "joined": "धृतराष्ट्र उवाच", "split": "धृतराष्ट्रः + उवाच", "name": { "en": "visarga sandhi (visarga dropped)", "kn": "ವಿಸರ್ಗ ಸಂಧಿ (ವಿಸರ್ಗ ಲೋಪ)" } },
+        { "joined": "समवेता युयुत्सवः", "split": "समवेताः + युयुत्सवः", "name": { "en": "visarga sandhi (visarga dropped)", "kn": "ವಿಸರ್ಗ ಸಂಧಿ (ವಿಸರ್ಗ ಲೋಪ)" } },
+        { "joined": "पाण्डवाश्चैव", "split": "पाण्डवाः + च + एव", "name": { "en": "visarga becomes श्, then अ + ए gives ऐ (vriddhi)", "kn": "ವಿಸರ್ಗಕ್ಕೆ ಶ್ ಆದೇಶ, ನಂತರ ಅ + ಏ = ಐ (ವೃದ್ಧಿ ಸಂಧಿ)" } }
+      ],
+      "samasa": [
+        { "word": "धृतराष्ट्रः", "vigraha": "धृतं राष्ट्रं येन सः", "type": { "en": "bahuvrihi: he by whom the kingdom is held", "kn": "ಬಹುವ್ರೀಹಿ: ಯಾರಿಂದ ರಾಷ್ಟ್ರವು ಧರಿಸಲ್ಪಟ್ಟಿದೆಯೋ ಅವನು" } },
+        { "word": "धर्मक्षेत्रे", "vigraha": "धर्मस्य क्षेत्रम्, तस्मिन्", "type": { "en": "shashthi tatpurusha: in the field of dharma", "kn": "ಷಷ್ಠೀ ತತ್ಪುರುಷ: ಧರ್ಮದ ಕ್ಷೇತ್ರದಲ್ಲಿ" } },
+        { "word": "कुरुक्षेत्रे", "vigraha": "कुरूणां क्षेत्रम्, तस्मिन्", "type": { "en": "shashthi tatpurusha: in the field of the Kurus", "kn": "ಷಷ್ಠೀ ತತ್ಪುರುಷ: ಕುರುಗಳ ಕ್ಷೇತ್ರದಲ್ಲಿ" } }
+      ],
+      "anvaya": "सञ्जय ! धर्मक्षेत्रे कुरुक्षेत्रे युयुत्सवः समवेताः मामकाः पाण्डवाः च एव किम् अकुर्वत ?",
+      "words": [
+        { "sa": "धर्मक्षेत्रे", "en": "in the field of dharma", "kn": "ಧರ್ಮಕ್ಷೇತ್ರದಲ್ಲಿ" },
+        { "sa": "कुरुक्षेत्रे", "en": "in Kurukshetra", "kn": "ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ" },
+        { "sa": "समवेताः", "en": "assembled together", "kn": "ಒಟ್ಟಾಗಿ ಸೇರಿದ" },
+        { "sa": "युयुत्सवः", "en": "eager to fight", "kn": "ಯುದ್ಧ ಮಾಡಲು ಬಯಸುವ" },
+        { "sa": "मामकाः", "en": "my people (my sons)", "kn": "ನನ್ನವರು (ನನ್ನ ಮಕ್ಕಳು)" },
+        { "sa": "पाण्डवाः", "en": "the sons of Pandu", "kn": "ಪಾಂಡುವಿನ ಮಕ್ಕಳು" },
+        { "sa": "च", "en": "and", "kn": "ಮತ್ತು" },
+        { "sa": "एव", "en": "indeed (adds emphasis)", "kn": "ಕೂಡ (ಒತ್ತು ನೀಡುವ ಪದ)" },
+        { "sa": "किम्", "en": "what", "kn": "ಏನು" },
+        { "sa": "अकुर्वत", "en": "did they do (√कृ, past tense, plural)", "kn": "ಮಾಡಿದರು (√ಕೃ, ಭೂತಕಾಲ, ಬಹುವಚನ)" },
+        { "sa": "सञ्जय", "en": "O Sanjaya", "kn": "ಎಲೈ ಸಂಜಯನೇ" }
+      ],
+      "meaning": {
+        "en": "Dhritarashtra said: O Sanjaya, gathered on the field of dharma, at Kurukshetra, eager to fight, what did my sons and the sons of Pandu do?",
+        "kn": "ಧೃತರಾಷ್ಟ್ರನು ಕೇಳಿದನು: ಎಲೈ ಸಂಜಯನೇ, ಧರ್ಮಕ್ಷೇತ್ರವಾದ ಕುರುಕ್ಷೇತ್ರದಲ್ಲಿ ಯುದ್ಧ ಮಾಡುವ ಬಯಕೆಯಿಂದ ಸೇರಿದ ನನ್ನ ಮಕ್ಕಳು ಮತ್ತು ಪಾಂಡುವಿನ ಮಕ್ಕಳು ಏನು ಮಾಡಿದರು?"
+      },
+      "thought": {
+        "en": "The king says \"mine\" (मामकाः) and sets the sons of Pandu apart, though they are his own brother's children. Notice today where you draw the line between \"mine\" and \"theirs\".",
+        "kn": "ಪಾಂಡವರು ತನ್ನ ತಮ್ಮನ ಮಕ್ಕಳೇ ಆದರೂ ರಾಜನು \"ನನ್ನವರು\" (मामकाः) ಎಂದು ಅವರನ್ನು ಬೇರೆ ಮಾಡಿ ಮಾತನಾಡುತ್ತಾನೆ. \"ನನ್ನವರು\" ಮತ್ತು \"ಬೇರೆಯವರು\" ಎಂಬ ಗೆರೆಯನ್ನು ನೀವು ಎಲ್ಲಿ ಎಳೆಯುತ್ತೀರಿ ಎಂದು ಇಂದು ಗಮನಿಸಿ."
+      },
+      "tips": [
+        { "sa": "क्षे", "en": "क् + ष, one tight sound with the tongue curled back for ष. Not \"che\" or \"kse\".", "kn": "ಕ್ + ಷ ಸೇರಿದ ಒಂದೇ ಧ್ವನಿ; ಷ ಹೇಳುವಾಗ ನಾಲಿಗೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಮಡಚಿ." },
+        { "sa": "ष्ट्र", "en": "In धृतराष्ट्र both ष् and ट् are made with the tongue curled back.", "kn": "धृतराष्ट्र ಪದದಲ್ಲಿ ಷ್ ಮತ್ತು ಟ್ ಎರಡನ್ನೂ ನಾಲಿಗೆ ಮಡಚಿ ಉಚ್ಚರಿಸಿ." },
+        { "sa": "युयुत्सवः", "en": "End with a soft breath that echoes the last vowel, close to \"vaha\" with a very light final a.", "kn": "ಕೊನೆಯ ವಿಸರ್ಗವನ್ನು ಹಗುರವಾದ \"ಹ\" ಉಸಿರಿನೊಂದಿಗೆ ಮುಗಿಸಿ." },
+        { "sa": "ञ्ज", "en": "In सञ्जय the nasal is made where ज is made, not with the tip of the tongue.", "kn": "सञ्जय ಪದದಲ್ಲಿ ಅನುನಾಸಿಕವನ್ನು ಜ ಹುಟ್ಟುವ ಸ್ಥಾನದಲ್ಲೇ ಉಚ್ಚರಿಸಿ." }
+      ]
+    }
+  ]
+}

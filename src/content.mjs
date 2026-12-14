@@ -1,0 +1,40 @@
+// Loads every chapter file and gives each verse its day number and unlock time.
+import { readFileSync, readdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+export const config = JSON.parse(readFileSync(join(ROOT, 'config.json'), 'utf8'));
+
+const DAY = 86_400_000;
+const IST = 5.5 * 3_600_000;
+
+export function loadVerses() {
+  const dir = join(ROOT, 'content');
+  const files = readdirSync(dir).filter((f) => /^chapter-\d\d\.json$/.test(f)).sort();
+  const verses = [];
+  for (const f of files) {
+    const ch = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    for (const v of ch.verses) {
+      const day = verses.length + 1;
+      // Days are positions in this list, so a gap would silently shift every later date.
+      const prev = verses.at(-1);
+      const expected = prev && prev.chapter === ch.chapter ? prev.verse + 1 : 1;
+      if (v.verse !== expected) throw new Error(`${f}: expected verse ${expected}, found ${v.verse}`);
+      if (v.padas?.length !== 4 && v.chandas === 'anushtubh') throw new Error(`${f} verse ${v.verse}: need 4 padas`);
+      const date = new Date(Date.parse(config.launchDate) + (day - 1) * DAY).toISOString().slice(0, 10);
+      const unlockAt = Date.parse(date) + config.unlockHourIST * 3_600_000 - IST;
+      const id = `${ch.chapter}-${v.verse}`;
+      verses.push({ ...v, chapter: ch.chapter, chapterName: ch.name, day, date, unlockAt, id });
+    }
+  }
+  return verses;
+}
+
+/** Today's date in India, as YYYY-MM-DD. */
+export const todayIST = (now = Date.now()) => new Date(now + IST).toISOString().slice(0, 10);
+
+export const addDays = (iso, n) => new Date(Date.parse(iso) + n * DAY).toISOString().slice(0, 10);
+
+export const devDigits = (n) => String(n).replace(/\d/g, (d) => '०१२३४५६७८९'[d]);
+export const verseNumber = (v) => `${devDigits(v.chapter)}.${devDigits(v.verse)}`;
