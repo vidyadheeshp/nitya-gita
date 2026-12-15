@@ -4,7 +4,7 @@
   "verses": [
     {
       "verse": 1,
-      "reviewed": false,
+      "reviewed": true,
       "speaker": "धृतराष्ट्र उवाच",
       "chandas": "anushtubh",
       "padas": [
