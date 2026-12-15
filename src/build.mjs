@@ -91,7 +91,11 @@ function practice(v) {
 <h2>${both('Listen and repeat', 'ಕೇಳಿ, ಪುನರಾವರ್ತಿಸಿ')}</h2>
 ${full ? `<div class="controls">${uvaca}${full}
   <label><input type="checkbox" id="slow"> ${both('Slow', 'ನಿಧಾನ')}</label>
-</div>` : `<p class="hint">${both('Audio for this shloka is not ready yet.', 'ಈ ಶ್ಲೋಕದ ಧ್ವನಿ ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ.')}</p>`}
+</div>` : `<div class="listen">
+  <p>${both('Hear this shloka chanted: copy it, open Vāgbodhinī, paste it there and press the chant button.', 'ಈ ಶ್ಲೋಕದ ಪಠಣ ಕೇಳಲು: ಶ್ಲೋಕ ನಕಲಿಸಿ, Vāgbodhinī ತೆರೆದು ಅಲ್ಲಿ ಅಂಟಿಸಿ, ಪಠಣ ಗುಂಡಿ ಒತ್ತಿ.')}</p>
+  <div class="controls"><button data-copy="${esc(v.padas.slice(0, 2).join(' ') + ' ।\n' + v.padas.slice(2).join(' ') + ' ॥')}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
+  <a class="button" href="https://vagbodhini.prathosh.in/" target="_blank" rel="noopener">${both('Open Vāgbodhinī', 'Vāgbodhinī ತೆರೆಯಿರಿ')} ↗</a></div>
+</div>`}
 <ol class="padas">
 ${rows}
 </ol>

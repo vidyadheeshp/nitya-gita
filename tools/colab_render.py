@@ -8,6 +8,7 @@
     !git clone -q --depth 1 https://github.com/NVIDIA/BigVGAN
     !grep -vE "^(spaces)?$|^#" vagdhenu/demo/requirements.txt > req.txt
     !pip install -q -r req.txt lameenc
+    !pip uninstall -y -q torchvision   # Colab's copy no longer matches the pinned torch and breaks transformers
     !python colab_render.py
     !zip -qr audio.zip public
     from google.colab import files; files.download("audio.zip")
@@ -16,8 +17,12 @@
 """
 import io
 import json
+import os
 import sys
 import wave
+
+# Colab ships TensorFlow and JAX built for numpy 2, but this stack pins numpy 1.26. Keep transformers off them.
+os.environ.update(USE_TF="0", USE_JAX="0", USE_TORCH="1")
 from pathlib import Path
 
 import numpy as np

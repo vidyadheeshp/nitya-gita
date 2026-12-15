@@ -42,3 +42,5 @@ th { width: 38%; }
 .archive li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding: .5rem 0; flex-wrap: wrap; }
 footer { margin-top: 3rem; padding-bottom: 2rem; }
 audio { max-width: 100%; }
+.listen { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: .75rem 1rem; }
+.listen p { margin: 0; }
