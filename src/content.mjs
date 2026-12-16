@@ -25,7 +25,10 @@ export function loadVerses() {
       const date = new Date(Date.parse(config.launchDate) + (day - 1) * DAY).toISOString().slice(0, 10);
       const unlockAt = Date.parse(date) + config.unlockHourIST * 3_600_000 - IST;
       const id = `${ch.chapter}-${v.verse}`;
-      verses.push({ ...v, chapter: ch.chapter, chapterName: ch.name, day, date, unlockAt, id });
+      // A trailing hyphen on a pāda means the word continues into the next pāda: join the two without a space.
+      const join = (a, b) => (a.endsWith('-') ? a.slice(0, -1) + b : `${a} ${b}`);
+      const lines = [join(v.padas[0], v.padas[1]), join(v.padas[2], v.padas[3])];
+      verses.push({ ...v, lines, chapter: ch.chapter, chapterName: ch.name, day, date, unlockAt, id });
     }
   }
   return verses;

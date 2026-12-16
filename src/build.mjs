@@ -59,12 +59,12 @@ ${body}
 
 function shlokaBlock(v) {
   const num = verseNumber(v);
-  const lines = (f) => `<p>${esc(f(v.padas[0]))} ${esc(f(v.padas[1]))} ।<br>${esc(f(v.padas[2]))} ${esc(f(v.padas[3]))} ॥ ${num} ॥</p>`;
+  const lines = (f) => `<p>${esc(f(v.lines[0]))} ।<br>${esc(f(v.lines[1]))} ॥ ${num} ॥</p>`;
   const speaker = (f) => (v.speaker ? `<p class="speaker">${esc(f(v.speaker))}</p>` : '');
   return `<div class="shloka">
   <div data-script="sa" lang="sa">${speaker((s) => s)}${lines((s) => s)}</div>
   <div data-script="kn" lang="sa-Knda">${speaker(toKannada)}${lines(toKannada)}</div>
-  <p class="iast" lang="sa-Latn">${esc(toIAST(v.padas[0]))} ${esc(toIAST(v.padas[1]))} |<br>${esc(toIAST(v.padas[2]))} ${esc(toIAST(v.padas[3]))} ||</p>
+  <p class="iast" lang="sa-Latn">${esc(toIAST(v.lines[0]))} |<br>${esc(toIAST(v.lines[1]))} ||</p>
   <div class="toggle small" role="group" aria-label="Shloka script">
     <button data-set-script="sa">देवनागरी</button><button data-set-script="kn">ಕನ್ನಡ ಲಿಪಿ</button>
   </div>
@@ -93,7 +93,7 @@ ${full ? `<div class="controls">${uvaca}${full}
   <label><input type="checkbox" id="slow"> ${both('Slow', 'ನಿಧಾನ')}</label>
 </div>` : `<div class="listen">
   <p>${both('Hear this shloka chanted: copy it, open Vāgbodhinī, paste it there and press the chant button.', 'ಈ ಶ್ಲೋಕದ ಪಠಣ ಕೇಳಲು: ಶ್ಲೋಕ ನಕಲಿಸಿ, Vāgbodhinī ತೆರೆದು ಅಲ್ಲಿ ಅಂಟಿಸಿ, ಪಠಣ ಗುಂಡಿ ಒತ್ತಿ.')}</p>
-  <div class="controls"><button data-copy="${esc(v.padas.slice(0, 2).join(' ') + ' ।\n' + v.padas.slice(2).join(' ') + ' ॥')}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
+  <div class="controls"><button data-copy="${esc(`${v.lines[0]} ।\n${v.lines[1]} ॥`)}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
   <a class="button" href="https://vagbodhini.prathosh.in/" target="_blank" rel="noopener">${both('Open Vāgbodhinī', 'Vāgbodhinī ತೆರೆಯಿರಿ')} ↗</a></div>
 </div>`}
 <ol class="padas">
@@ -108,7 +108,7 @@ ${v.tips.map((t) => `<li><b>${sa(t.sa)}</b> ${both(t.en, t.kn)}</li>`).join('\n'
   <audio id="mine" controls hidden></audio>
 </div>
 <p class="hint">${both('Your recording stays on this device. It is not uploaded.', 'ನಿಮ್ಮ ಧ್ವನಿಮುದ್ರಣ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ; ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.')}</p>
-<p class="hint"><button class="link" data-copy="${esc(v.padas.slice(0, 2).join(' ') + ' ।\n' + v.padas.slice(2).join(' ') + ' ॥')}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
+<p class="hint"><button class="link" data-copy="${esc(`${v.lines[0]} ।\n${v.lines[1]} ॥`)}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
  ${both('and get syllable-by-syllable feedback on', 'ಮತ್ತು ಅಕ್ಷರವಾರು ಪ್ರತಿಕ್ರಿಯೆ ಪಡೆಯಿರಿ:')} <a href="https://prathosh.in/vagbodhini/" target="_blank" rel="noopener">Vāgbodhinī</a>.
  ${both('That is a separate site which stores recordings you consent to share.', 'ಅದು ಬೇರೆ ಜಾಲತಾಣ; ನೀವು ಒಪ್ಪಿದ ಧ್ವನಿಮುದ್ರಣಗಳನ್ನು ಅದು ಸಂಗ್ರಹಿಸುತ್ತದೆ.')}</p>
 </section>`;
@@ -162,7 +162,7 @@ ${v.words.map((w) => `<tr><th lang="sa">${esc(w.sa)}</th><td>${both(w.en, w.kn)}
 
 function homePage() {
   const items = [...verses].reverse().map((v) =>
-    `<li data-at="${preview ? 0 : v.unlockAt}"><a href="d/${v.id}/"><b>${v.chapter}.${v.verse}</b> <span lang="sa">${esc(v.padas[0])}</span></a><small>${longDate(v.date)}</small></li>`).join('\n');
+    `<li data-at="${preview ? 0 : v.unlockAt}"><a href="d/${v.id}/"><b>${v.chapter}.${v.verse}</b> <span lang="sa">${esc(v.lines[0])}</span></a><small>${longDate(v.date)}</small></li>`).join('\n');
   return page({
     title: `${config.title}: one shloka a day`,
     description: 'One Bhagavad Gita shloka each day: listen, understand and practise. No login.',

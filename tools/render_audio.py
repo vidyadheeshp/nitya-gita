@@ -52,11 +52,13 @@ def to_mp3(wav_bytes):
 
 def parts(v):
     p = v["padas"]
+    join = lambda a, b: a[:-1] + b if a.endswith("-") else f"{a} {b}"  # a trailing hyphen continues the word
+    p_clean = [x.replace("-", "") for x in p]
     if v.get("speaker"):
         yield "speaker", v["speaker"], "gadya"
     meter = METERS.get(v["chandas"], "__auto__")
-    yield "full", f"{p[0]} {p[1]} ।\n{p[2]} {p[3]} ॥", meter
-    for i, pada in enumerate(p, 1):
+    yield "full", f"{join(p[0], p[1])} ।\n{join(p[2], p[3])} ॥", meter
+    for i, pada in enumerate(p_clean, 1):
         yield f"p{i}", pada, meter
 
 

@@ -32,7 +32,7 @@ body{background:#f1f2fa;color:#1b1f3b;font-family:'Noto Serif Devanagari','Noto 
 </style><div class="frame">
 <div class="title">${config.titleSa}</div>
 <div><div class="num">${verseNumber(v)}</div><div class="label">अध्यायः ${devDigits(v.chapter)} · श्लोकः ${devDigits(v.verse)}<br>Chapter ${v.chapter} · Shloka ${v.verse}</div></div>
-<div class="shloka">${v.padas[0]} ${v.padas[1]} ।<br>${v.padas[2]} ${v.padas[3]} ॥</div>
+<div class="shloka">${v.lines[0]} ।<br>${v.lines[1]} ॥</div>
 <div class="foot">Day ${v.day} · Read, listen and practise in 5–10 minutes</div>
 </div>`;
 }

@@ -7,9 +7,10 @@
     !git clone -q --depth 1 https://github.com/prathoshap/vagdhenu
     !git clone -q --depth 1 https://github.com/NVIDIA/BigVGAN
     !grep -vE "^(spaces)?$|^#" vagdhenu/demo/requirements.txt > req.txt
-    !pip install -q -r req.txt lameenc
-    !pip uninstall -y -q torchvision   # Colab's copy no longer matches the pinned torch and breaks transformers
-    !python colab_render.py
+    !pip install -q uv
+    !uv venv --python 3.10 /content/venv   # clean env: Colab's preinstalled TensorFlow/JAX/numpy 2 clash with the pins
+    !uv pip install -q --python /content/venv/bin/python -r req.txt lameenc matplotlib pyyaml tqdm "pyarrow<21"
+    !/content/venv/bin/python colab_render.py
     !zip -qr audio.zip public
     from google.colab import files; files.download("audio.zip")
 
@@ -23,6 +24,7 @@ import wave
 
 # Colab ships TensorFlow and JAX built for numpy 2, but this stack pins numpy 1.26. Keep transformers off them.
 os.environ.update(USE_TF="0", USE_JAX="0", USE_TORCH="1")
+os.environ["MPLBACKEND"] = "agg"  # Colab sets a notebook-only backend that BigVGAN's matplotlib import rejects
 from pathlib import Path
 
 import numpy as np
@@ -58,6 +60,9 @@ def main():
         chapter = json.loads(path.read_text(encoding="utf-8"))
         for v in chapter["verses"]:
             folder = Path("public/audio") / f"{chapter['chapter']}-{v['verse']}"
+            done = Path("nitya-gita") / folder  # clips already pushed to the repository
+            if (done / "full.mp3").exists():
+                continue
             folder.mkdir(parents=True, exist_ok=True)
             # One meter per verse, judged on the whole shloka; a single pada is too short to judge.
             meter = v["chandas"] if v["chandas"] == "anushtubh" else detect_meter_key(" ।\n".join(v["padas"]))

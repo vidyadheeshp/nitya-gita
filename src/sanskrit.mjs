@@ -36,6 +36,7 @@ export function toKannada(text) {
 
 /** Syllables of one pada as [{ text, guru }]. Spaces are kept on the syllable that follows. */
 export function syllables(pada) {
+  pada = pada.replace(/-/g, '');
   const out = [];
   let pending = ''; // consonants (and spaces) waiting for their vowel
   let cluster = 0;  // number of consonants waiting

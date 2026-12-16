@@ -3,7 +3,7 @@ import { config } from './content.mjs';
 
 export function messages(v) {
   const url = `${config.siteUrl}d/${v.id}/`;
-  const shloka = `${v.padas[0]} ${v.padas[1]} ।\n${v.padas[2]} ${v.padas[3]} ॥`;
+  const shloka = `${v.lines[0]} ।\n${v.lines[1]} ॥`;
   const whatsapp = [
     `🪔 *${config.titleSa}* | Day ${v.day}`,
     `*ಅಧ್ಯಾಯ ${v.chapter}, ಶ್ಲೋಕ ${v.verse}* · Chapter ${v.chapter}, Shloka ${v.verse}`,
