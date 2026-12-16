@@ -27,7 +27,7 @@ const list = document.querySelectorAll('.archive li');
 if (list.length) {
   for (const li of list) if (Number(li.dataset.at) > Date.now()) li.remove();
   const newest = document.querySelector('.archive li a');
-  if (newest) {
+  if (newest && document.getElementById('today')) {
     const today = document.getElementById('today');
     today.href = newest.href;
     today.hidden = false;

@@ -29,6 +29,8 @@ jobs:
       - name: Fonts for the share cards
         run: sudo apt-get update && sudo apt-get install -y fonts-noto-core
       - run: node src/build.mjs
+      # Drafts for the reviewer, at /review/. Unlisted, not secret.
+      - run: node src/build.mjs --review --no-cards
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

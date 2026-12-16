@@ -12,6 +12,11 @@ Static site on GitHub Pages. No login, no installation. Day 1 is shloka 1.1 on 2
 
 **A verse that is not marked reviewed is left out of the public site, even on its day.**
 
+## Review online
+
+Every push also publishes all drafts at `<siteUrl>review/`. Send that link to the reviewer; each page has
+WhatsApp buttons for feedback. The address is unlisted, not secret.
+
 ## Commands
 
 | Command | What it does |

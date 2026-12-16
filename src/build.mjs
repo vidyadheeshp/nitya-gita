@@ -1,6 +1,7 @@
 // Static site generator. No npm packages needed.
 //   node src/build.mjs             public site in dist/ (reviewed verses up to a few days ahead)
-//   node src/build.mjs --preview   everything, drafts included, in dist-preview/ for review
+//   node src/build.mjs --preview   everything, drafts included, in dist-preview/ to check on this computer
+//   node src/build.mjs --review    the same, as dist/review/ for a reviewer to open online (run after the public build)
 import { mkdirSync, writeFileSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, config, loadVerses, todayIST, addDays, verseNumber } from './content.mjs';
@@ -8,8 +9,9 @@ import { toIAST, toKannada, syllables } from './sanskrit.mjs';
 import { messages } from './messages.mjs';
 import { drawCards } from './cards.mjs';
 
-const preview = process.argv.includes('--preview');
-const out = join(ROOT, preview ? 'dist-preview' : 'dist');
+const review = process.argv.includes('--review');
+const preview = review || process.argv.includes('--preview');
+const out = join(ROOT, review ? 'dist/review' : preview ? 'dist-preview' : 'dist');
 const horizon = addDays(todayIST() < config.launchDate ? config.launchDate : todayIST(), config.daysAhead);
 const all = loadVerses();
 const verses = preview ? all : all.filter((v) => v.reviewed && v.date <= horizon);
@@ -26,6 +28,7 @@ function page({ title, root, body, description, image, url, unlockAt }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+${review ? '<meta name="robots" content="noindex">' : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta property="og:title" content="${esc(title)}">
@@ -38,7 +41,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitt
 <script src="${root}app.js" defer></script>
 </head>
 <body>
-${preview ? '<p class="draft">Preview build: drafts are visible and nothing is locked.</p>' : ''}
+${preview ? `<p class="draft">${review ? 'Review copy, not for sharing: drafts are visible.' : 'Preview build: drafts are visible and nothing is locked.'}</p>` : ''}
 <header>
   <a class="brand" href="${root}"><span lang="sa">${config.titleSa}</span></a>
   <div class="toggle" role="group" aria-label="Meaning language">
@@ -114,6 +117,15 @@ ${v.tips.map((t) => `<li><b>${sa(t.sa)}</b> ${both(t.en, t.kn)}</li>`).join('\n'
 </section>`;
 }
 
+// Reviewer feedback goes by WhatsApp; the sender picks the contact, so no phone number is stored here.
+function feedback(v) {
+  const send = (label, message) => `<a class="button" href="https://wa.me/?text=${encodeURIComponent(`Nitya Gita ${v.chapter}.${v.verse}: ${message}`)}" target="_blank" rel="noopener">${label}</a>`;
+  return `<section>
+<h2>Reviewer: is this shloka right?</h2>
+<div class="controls">${send('Looks right ✓', 'checked, it is right.')} ${send('Send a correction', 'correction needed in (section and language):\n')}</div>
+</section>`;
+}
+
 function versePage(v) {
   const card = `${config.siteUrl}cards/${v.id}-wide.png`;
   const body = `${!v.reviewed ? '<p class="draft">Draft: not yet reviewed.</p>' : ''}
@@ -148,6 +160,7 @@ ${v.words.map((w) => `<tr><th lang="sa">${esc(w.sa)}</th><td>${both(w.en, w.kn)}
 <h2>${both('Carry this with you today', 'ಇಂದಿನ ಚಿಂತನೆ')}</h2>
 <p class="thought">${both(v.thought.en, v.thought.kn)}</p>
 </section>
+${preview ? feedback(v) : ''}
 </article>`;
   return page({
     title: `Bhagavad Gita ${v.chapter}.${v.verse} · ${config.title}`,
@@ -161,8 +174,9 @@ ${v.words.map((w) => `<tr><th lang="sa">${esc(w.sa)}</th><td>${both(w.en, w.kn)}
 }
 
 function homePage() {
-  const items = [...verses].reverse().map((v) =>
-    `<li data-at="${preview ? 0 : v.unlockAt}"><a href="d/${v.id}/"><b>${v.chapter}.${v.verse}</b> <span lang="sa">${esc(v.lines[0])}</span></a><small>${longDate(v.date)}</small></li>`).join('\n');
+  // Reviewers read in order; visitors see the newest first.
+  const items = (review ? verses : [...verses].reverse()).map((v) =>
+    `<li data-at="${preview ? 0 : v.unlockAt}"><a href="d/${v.id}/"><b>${v.chapter}.${v.verse}</b> <span lang="sa">${esc(v.lines[0])}</span></a><small>${longDate(v.date)}${review ? (v.reviewed ? ' · ✓ approved' : ' · to review') : ''}</small></li>`).join('\n');
   return page({
     title: `${config.title}: one shloka a day`,
     description: 'One Bhagavad Gita shloka each day: listen, understand and practise. No login.',
@@ -171,8 +185,8 @@ function homePage() {
     root: '',
     body: `<h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
 <p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
-<p><a id="today" class="button" hidden href="#">${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
-<p id="soon">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p>
+${review ? '<p>Open each shloka marked "to review", read it in English and in ಕನ್ನಡ, then use the buttons at the bottom of the page.</p>' : `<p><a id="today" class="button" hidden href="#">${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
+<p id="soon">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p>`}
 <ul class="archive">
 ${items}
 </ul>`,
