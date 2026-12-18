@@ -112,6 +112,11 @@ if (rec) {
 
 for (const b of document.querySelectorAll('[data-copy]')) {
   b.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copy); b.classList.add('on'); } catch { prompt('Copy the shloka', b.dataset.copy); }
+    try {
+      await navigator.clipboard.writeText(b.dataset.copy);
+      b.classList.add('on');
+      const note = b.parentElement.querySelector('.copied');
+      if (note) { note.hidden = false; setTimeout(() => { note.hidden = true; }, 4000); }
+    } catch { prompt('Copy the shloka', b.dataset.copy); }
   });
 }

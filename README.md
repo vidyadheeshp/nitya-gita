@@ -13,7 +13,12 @@ Weekly routine:
 
 1. Send the reviewer the review link (`<siteUrl>review/`); he checks the next week of verses.
 2. `node tools/approve.mjs 1.8-1.14` marks what he approved (`--list` shows progress, `--undo` takes one back).
-3. Commit and push. Render audio for the approved verses (see `tools/colab_render.py`) and push that too.
+3. Commit and push. That is all: no audio files are stored.
+
+**Chant audio.** Each shloka page gives four steps: copy the shloka, open [Vāgbodhinī](https://vagbodhini.prathosh.in/),
+paste it, press "Prepare & generate", then "▶ reference". It cannot be filled in by a link, so the reader pastes it.
+This keeps the repository small and uses the author's own tool. Shloka 1.1 still has its own audio in `public/audio/`
+(`tools/colab_render.py` can make more, but it is optional).
 
 The Sanskrit text comes from the open dataset at github.com/gita/gita (Unlicense), corrected for typing glitches by
 `tools/import_text.mjs`. The meanings were drafted by Claude and are **not yet checked by a scholar**.

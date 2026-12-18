@@ -54,7 +54,7 @@ ${preview ? `<p class="draft">${review ? 'Review copy, not for sharing: drafts a
 ${body}
 </main>
 <footer>
-  <p>Chant audio is synthesised with <a href="https://github.com/prathoshap/vagdhenu">Vāgdhenu</a> by Prof. Prathosh A P, IISc Bengaluru.</p>
+  <p>The chant is made by <a href="https://prathosh.in/vagbodhini/">Vāgbodhinī</a> and <a href="https://github.com/prathoshap/vagdhenu">Vāgdhenu</a>, by Prof. Prathosh A P, IISc Bengaluru.</p>
   <p>© ${esc(config.author)} · No login, no tracking.</p>
 </footer>
 </body>
@@ -93,26 +93,31 @@ function practice(v) {
   const uvaca = v.speaker ? player(v, 'speaker', esc(v.speaker)) : '';
   const full = player(v, 'full', both('Whole shloka', 'ಪೂರ್ಣ ಶ್ಲೋಕ'));
   const copy = esc(`${v.lines[0]} ।\n${v.lines[1]} ॥`);
+  const plain = `${v.lines[0]} ।\n${v.lines[1]} ॥`;
+  const open = `https://vagbodhini.prathosh.in/#text=${encodeURIComponent(plain)}`; // ignored today; ready if Vāgbodhinī reads it
+  const steps = `<ol class="steps">
+  <li><span>${both('Tap this button. It copies the shloka for you and opens Vāgbodhinī in a new tab.', 'ಈ ಗುಂಡಿ ಒತ್ತಿ. ಇದು ಶ್ಲೋಕವನ್ನು ತಾನಾಗಿ ನಕಲಿಸಿ Vāgbodhinī ಅನ್ನು ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ.')}</span>
+    <a class="button" data-copy="${copy}" href="${esc(open)}" target="_blank" rel="noopener">${both('Copy and open Vāgbodhinī', 'ನಕಲಿಸಿ, Vāgbodhinī ತೆರೆಯಿರಿ')} ↗</a> <span class="copied" hidden>${both('✓ Copied', '✓ ನಕಲಿಸಲಾಗಿದೆ')}</span></li>
+  <li><span>${both('In the new tab, tap the large box and paste. On a phone: press and hold inside the box, then choose Paste. On a computer: press Ctrl+V (Mac: ⌘V).', 'ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ದೊಡ್ಡ ಪೆಟ್ಟಿಗೆಯನ್ನು ಒತ್ತಿ ಅಂಟಿಸಿ. ಫೋನ್‌ನಲ್ಲಿ: ಪೆಟ್ಟಿಗೆಯೊಳಗೆ ಒತ್ತಿ ಹಿಡಿದು “Paste” ಆಯ್ಕೆಮಾಡಿ. ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ: Ctrl+V (Mac: ⌘V) ಒತ್ತಿ.')}</span></li>
+  <li><span>${both('Press “Prepare & generate”.', '“Prepare & generate” ಒತ್ತಿ.')}</span></li>
+  <li><span>${both('Press “▶ reference” to hear the chant, then chant along with it.', '“▶ reference” ಒತ್ತಿ ಪಠಣ ಕೇಳಿ; ಅದರೊಂದಿಗೆ ನೀವೂ ಪಠಿಸಿ.')}</span></li>
+</ol>
+<p class="hint">${both('Nothing pasted? Tap the button again, or ', 'ಏನೂ ಅಂಟಿಕೊಳ್ಳಲಿಲ್ಲವೇ? ಗುಂಡಿಯನ್ನು ಮತ್ತೆ ಒತ್ತಿ, ಅಥವಾ ')}<button class="link" data-copy="${copy}">${both('copy the shloka again', 'ಶ್ಲೋಕವನ್ನು ಮತ್ತೆ ನಕಲಿಸಿ')}</button>. ${both('Use headphones in a quiet place, and keep the “Śloka (chant)” mode selected. Vāgbodhinī is a separate site; it stores recordings only if you agree to share them.', 'ಹೆಡ್‌ಫೋನ್ ಬಳಸಿ, ಶಾಂತ ಸ್ಥಳದಲ್ಲಿ; “Śloka (chant)” ಆಯ್ಕೆಯನ್ನು ಹಾಗೆಯೇ ಇಡಿ. Vāgbodhinī ಬೇರೆ ಜಾಲತಾಣ; ನೀವು ಒಪ್ಪಿದರೆ ಮಾತ್ರ ಅದು ಧ್ವನಿಮುದ್ರಣಗಳನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ.')}</p>`;
   return `<section>
-<h2>${both('Listen and repeat', 'ಕೇಳಿ, ಪುನರಾವರ್ತಿಸಿ')}</h2>
+<h2>${both('Listen and chant', 'ಕೇಳಿ, ಪಠಿಸಿ')}</h2>
 ${full ? `<div class="controls">${uvaca}${full}
   <label><input type="checkbox" id="slow"> ${both('Slow', 'ನಿಧಾನ')}</label>
-</div>
+</div>` : `<div class="listen">${steps}</div>`}
+<h3>${both('Say it a line at a time', 'ಒಂದೊಂದು ಪಾದವಾಗಿ ಹೇಳಿ')}</h3>
 <ol class="padas">
 ${rows}
 </ol>
-<div class="controls record">
+${full ? `<div class="controls record">
   <button id="rec">● ${both('Record yourself', 'ನಿಮ್ಮ ಧ್ವನಿ ಮುದ್ರಿಸಿ')}</button>
   <audio id="mine" controls hidden></audio>
 </div>
-<p class="hint">${both('Your recording stays on this device. It is not uploaded.', 'ನಿಮ್ಮ ಧ್ವನಿಮುದ್ರಣ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ; ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.')}</p>` : `<div class="listen">
-  <p>${both('Hear this shloka chanted: copy it, open Vāgbodhinī, paste it there and press the chant button.', 'ಈ ಶ್ಲೋಕದ ಪಠಣ ಕೇಳಲು: ಶ್ಲೋಕ ನಕಲಿಸಿ, Vāgbodhinī ತೆರೆದು ಅಲ್ಲಿ ಅಂಟಿಸಿ, ಪಠಣ ಗುಂಡಿ ಒತ್ತಿ.')}</p>
-  <div class="controls"><button data-copy="${copy}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
-  <a class="button" href="https://vagbodhini.prathosh.in/" target="_blank" rel="noopener">${both('Open Vāgbodhinī', 'Vāgbodhinī ತೆರೆಯಿರಿ')} ↗</a></div>
-</div>`}
-<p class="hint"><button class="link" data-copy="${copy}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
- ${both('and get syllable-by-syllable feedback on', 'ಮತ್ತು ಅಕ್ಷರವಾರು ಪ್ರತಿಕ್ರಿಯೆ ಪಡೆಯಿರಿ:')} <a href="https://prathosh.in/vagbodhini/" target="_blank" rel="noopener">Vāgbodhinī</a>.
- ${both('That is a separate site which stores recordings you consent to share.', 'ಅದು ಬೇರೆ ಜಾಲತಾಣ; ನೀವು ಒಪ್ಪಿದ ಧ್ವನಿಮುದ್ರಣಗಳನ್ನು ಅದು ಸಂಗ್ರಹಿಸುತ್ತದೆ.')}</p>
+<p class="hint">${both('Your recording stays on this device. It is not uploaded.', 'ನಿಮ್ಮ ಧ್ವನಿಮುದ್ರಣ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ; ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.')}</p>
+<p class="hint"><button class="link" data-copy="${copy}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button> ${both('and paste it into', 'ಮತ್ತು ಇಲ್ಲಿ ಅಂಟಿಸಿ:')} <a href="https://vagbodhini.prathosh.in/" target="_blank" rel="noopener">Vāgbodhinī</a> ${both('for syllable-by-syllable feedback on your chanting.', 'ನಿಮ್ಮ ಪಠಣಕ್ಕೆ ಅಕ್ಷರವಾರು ಪ್ರತಿಕ್ರಿಯೆ ಪಡೆಯಿರಿ.')}</p>` : ''}
 </section>`;
 }
 
