@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, config, loadVerses, todayIST, addDays, verseNumber } from './content.mjs';
-import { toIAST, toKannada, syllables } from './sanskrit.mjs';
+import { toIAST, toKannada } from './sanskrit.mjs';
 import { messages } from './messages.mjs';
 import { drawCards } from './cards.mjs';
 
@@ -35,6 +35,8 @@ ${review ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(url)}">
 ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
+<link rel="icon" type="image/svg+xml" href="${root}favicon.svg">
+<link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif+Kannada:wght@400;600&display=swap">
 <link rel="stylesheet" href="${root}style.css">
@@ -43,7 +45,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitt
 <body>
 ${preview ? `<p class="draft">${review ? 'Review copy, not for sharing: drafts are visible.' : 'Preview build: drafts are visible and nothing is locked.'}</p>` : ''}
 <header>
-  <a class="brand" href="${root}"><span lang="sa">${config.titleSa}</span></a>
+  <a class="brand" href="${root}"><img class="logo" src="${root}logo.svg" alt="" width="36" height="36"><span lang="sa">${config.titleSa}</span></a>
   <div class="toggle" role="group" aria-label="Meaning language">
     <button data-set-lang="en">English</button><button data-set-lang="kn">ಕನ್ನಡ</button>
   </div>
@@ -82,36 +84,33 @@ function player(v, part, label) {
 
 function practice(v) {
   const rows = v.padas.map((p, i) => {
-    const marks = (f) => syllables(p).map((s) => `<span class="${s.guru ? 'guru' : 'laghu'}">${esc(f(s.text))}</span>`).join('');
+    const text = (f) => esc(f(p.replace(/-/g, '')));
     return `<li>
-  <div class="pada"><span data-script="sa">${marks((s) => s)}</span><span data-script="kn">${marks(toKannada)}</span></div>
+  <div class="pada"><span data-script="sa" lang="sa">${text((s) => s)}</span><span data-script="kn" lang="sa-Knda">${text(toKannada)}</span></div>
   ${player(v, `p${i + 1}`, `${i + 1}`)}
 </li>`;
   }).join('\n');
   const uvaca = v.speaker ? player(v, 'speaker', esc(v.speaker)) : '';
   const full = player(v, 'full', both('Whole shloka', 'ಪೂರ್ಣ ಶ್ಲೋಕ'));
+  const copy = esc(`${v.lines[0]} ।\n${v.lines[1]} ॥`);
   return `<section>
 <h2>${both('Listen and repeat', 'ಕೇಳಿ, ಪುನರಾವರ್ತಿಸಿ')}</h2>
 ${full ? `<div class="controls">${uvaca}${full}
   <label><input type="checkbox" id="slow"> ${both('Slow', 'ನಿಧಾನ')}</label>
-</div>` : `<div class="listen">
-  <p>${both('Hear this shloka chanted: copy it, open Vāgbodhinī, paste it there and press the chant button.', 'ಈ ಶ್ಲೋಕದ ಪಠಣ ಕೇಳಲು: ಶ್ಲೋಕ ನಕಲಿಸಿ, Vāgbodhinī ತೆರೆದು ಅಲ್ಲಿ ಅಂಟಿಸಿ, ಪಠಣ ಗುಂಡಿ ಒತ್ತಿ.')}</p>
-  <div class="controls"><button data-copy="${esc(`${v.lines[0]} ।\n${v.lines[1]} ॥`)}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
-  <a class="button" href="https://vagbodhini.prathosh.in/" target="_blank" rel="noopener">${both('Open Vāgbodhinī', 'Vāgbodhinī ತೆರೆಯಿರಿ')} ↗</a></div>
-</div>`}
+</div>
 <ol class="padas">
 ${rows}
 </ol>
-<p class="hint">${both('Underlined syllables are long (guru): hold them for two beats.', 'ಅಡಿಗೆರೆ ಇರುವ ಅಕ್ಷರಗಳು ಗುರು: ಅವುಗಳನ್ನು ಎರಡು ಮಾತ್ರೆಗಳಷ್ಟು ಎಳೆಯಿರಿ.')}</p>
-<ul class="tips">
-${v.tips.map((t) => `<li><b>${sa(t.sa)}</b> ${both(t.en, t.kn)}</li>`).join('\n')}
-</ul>
 <div class="controls record">
   <button id="rec">● ${both('Record yourself', 'ನಿಮ್ಮ ಧ್ವನಿ ಮುದ್ರಿಸಿ')}</button>
   <audio id="mine" controls hidden></audio>
 </div>
-<p class="hint">${both('Your recording stays on this device. It is not uploaded.', 'ನಿಮ್ಮ ಧ್ವನಿಮುದ್ರಣ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ; ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.')}</p>
-<p class="hint"><button class="link" data-copy="${esc(`${v.lines[0]} ।\n${v.lines[1]} ॥`)}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
+<p class="hint">${both('Your recording stays on this device. It is not uploaded.', 'ನಿಮ್ಮ ಧ್ವನಿಮುದ್ರಣ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ; ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.')}</p>` : `<div class="listen">
+  <p>${both('Hear this shloka chanted: copy it, open Vāgbodhinī, paste it there and press the chant button.', 'ಈ ಶ್ಲೋಕದ ಪಠಣ ಕೇಳಲು: ಶ್ಲೋಕ ನಕಲಿಸಿ, Vāgbodhinī ತೆರೆದು ಅಲ್ಲಿ ಅಂಟಿಸಿ, ಪಠಣ ಗುಂಡಿ ಒತ್ತಿ.')}</p>
+  <div class="controls"><button data-copy="${copy}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
+  <a class="button" href="https://vagbodhini.prathosh.in/" target="_blank" rel="noopener">${both('Open Vāgbodhinī', 'Vāgbodhinī ತೆರೆಯಿರಿ')} ↗</a></div>
+</div>`}
+<p class="hint"><button class="link" data-copy="${copy}">${both('Copy the shloka', 'ಶ್ಲೋಕ ನಕಲಿಸಿ')}</button>
  ${both('and get syllable-by-syllable feedback on', 'ಮತ್ತು ಅಕ್ಷರವಾರು ಪ್ರತಿಕ್ರಿಯೆ ಪಡೆಯಿರಿ:')} <a href="https://prathosh.in/vagbodhini/" target="_blank" rel="noopener">Vāgbodhinī</a>.
  ${both('That is a separate site which stores recordings you consent to share.', 'ಅದು ಬೇರೆ ಜಾಲತಾಣ; ನೀವು ಒಪ್ಪಿದ ಧ್ವನಿಮುದ್ರಣಗಳನ್ನು ಅದು ಸಂಗ್ರಹಿಸುತ್ತದೆ.')}</p>
 </section>`;
@@ -122,7 +121,7 @@ function feedback(v) {
   const send = (label, message) => `<a class="button" href="https://wa.me/?text=${encodeURIComponent(`Nitya Gita ${v.chapter}.${v.verse}: ${message}`)}" target="_blank" rel="noopener">${label}</a>`;
   return `<section>
 <h2>Reviewer: is this shloka right?</h2>
-<div class="controls">${send('Looks right ✓', 'checked, it is right.')} ${send('Send a correction', 'correction needed in (section and language):\n')}</div>
+<div class="controls">${send('Looks right ✓', 'checked, it is right.')} ${send('Send a correction', 'correction needed in (text, English or Kannada meaning):\n')}</div>
 </section>`;
 }
 
@@ -133,33 +132,12 @@ function versePage(v) {
 <article>
 <p class="meta">${both(`Day ${v.day} · Chapter ${v.chapter}, Shloka ${v.verse}`, `ದಿನ ${v.day} · ಅಧ್ಯಾಯ ${v.chapter}, ಶ್ಲೋಕ ${v.verse}`)} · ${longDate(v.date)}</p>
 <h1>${sa(v.chapterName.sa)}</h1>
-<p>${both(v.intro.en, v.intro.kn)}</p>
 ${shlokaBlock(v)}
-${practice(v)}
 <section>
-<h2>${both('Padaccheda: the words, separated', 'ಪದಚ್ಛೇದ')}</h2>
-<p class="skt" lang="sa">${esc(v.padaccheda)}</p>
-<h3>${both('Sandhi', 'ಸಂಧಿ')}</h3>
-<dl>
-${v.sandhi.map((s) => `<dt lang="sa">${esc(s.joined)} = ${esc(s.split)}</dt><dd>${both(s.name.en, s.name.kn)}</dd>`).join('\n')}
-</dl>
-<h3>${both('Samasa vigraha: compounds explained', 'ಸಮಾಸ ವಿಗ್ರಹ')}</h3>
-<dl>
-${v.samasa.map((s) => `<dt lang="sa">${esc(s.word)} = ${esc(s.vigraha)}</dt><dd>${both(s.type.en, s.type.kn)}</dd>`).join('\n')}
-</dl>
-</section>
-<section>
-<h2>${both('Anvaya: the words in prose order', 'ಅನ್ವಯ')}</h2>
-<p class="skt" lang="sa">${esc(v.anvaya)}</p>
-<h2>${both('Word by word', 'ಪ್ರತಿಪದಾರ್ಥ')}</h2>
-<table>
-${v.words.map((w) => `<tr><th lang="sa">${esc(w.sa)}</th><td>${both(w.en, w.kn)}</td></tr>`).join('\n')}
-</table>
 <h2>${both('Meaning', 'ತಾತ್ಪರ್ಯ')}</h2>
-<p>${both(v.meaning.en, v.meaning.kn)}</p>
-<h2>${both('Carry this with you today', 'ಇಂದಿನ ಚಿಂತನೆ')}</h2>
-<p class="thought">${both(v.thought.en, v.thought.kn)}</p>
+<p class="meaning">${both(v.meaning.en, v.meaning.kn)}</p>
 </section>
+${practice(v)}
 ${preview ? feedback(v) : ''}
 </article>`;
   return page({
@@ -181,11 +159,11 @@ function homePage() {
     title: `${config.title}: one shloka a day`,
     description: 'One Bhagavad Gita shloka each day: listen, understand and practise. No login.',
     url: config.siteUrl,
-    image: verses.length ? `${config.siteUrl}cards/${verses[0].id}-wide.png` : '',
+    image: `${config.siteUrl}og-image.png`,
     root: '',
     body: `<h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
 <p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
-${review ? '<p>Open each shloka marked "to review", read it in English and in ಕನ್ನಡ, then use the buttons at the bottom of the page.</p>' : `<p><a id="today" class="button" hidden href="#">${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
+${review ? '<p>Open each shloka marked "to review", check the Sanskrit text and both meanings, then use the buttons at the bottom of the page.</p>' : `<p><a id="today" class="button" hidden href="#">${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
 <p id="soon">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p>`}
 <ul class="archive">
 ${items}

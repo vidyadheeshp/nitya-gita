@@ -1,6 +1,6 @@
 # Nitya Gita (नित्यगीता)
 
-One shloka of the Bhagavad Gita a day, with audio, padaccheda, vigraha, anvaya and meaning in English and Kannada.
+One shloka of the Bhagavad Gita a day: the text, its meaning in English and Kannada, and the chant (audio).
 Static site on GitHub Pages. No login, no installation. Day 1 is shloka 1.1 on 20 December 2026.
 
 ## Review a shloka
