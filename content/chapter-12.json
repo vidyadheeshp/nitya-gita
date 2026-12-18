@@ -1,0 +1,312 @@
+{
+  "chapter": 12,
+  "name": {
+    "sa": "भक्तियोगः",
+    "en": "Bhakti Yoga",
+    "kn": "ಭಕ್ತಿಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "एवं सततयुक्ता ये",
+        "भक्तास्त्वां पर्युपासते",
+        "येचाप्यक्षरमव्यक्तं",
+        "तेषां के योगवित्तमाः"
+      ],
+      "meaning": {
+        "en": "Arjuna said: Of those devotees who, ever steadfast, worship You in this way, and those who worship the imperishable unmanifest, which are the better knowers of yoga?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಹೀಗೆ ಸತತ ಯುಕ್ತರಾಗಿ ನಿನ್ನನ್ನು ಉಪಾಸಿಸುವ ಭಕ್ತರು ಮತ್ತು ಅಕ್ಷರವೂ ಅವ್ಯಕ್ತವೂ ಆದುದನ್ನು ಉಪಾಸಿಸುವವರು, ಇವರಲ್ಲಿ ಯಾರು ಯೋಗವನ್ನು ಚೆನ್ನಾಗಿ ತಿಳಿದವರು?"
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "मय्यावेश्य मनो ये मां",
+        "नित्ययुक्ता उपासते",
+        "श्रद्धया परयोपेता-",
+        "स्ते मे युक्ततमा मताः"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Those who fix their mind on Me and worship Me, ever steadfast and endowed with supreme faith, I consider the most united.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ನನ್ನಲ್ಲಿ ಮನಸ್ಸನ್ನು ನೆಲೆಗೊಳಿಸಿ, ನಿತ್ಯಯುಕ್ತರಾಗಿ, ಪರಮ ಶ್ರದ್ಧೆಯಿಂದ ನನ್ನನ್ನು ಉಪಾಸಿಸುವವರು ಅತ್ಯಂತ ಯುಕ್ತರು ಎಂದು ನನ್ನ ಅಭಿಪ್ರಾಯ."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये त्वक्षरमनिर्देश्य-",
+        "मव्यक्तं पर्युपासते",
+        "सर्वत्रगमचिन्त्यं च",
+        "कूटस्थमचलं ध्रुवम्"
+      ],
+      "meaning": {
+        "en": "But those who worship the imperishable, the indefinable, the unmanifest, the all-pervading, the unthinkable, the unchanging, the unmoving and the constant,",
+        "kn": "ಆದರೆ ಅಕ್ಷರವೂ, ಹೇಳಲಾಗದ್ದೂ, ಅವ್ಯಕ್ತವೂ, ಸರ್ವವ್ಯಾಪಿಯೂ, ಚಿಂತನೆಗೆ ನಿಲುಕದ್ದೂ, ಕೂಟಸ್ಥವೂ, ಅಚಲವೂ, ಧ್ರುವವೂ ಆದುದನ್ನು ಉಪಾಸಿಸುವವರು,"
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "संनियम्येन्द्रियग्रामं",
+        "सर्वत्र समबुद्धयः",
+        "ते प्राप्नुवन्ति मामेव",
+        "सर्वभूतहिते रताः"
+      ],
+      "meaning": {
+        "en": "restraining all the senses, even-minded everywhere and devoted to the welfare of all beings, they too come to Me alone.",
+        "kn": "ಎಲ್ಲ ಇಂದ್ರಿಯಗಳನ್ನು ನಿಗ್ರಹಿಸಿ, ಎಲ್ಲೆಡೆ ಸಮಬುದ್ಧಿಯುಳ್ಳವರಾಗಿ, ಸರ್ವಭೂತಗಳ ಹಿತದಲ್ಲಿ ತೊಡಗಿದವರು ನನ್ನನ್ನೇ ಪಡೆಯುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "क्लेशोऽधिकतरस्तेषा-",
+        "मव्यक्तासक्तचेतसाम्",
+        "अव्यक्ता हि गतिर्दुःखं",
+        "देहवद्भिरवाप्यते"
+      ],
+      "meaning": {
+        "en": "The difficulty is greater for those whose minds are set on the unmanifest; for the unmanifest goal is hard for embodied beings to reach.",
+        "kn": "ಅವ್ಯಕ್ತದಲ್ಲಿ ಆಸಕ್ತ ಮನಸ್ಸಿನವರಿಗೆ ಕ್ಲೇಶ ಹೆಚ್ಚು; ಏಕೆಂದರೆ ಅವ್ಯಕ್ತ ಗತಿಯನ್ನು ದೇಹಧಾರಿಗಳು ಕಷ್ಟದಿಂದ ಪಡೆಯುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये तु सर्वाणि कर्माणि",
+        "मयि संन्यस्य मत्पराः",
+        "अनन्येनैव योगेन",
+        "मां ध्यायन्त उपासते"
+      ],
+      "meaning": {
+        "en": "But those who, surrendering all actions to Me and intent on Me, worship Me, meditating on Me with undivided yoga,",
+        "kn": "ಆದರೆ ಎಲ್ಲ ಕರ್ಮಗಳನ್ನು ನನ್ನಲ್ಲಿ ಅರ್ಪಿಸಿ, ನನ್ನನ್ನೇ ಪರಮ ಗುರಿಯಾಗಿ ಹೊಂದಿ, ಅನನ್ಯ ಯೋಗದಿಂದ ನನ್ನನ್ನು ಧ್ಯಾನಿಸುತ್ತಾ ಉಪಾಸಿಸುವವರು,"
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तेषामहं समुद्धर्ता",
+        "मृत्युसंसारसागरात्",
+        "भवामि नचिरात्पार्थ",
+        "मय्यावेशितचेतसाम्"
+      ],
+      "meaning": {
+        "en": "for them, whose minds are fixed on Me, I become before long the deliverer from the ocean of death and rebirth, O Partha.",
+        "kn": "ಪಾರ್ಥಾ, ನನ್ನಲ್ಲೇ ಚಿತ್ತವಿಟ್ಟ ಅವರನ್ನು ನಾನು ಬೇಗನೆ ಮೃತ್ಯು-ಸಂಸಾರ ಸಾಗರದಿಂದ ಉದ್ಧರಿಸುವವನಾಗುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मय्येव मन आधत्स्व",
+        "मयि बुद्धिं निवेशय",
+        "निवसिष्यसि मय्येव",
+        "अत ऊर्ध्वं न संशयः"
+      ],
+      "meaning": {
+        "en": "Fix your mind on Me alone, let your intellect rest in Me; thereafter you will dwell in Me alone, without doubt.",
+        "kn": "ನನ್ನಲ್ಲೇ ಮನಸ್ಸನ್ನು ಇಡು, ನನ್ನಲ್ಲೇ ಬುದ್ಧಿಯನ್ನು ನೆಲೆಗೊಳಿಸು; ಅದರ ನಂತರ ನೀನು ನನ್ನಲ್ಲೇ ವಾಸಿಸುವೆ, ಸಂಶಯವಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अथ चित्तं समाधातुं",
+        "न शक्नोषि मयि स्थिरम्",
+        "अभ्यासयोगेन ततो",
+        "मामिच्छाप्तुं धनञ्जय"
+      ],
+      "meaning": {
+        "en": "If you are not able to fix your mind steadily on Me, then seek to reach Me through the yoga of practice, O Dhananjaya.",
+        "kn": "ಮನಸ್ಸನ್ನು ನನ್ನಲ್ಲಿ ಸ್ಥಿರವಾಗಿ ನಿಲ್ಲಿಸಲು ನಿನಗೆ ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ಧನಂಜಯಾ, ಅಭ್ಯಾಸಯೋಗದಿಂದ ನನ್ನನ್ನು ಪಡೆಯಲು ಇಚ್ಛಿಸು."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अभ्यासेऽप्यसमर्थोऽसि",
+        "मत्कर्मपरमो भव",
+        "मदर्थमपि कर्माणि",
+        "कुर्वन् सिद्धिमवाप्स्यसि"
+      ],
+      "meaning": {
+        "en": "If you are unable even to practise, be devoted to work for My sake; even by doing actions for My sake, you will attain perfection.",
+        "kn": "ಅಭ್ಯಾಸ ಮಾಡಲೂ ನಿನಗೆ ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ನನಗಾಗಿ ಕರ್ಮ ಮಾಡುವುದನ್ನೇ ಪರಮ ಗುರಿಯಾಗಿ ಮಾಡಿಕೋ; ನನಗಾಗಿ ಕರ್ಮಗಳನ್ನು ಮಾಡುತ್ತಲೂ ನೀನು ಸಿದ್ಧಿಯನ್ನು ಪಡೆಯುವೆ."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अथैतदप्यशक्तोऽसि",
+        "कर्तुं मद्योगमाश्रितः",
+        "सर्वकर्मफलत्यागं",
+        "ततः कुरु यतात्मवान्"
+      ],
+      "meaning": {
+        "en": "If you are unable even to do this, then, taking refuge in My yoga and self-controlled, give up the fruit of all actions.",
+        "kn": "ಇದನ್ನೂ ಮಾಡಲು ನಿನಗೆ ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ನನ್ನ ಯೋಗವನ್ನು ಆಶ್ರಯಿಸಿ, ಆತ್ಮಸಂಯಮಿಯಾಗಿ ಎಲ್ಲ ಕರ್ಮಫಲಗಳನ್ನು ತ್ಯಜಿಸು."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्रेयो हि ज्ञानमभ्यासा-",
+        "ज्ज्ञानाद्ध्यानं विशिष्यते",
+        "ध्यानात्कर्मफलत्याग-",
+        "स्त्यागाच्छान्तिरनन्तरम्"
+      ],
+      "meaning": {
+        "en": "Knowledge is better than practice; meditation is better than knowledge; renunciation of the fruit of action is better than meditation; peace follows immediately from renunciation.",
+        "kn": "ಅಭ್ಯಾಸಕ್ಕಿಂತ ಜ್ಞಾನ ಶ್ರೇಷ್ಠ; ಜ್ಞಾನಕ್ಕಿಂತ ಧ್ಯಾನ ವಿಶಿಷ್ಟ; ಧ್ಯಾನಕ್ಕಿಂತ ಕರ್ಮಫಲತ್ಯಾಗ ಶ್ರೇಷ್ಠ; ತ್ಯಾಗದಿಂದ ತಕ್ಷಣ ಶಾಂತಿ ದೊರೆಯುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अद्वेष्टा सर्वभूतानां",
+        "मैत्रः करुण एव च",
+        "निर्ममो निरहङ्कारः",
+        "समदुःखसुखः क्षमी"
+      ],
+      "meaning": {
+        "en": "One who hates no being, is friendly and compassionate, free from “mine” and ego, the same in pain and pleasure, and forgiving,",
+        "kn": "ಯಾವ ಜೀವಿಯನ್ನೂ ದ್ವೇಷಿಸದ, ಮೈತ್ರಿ ಮತ್ತು ಕರುಣೆಯುಳ್ಳ, “ನನ್ನದು” ಮತ್ತು ಅಹಂಕಾರವಿಲ್ಲದ, ಸುಖ-ದುಃಖಗಳಲ್ಲಿ ಸಮನಾದ, ಕ್ಷಮಿಸುವವನು,"
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सन्तुष्टः सततं योगी",
+        "यतात्मा दृढनिश्चयः",
+        "मय्यर्पितमनोबुद्धि-",
+        "र्यो मद्भक्तः स मे प्रियः"
+      ],
+      "meaning": {
+        "en": "ever content, a yogi, self-controlled, firm in resolve, with mind and intellect offered to Me: that devotee of Mine is dear to Me.",
+        "kn": "ಸದಾ ಸಂತುಷ್ಟನಾದ, ಯೋಗಿಯಾದ, ಆತ್ಮಸಂಯಮಿಯಾದ, ದೃಢ ನಿಶ್ಚಯದ, ಮನಸ್ಸು-ಬುದ್ಧಿಗಳನ್ನು ನನಗೆ ಅರ್ಪಿಸಿದ ನನ್ನ ಭಕ್ತನು ನನಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यस्मान्नोद्विजते लोको",
+        "लोकान्नोद्विजते च यः",
+        "हर्षामर्षभयोद्वेगै-",
+        "र्मुक्तो यः स च मे प्रियः"
+      ],
+      "meaning": {
+        "en": "One by whom the world is not troubled and who is not troubled by the world, who is free from joy, envy, fear and agitation, is also dear to Me.",
+        "kn": "ಯಾರಿಂದ ಲೋಕ ಉದ್ವೇಗಗೊಳ್ಳುವುದಿಲ್ಲವೋ, ಲೋಕದಿಂದ ಯಾರು ಉದ್ವೇಗಗೊಳ್ಳುವುದಿಲ್ಲವೋ, ಹರ್ಷ, ಅಮರ್ಷ, ಭಯ, ಉದ್ವೇಗಗಳಿಂದ ಮುಕ್ತನಾದವನು ನನಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अनपेक्षः शुचिर्दक्ष",
+        "उदासीनो गतव्यथः",
+        "सर्वारम्भपरित्यागी",
+        "यो मद्भक्तः स मे प्रियः"
+      ],
+      "meaning": {
+        "en": "One who is free from expectation, pure, skilful, indifferent, untroubled, and has given up all undertakings for results: that devotee of Mine is dear to Me.",
+        "kn": "ನಿರೀಕ್ಷೆಯಿಲ್ಲದ, ಶುದ್ಧನಾದ, ದಕ್ಷನಾದ, ಉದಾಸೀನನಾದ, ವ್ಯಥೆಯಿಲ್ಲದ, ಎಲ್ಲ ಫಲಾಪೇಕ್ಷೆಯ ಆರಂಭಗಳನ್ನು ತ್ಯಜಿಸಿದ ನನ್ನ ಭಕ್ತನು ನನಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यो न हृष्यति न द्वेष्टि",
+        "न शोचति न काङ्क्षति",
+        "शुभाशुभपरित्यागी",
+        "भक्तिमान्यः स मे प्रियः"
+      ],
+      "meaning": {
+        "en": "One who neither rejoices nor hates, neither grieves nor craves, who has given up good and evil, and is full of devotion, is dear to Me.",
+        "kn": "ಹರ್ಷಿಸದ, ದ್ವೇಷಿಸದ, ದುಃಖಿಸದ, ಬಯಸದ, ಶುಭ-ಅಶುಭಗಳನ್ನು ತ್ಯಜಿಸಿದ ಭಕ್ತಿಮಂತನು ನನಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "समः शत्रौ च मित्रे च",
+        "तथा मानापमानयोः",
+        "शीतोष्णसुखदुःखेषु",
+        "समः सङ्गविवर्जितः"
+      ],
+      "meaning": {
+        "en": "The same to friend and foe, and likewise in honour and dishonour; the same in cold and heat, pleasure and pain, free from attachment,",
+        "kn": "ಶತ್ರು-ಮಿತ್ರರಲ್ಲಿ ಸಮನಾದ, ಮಾನ-ಅಪಮಾನಗಳಲ್ಲಿ ಸಮನಾದ, ಚಳಿ-ಬಿಸಿ, ಸುಖ-ದುಃಖಗಳಲ್ಲಿ ಸಮನಾದ, ಆಸಕ್ತಿಯಿಲ್ಲದ,"
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तुल्यनिन्दास्तुतिर्मौनी",
+        "सन्तुष्टो येनकेनचित्",
+        "अनिकेतः स्थिरमति-",
+        "र्भक्तिमान्मे प्रियो नरः"
+      ],
+      "meaning": {
+        "en": "equal in blame and praise, silent, content with whatever comes, without a fixed home, steady-minded and full of devotion: that person is dear to Me.",
+        "kn": "ನಿಂದೆ-ಸ್ತುತಿಗಳಲ್ಲಿ ಸಮನಾದ, ಮೌನಿಯಾದ, ಸಿಕ್ಕಿದ್ದರಲ್ಲಿ ತೃಪ್ತನಾದ, ನೆಲೆಯಿಲ್ಲದ, ಸ್ಥಿರಬುದ್ಧಿಯ ಭಕ್ತಿಮಂತನಾದ ಮನುಷ್ಯನು ನನಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये तु धर्म्यामृतमिदं",
+        "यथोक्तं पर्युपासते",
+        "श्रद्दधाना मत्परमा",
+        "भक्तास्तेऽतीव मे प्रियाः"
+      ],
+      "meaning": {
+        "en": "But those devotees who, with faith and holding Me as their supreme goal, follow this nectar of dharma as it has been taught, are exceedingly dear to Me.",
+        "kn": "ಆದರೆ ಹೇಳಿದಂತೆ ಈ ಧರ್ಮಾಮೃತವನ್ನು ಶ್ರದ್ಧೆಯಿಂದ, ನನ್ನನ್ನೇ ಪರಮ ಗುರಿಯಾಗಿ ಹೊಂದಿ ಅನುಸರಿಸುವ ಭಕ್ತರು ನನಗೆ ಅತ್ಯಂತ ಪ್ರಿಯರು."
+      }
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "chapter": 7,
+  "name": {
+    "sa": "ज्ञानविज्ञानयोगः",
+    "en": "Jnana Vijnana Yoga",
+    "kn": "ಜ್ಞಾನವಿಜ್ಞಾನಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "मय्यासक्तमनाः पार्थ",
+        "योगं युञ्जन्मदाश्रयः",
+        "असंशयं समग्रं मां",
+        "यथा ज्ञास्यसि तच्छृणु"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Listen, O Partha, how you will know Me fully and without doubt, with your mind attached to Me, practising yoga and taking refuge in Me.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಪಾರ್ಥಾ, ನನ್ನಲ್ಲೇ ಮನಸ್ಸನ್ನು ಅಂಟಿಸಿ, ನನ್ನನ್ನೇ ಆಶ್ರಯಿಸಿ ಯೋಗಾಭ್ಯಾಸ ಮಾಡುತ್ತಾ, ನನ್ನನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಸ್ಸಂದೇಹವಾಗಿ ಹೇಗೆ ತಿಳಿಯುವೆ ಎಂಬುದನ್ನು ಕೇಳು."
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ज्ञानं तेऽहं सविज्ञान-",
+        "मिदं वक्ष्याम्यशेषतः",
+        "यज्ज्ञात्वा नेह भूयोऽन्य-",
+        "ज्ज्ञातव्यमवशिष्यते"
+      ],
+      "meaning": {
+        "en": "I shall declare to you in full this knowledge together with realization, knowing which nothing more remains to be known here.",
+        "kn": "ವಿಜ್ಞಾನ ಸಹಿತವಾದ ಈ ಜ್ಞಾನವನ್ನು ನಾನು ನಿನಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಹೇಳುತ್ತೇನೆ; ಇದನ್ನು ತಿಳಿದರೆ ಇಲ್ಲಿ ಇನ್ನು ತಿಳಿಯಬೇಕಾದದ್ದು ಏನೂ ಉಳಿಯುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मनुष्याणां सहस्रेषु",
+        "कश्चिद्यतति सिद्धये",
+        "यततामपि सिद्धानां",
+        "कश्चिन्मां वेत्ति तत्त्वतः"
+      ],
+      "meaning": {
+        "en": "Among thousands of people, hardly one strives for perfection; and even among those who strive and succeed, hardly one knows Me in truth.",
+        "kn": "ಸಾವಿರಾರು ಮನುಷ್ಯರಲ್ಲಿ ಒಬ್ಬನು ಸಿದ್ಧಿಗಾಗಿ ಪ್ರಯತ್ನಿಸುತ್ತಾನೆ; ಪ್ರಯತ್ನಿಸಿ ಸಿದ್ಧರಾದವರಲ್ಲೂ ಒಬ್ಬನು ಮಾತ್ರ ನನ್ನನ್ನು ತತ್ತ್ವತಃ ತಿಳಿಯುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "भूमिरापोऽनलो वायुः",
+        "खं मनो बुद्धिरेव च",
+        "अहङ्कार इतीयं मे",
+        "भिन्ना प्रकृतिरष्टधा"
+      ],
+      "meaning": {
+        "en": "Earth, water, fire, air, space, mind, intellect and ego: thus My nature is divided eightfold.",
+        "kn": "ಭೂಮಿ, ನೀರು, ಬೆಂಕಿ, ಗಾಳಿ, ಆಕಾಶ, ಮನಸ್ಸು, ಬುದ್ಧಿ ಮತ್ತು ಅಹಂಕಾರ: ಹೀಗೆ ನನ್ನ ಪ್ರಕೃತಿ ಎಂಟು ವಿಧವಾಗಿ ವಿಭಜಿಸಲ್ಪಟ್ಟಿದೆ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अपरेयमितस्त्वन्यां",
+        "प्रकृतिं विद्धि मे पराम्",
+        "जीवभूतां महाबाहो",
+        "ययेदं धार्यते जगत्"
+      ],
+      "meaning": {
+        "en": "This is the lower nature. Know My other, higher nature, the life-principle, O mighty-armed, by which this world is upheld.",
+        "kn": "ಇದು ಅಪರಾ (ಕೆಳಗಿನ) ಪ್ರಕೃತಿ. ಮಹಾಬಾಹುವೇ, ಇದಕ್ಕಿಂತ ಬೇರೆಯಾದ, ಜೀವರೂಪವಾದ, ಈ ಜಗತ್ತನ್ನು ಧರಿಸಿರುವ ನನ್ನ ಪರಾ (ಶ್ರೇಷ್ಠ) ಪ್ರಕೃತಿಯನ್ನು ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एतद्योनीनि भूतानि",
+        "सर्वाणीत्युपधारय",
+        "अहं कृत्स्नस्य जगतः",
+        "प्रभवः प्रलयस्तथा"
+      ],
+      "meaning": {
+        "en": "Know that all beings have these two as their source. I am the origin of the whole world and also its dissolution.",
+        "kn": "ಎಲ್ಲ ಜೀವಿಗಳಿಗೆ ಇವೆರಡೇ ಮೂಲ ಎಂದು ತಿಳಿ. ನಾನೇ ಇಡೀ ಜಗತ್ತಿನ ಉತ್ಪತ್ತಿ ಮತ್ತು ಲಯ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मत्तः परतरं नान्य-",
+        "त्किञ्चिदस्ति धनञ्जय",
+        "मयि सर्वमिदं प्रोतं",
+        "सूत्रे मणिगणा इव"
+      ],
+      "meaning": {
+        "en": "There is nothing higher than Me, O Dhananjaya. All this is strung on Me like clusters of gems on a thread.",
+        "kn": "ಧನಂಜಯಾ, ನನಗಿಂತ ಶ್ರೇಷ್ಠವಾದದ್ದು ಬೇರೆ ಯಾವುದೂ ಇಲ್ಲ. ದಾರದಲ್ಲಿ ಮಣಿಗಳ ಗೊಂಚಲಿನಂತೆ ಈ ಎಲ್ಲವೂ ನನ್ನಲ್ಲಿ ಪೋಣಿಸಲ್ಪಟ್ಟಿದೆ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "रसोऽहमप्सु कौन्तेय",
+        "प्रभास्मि शशिसूर्ययोः",
+        "प्रणवः सर्ववेदेषु",
+        "शब्दः खे पौरुषं नृषु"
+      ],
+      "meaning": {
+        "en": "I am the taste in water, O son of Kunti; the light in the moon and the sun; the syllable Om in all the Vedas; the sound in space; the manliness in men.",
+        "kn": "ಕೌಂತೇಯಾ, ನಾನು ನೀರಿನಲ್ಲಿ ರಸ, ಚಂದ್ರ-ಸೂರ್ಯರಲ್ಲಿ ಪ್ರಭೆ, ಎಲ್ಲ ವೇದಗಳಲ್ಲಿ ಪ್ರಣವ, ಆಕಾಶದಲ್ಲಿ ಶಬ್ದ, ಮನುಷ್ಯರಲ್ಲಿ ಪೌರುಷ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "पुण्यो गन्धः पृथिव्यां च",
+        "तेजश्चास्मि विभावसौ",
+        "जीवनं सर्वभूतेषु",
+        "तपश्चास्मि तपस्विषु"
+      ],
+      "meaning": {
+        "en": "I am the pure fragrance in earth, the brightness in fire, the life in all beings, and the austerity in ascetics.",
+        "kn": "ನಾನು ಭೂಮಿಯಲ್ಲಿ ಪವಿತ್ರ ಗಂಧ, ಅಗ್ನಿಯಲ್ಲಿ ತೇಜಸ್ಸು, ಎಲ್ಲ ಜೀವಿಗಳಲ್ಲಿ ಜೀವನ, ತಪಸ್ವಿಗಳಲ್ಲಿ ತಪಸ್ಸು."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बीजं मां सर्वभूतानां",
+        "विद्धि पार्थ सनातनम्",
+        "बुद्धिर्बुद्धिमतामस्मि",
+        "तेजस्तेजस्विनामहम्"
+      ],
+      "meaning": {
+        "en": "Know Me, O Partha, as the eternal seed of all beings. I am the intelligence of the intelligent and the splendour of the splendid.",
+        "kn": "ಪಾರ್ಥಾ, ನನ್ನನ್ನು ಎಲ್ಲ ಜೀವಿಗಳ ಸನಾತನ ಬೀಜ ಎಂದು ತಿಳಿ. ನಾನು ಬುದ್ಧಿವಂತರ ಬುದ್ಧಿ, ತೇಜಸ್ವಿಗಳ ತೇಜಸ್ಸು."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बलं बलवतां चाहं",
+        "कामरागविवर्जितम्",
+        "धर्माविरुद्धो भूतेषु",
+        "कामोऽस्मि भरतर्षभ"
+      ],
+      "meaning": {
+        "en": "Of the strong I am the strength, free from desire and attachment; and in beings I am desire that is not contrary to dharma, O best of the Bharatas.",
+        "kn": "ಭರತಶ್ರೇಷ್ಠಾ, ನಾನು ಬಲವಂತರ ಆಸೆ ಮತ್ತು ರಾಗಗಳಿಲ್ಲದ ಬಲ; ಜೀವಿಗಳಲ್ಲಿ ಧರ್ಮಕ್ಕೆ ವಿರುದ್ಧವಲ್ಲದ ಕಾಮ ನಾನೇ."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये चैव सात्त्विका भावा",
+        "राजसास्तामसाश्च ये",
+        "मत्त एवेति तान्विद्धि",
+        "नत्वहं तेषु ते मयि"
+      ],
+      "meaning": {
+        "en": "Know that all states of being, whether sattvic, rajasic or tamasic, come from Me alone; yet I am not in them, they are in Me.",
+        "kn": "ಸಾತ್ತ್ವಿಕ, ರಾಜಸ ಮತ್ತು ತಾಮಸ ಭಾವಗಳೆಲ್ಲವೂ ನನ್ನಿಂದಲೇ ಬಂದವು ಎಂದು ತಿಳಿ; ಆದರೆ ನಾನು ಅವುಗಳಲ್ಲಿಲ್ಲ, ಅವು ನನ್ನಲ್ಲಿವೆ."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "त्रिभिर्गुणमयैर्भावै-",
+        "रेभिः सर्वमिदं जगत्",
+        "मोहितं नाभिजानाति",
+        "मामेभ्यः परमव्ययम्"
+      ],
+      "meaning": {
+        "en": "Deluded by these three states made of the gunas, this whole world does not know Me, who am beyond them and imperishable.",
+        "kn": "ಗುಣಮಯವಾದ ಈ ಮೂರು ಭಾವಗಳಿಂದ ಮೋಹಗೊಂಡ ಈ ಇಡೀ ಜಗತ್ತು, ಇವುಗಳಿಗಿಂತ ಶ್ರೇಷ್ಠನೂ ಅವ್ಯಯನೂ ಆದ ನನ್ನನ್ನು ತಿಳಿಯುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "दैवी ह्येषा गुणमयी",
+        "मम माया दुरत्यया",
+        "मामेव ये प्रपद्यन्ते",
+        "मायामेतां तरन्ति ते"
+      ],
+      "meaning": {
+        "en": "This divine maya of Mine, made of the gunas, is hard to cross; but those who take refuge in Me alone cross over this maya.",
+        "kn": "ಗುಣಮಯವಾದ ನನ್ನ ಈ ದೈವೀ ಮಾಯೆಯನ್ನು ದಾಟುವುದು ಕಷ್ಟ; ನನ್ನನ್ನೇ ಶರಣು ಬರುವವರು ಈ ಮಾಯೆಯನ್ನು ದಾಟುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न मां दुष्कृतिनो मूढाः",
+        "प्रपद्यन्ते नराधमाः",
+        "माययापहृतज्ञाना",
+        "आसुरं भावमाश्रिताः"
+      ],
+      "meaning": {
+        "en": "Evildoers, the deluded and the lowest of men, whose knowledge is stolen by maya and who have taken to a demonic nature, do not take refuge in Me.",
+        "kn": "ದುಷ್ಕರ್ಮಿಗಳು, ಮೂಢರು, ನರಾಧಮರು, ಮಾಯೆಯಿಂದ ಜ್ಞಾನ ಕಳೆದುಕೊಂಡವರು, ಆಸುರ ಸ್ವಭಾವವನ್ನು ಆಶ್ರಯಿಸಿದವರು ನನ್ನನ್ನು ಶರಣು ಬರುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "चतुर्विधा भजन्ते मां",
+        "जनाः सुकृतिनोऽर्जुन",
+        "आर्तो जिज्ञासुरर्थार्थी",
+        "ज्ञानी च भरतर्षभ"
+      ],
+      "meaning": {
+        "en": "Four kinds of virtuous people worship Me, O Arjuna: the distressed, the seeker of knowledge, the seeker of wealth, and the wise, O best of the Bharatas.",
+        "kn": "ಅರ್ಜುನಾ, ಭರತಶ್ರೇಷ್ಠಾ, ನಾಲ್ಕು ವಿಧದ ಪುಣ್ಯವಂತರು ನನ್ನನ್ನು ಭಜಿಸುತ್ತಾರೆ: ಆರ್ತ, ಜಿಜ್ಞಾಸು, ಅರ್ಥಾರ್ಥಿ ಮತ್ತು ಜ್ಞಾನಿ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तेषां ज्ञानी नित्ययुक्त",
+        "एकभक्तिर्विशिष्यते",
+        "प्रियो हि ज्ञानिनोऽत्यर्थ-",
+        "महं स च मम प्रियः"
+      ],
+      "meaning": {
+        "en": "Of these, the wise one, ever steadfast and devoted to the One, is the best; for I am exceedingly dear to the wise, and they are dear to Me.",
+        "kn": "ಅವರಲ್ಲಿ ಸದಾ ಯುಕ್ತನಾದ, ಒಬ್ಬನಲ್ಲೇ ಭಕ್ತಿಯುಳ್ಳ ಜ್ಞಾನಿ ಶ್ರೇಷ್ಠ; ಜ್ಞಾನಿಗೆ ನಾನು ಅತ್ಯಂತ ಪ್ರಿಯ, ಅವನು ನನಗೂ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "उदाराः सर्व एवैते",
+        "ज्ञानी त्वात्मैव मे मतम्",
+        "आस्थितः स हि युक्तात्मा",
+        "मामेवानुत्तमां गतिम्"
+      ],
+      "meaning": {
+        "en": "All of these are noble, but the wise one I regard as My very Self; for such a steadfast person is established in Me alone as the supreme goal.",
+        "kn": "ಇವರೆಲ್ಲರೂ ಉದಾರರೇ; ಆದರೆ ಜ್ಞಾನಿಯು ನನ್ನ ಆತ್ಮವೇ ಎಂದು ನನ್ನ ಅಭಿಪ್ರಾಯ; ಏಕೆಂದರೆ ಯುಕ್ತಾತ್ಮನಾದ ಅವನು ನನ್ನನ್ನೇ ಅತ್ಯುತ್ತಮ ಗತಿಯಾಗಿ ಆಶ್ರಯಿಸಿದ್ದಾನೆ."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बहूनां जन्मनामन्ते",
+        "ज्ञानवान्मां प्रपद्यते",
+        "वासुदेवः सर्वमिति",
+        "स महात्मा सुदुर्लभः"
+      ],
+      "meaning": {
+        "en": "At the end of many births, the wise one comes to Me, knowing that Vasudeva is all. Such a great soul is very rare.",
+        "kn": "ಅನೇಕ ಜನ್ಮಗಳ ಕೊನೆಯಲ್ಲಿ ಜ್ಞಾನಿಯು “ವಾಸುದೇವನೇ ಸರ್ವ” ಎಂದು ತಿಳಿದು ನನ್ನನ್ನು ಶರಣು ಬರುತ್ತಾನೆ. ಅಂತಹ ಮಹಾತ್ಮನು ಬಹಳ ದುರ್ಲಭ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कामैस्तैस्तैर्हृतज्ञानाः",
+        "प्रपद्यन्तेऽन्यदेवताः",
+        "तं तं नियममास्थाय",
+        "प्रकृत्या नियताः स्वया"
+      ],
+      "meaning": {
+        "en": "Those whose knowledge has been carried off by various desires take refuge in other gods, following various rules, bound by their own nature.",
+        "kn": "ಬೇರೆ ಬೇರೆ ಆಸೆಗಳಿಂದ ಜ್ಞಾನ ಕಳೆದುಕೊಂಡವರು, ತಮ್ಮ ಸ್ವಭಾವದಿಂದ ನಿಯಂತ್ರಿತರಾಗಿ, ಆಯಾ ನಿಯಮಗಳನ್ನು ಅನುಸರಿಸಿ ಬೇರೆ ದೇವತೆಗಳನ್ನು ಶರಣು ಬರುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यो यो यां यां तनुं भक्तः",
+        "श्रद्धयार्चितुमिच्छति",
+        "तस्य तस्याचलां श्रद्धां",
+        "तामेव विदधाम्यहम्"
+      ],
+      "meaning": {
+        "en": "Whatever form any devotee wishes to worship with faith, I make that very faith of theirs steady.",
+        "kn": "ಯಾವ ಯಾವ ಭಕ್ತನು ಯಾವ ಯಾವ ರೂಪವನ್ನು ಶ್ರದ್ಧೆಯಿಂದ ಪೂಜಿಸಲು ಬಯಸುತ್ತಾನೋ, ಅವನ ಆ ಶ್ರದ್ಧೆಯನ್ನೇ ನಾನು ಸ್ಥಿರಗೊಳಿಸುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "स तया श्रद्धया युक्त-",
+        "स्तस्याराधनमीहते",
+        "लभते च ततः कामा-",
+        "न्मयैव विहितान् हि तान्"
+      ],
+      "meaning": {
+        "en": "Endowed with that faith, they seek the worship of that deity, and from it obtain their desires, which are in fact granted by Me alone.",
+        "kn": "ಆ ಶ್ರದ್ಧೆಯಿಂದ ಕೂಡಿದ ಅವನು ಆ ದೇವತೆಯ ಆರಾಧನೆಯನ್ನು ಬಯಸುತ್ತಾನೆ, ಮತ್ತು ಅದರಿಂದ ತನ್ನ ಆಸೆಗಳನ್ನು ಪಡೆಯುತ್ತಾನೆ; ಅವು ನಿಜವಾಗಿ ನನ್ನಿಂದಲೇ ಕೊಡಲ್ಪಟ್ಟವು."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अन्तवत्तु फलं तेषां",
+        "तद्भवत्यल्पमेधसाम्",
+        "देवान्देवयजो यान्ति",
+        "मद्भक्ता यान्ति मामपि"
+      ],
+      "meaning": {
+        "en": "But the fruit gained by these people of small understanding is finite. Those who worship the gods go to the gods; My devotees come to Me.",
+        "kn": "ಆದರೆ ಅಲ್ಪಬುದ್ಧಿಯವರಾದ ಇವರಿಗೆ ದೊರೆಯುವ ಫಲ ಅಂತ್ಯವುಳ್ಳದ್ದು. ದೇವತೆಗಳನ್ನು ಪೂಜಿಸುವವರು ದೇವತೆಗಳನ್ನು ಸೇರುತ್ತಾರೆ; ನನ್ನ ಭಕ್ತರು ನನ್ನನ್ನೇ ಸೇರುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अव्यक्तं व्यक्तिमापन्नं",
+        "मन्यन्ते मामबुद्धयः",
+        "परं भावमजानन्तो",
+        "ममाव्ययमनुत्तमम्"
+      ],
+      "meaning": {
+        "en": "The unintelligent think of Me, the unmanifest, as having come into manifestation, not knowing My higher, imperishable, supreme nature.",
+        "kn": "ಬುದ್ಧಿಹೀನರು ಅವ್ಯಕ್ತನಾದ ನನ್ನನ್ನು ವ್ಯಕ್ತನಾದವನೆಂದು ಭಾವಿಸುತ್ತಾರೆ; ನನ್ನ ಶ್ರೇಷ್ಠ, ಅವ್ಯಯ, ಅತ್ಯುತ್ತಮ ಸ್ವರೂಪವನ್ನು ಅರಿಯದೆ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नाहं प्रकाशः सर्वस्य",
+        "योगमायासमावृतः",
+        "मूढोऽयं नाभिजानाति",
+        "लोको मामजमव्ययम्"
+      ],
+      "meaning": {
+        "en": "I am not revealed to everyone, being veiled by My yoga-maya; this deluded world does not know Me, the unborn and imperishable.",
+        "kn": "ನನ್ನ ಯೋಗಮಾಯೆಯಿಂದ ಮುಚ್ಚಲ್ಪಟ್ಟ ನಾನು ಎಲ್ಲರಿಗೂ ಪ್ರಕಟವಾಗುವುದಿಲ್ಲ; ಮೂಢವಾದ ಈ ಲೋಕ ಜನ್ಮರಹಿತನೂ ಅವ್ಯಯನೂ ಆದ ನನ್ನನ್ನು ತಿಳಿಯುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "वेदाहं समतीतानि",
+        "वर्तमानानि चार्जुन",
+        "भविष्याणि च भूतानि",
+        "मां तु वेद न कश्चन"
+      ],
+      "meaning": {
+        "en": "I know, O Arjuna, the beings of the past, the present and the future; but no one knows Me.",
+        "kn": "ಅರ್ಜುನಾ, ಕಳೆದುಹೋದ, ಇಂದಿನ ಮತ್ತು ಮುಂದೆ ಬರುವ ಜೀವಿಗಳನ್ನು ನಾನು ಬಲ್ಲೆ; ಆದರೆ ನನ್ನನ್ನು ಯಾರೂ ಅರಿಯರು."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "इच्छाद्वेषसमुत्थेन",
+        "द्वन्द्वमोहेन भारत",
+        "सर्वभूतानि संमोहं",
+        "सर्गे यान्ति परन्तप"
+      ],
+      "meaning": {
+        "en": "By the delusion of the pairs of opposites arising from desire and aversion, O Bharata, all beings fall into confusion at birth, O scorcher of foes.",
+        "kn": "ಭಾರತಾ, ಇಚ್ಛೆ ಮತ್ತು ದ್ವೇಷದಿಂದ ಹುಟ್ಟುವ ದ್ವಂದ್ವಮೋಹದಿಂದ ಎಲ್ಲ ಜೀವಿಗಳು ಹುಟ್ಟುವಾಗಲೇ ಭ್ರಾಂತಿಗೆ ಒಳಗಾಗುತ್ತವೆ, ಪರಂತಪಾ."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "येषां त्वन्तगतं पापं",
+        "जनानां पुण्यकर्मणाम्",
+        "ते द्वन्द्वमोहनिर्मुक्ता",
+        "भजन्ते मां दृढव्रताः"
+      ],
+      "meaning": {
+        "en": "But those people of virtuous deeds whose sin has come to an end, freed from the delusion of opposites, worship Me with firm vows.",
+        "kn": "ಆದರೆ ಯಾರ ಪಾಪ ಅಂತ್ಯಗೊಂಡಿದೆಯೋ ಆ ಪುಣ್ಯಕರ್ಮಿಗಳಾದ ಜನರು ದ್ವಂದ್ವಮೋಹದಿಂದ ಮುಕ್ತರಾಗಿ ದೃಢ ವ್ರತದಿಂದ ನನ್ನನ್ನು ಭಜಿಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "जरामरणमोक्षाय",
+        "मामाश्रित्य यतन्ति ये",
+        "ते ब्रह्म तद्विदुः कृत्स्न-",
+        "मध्यात्मं कर्म चाखिलम्"
+      ],
+      "meaning": {
+        "en": "Those who strive for freedom from old age and death, taking refuge in Me, know that Brahman, the whole of the Self, and all action.",
+        "kn": "ಮುಪ್ಪು-ಮರಣಗಳಿಂದ ಮುಕ್ತಿಗಾಗಿ ನನ್ನನ್ನು ಆಶ್ರಯಿಸಿ ಪ್ರಯತ್ನಿಸುವವರು ಆ ಬ್ರಹ್ಮವನ್ನು, ಸಂಪೂರ್ಣ ಅಧ್ಯಾತ್ಮವನ್ನು ಮತ್ತು ಎಲ್ಲ ಕರ್ಮವನ್ನು ತಿಳಿಯುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 30,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "साधिभूताधिदैवं मां",
+        "साधियज्ञं च ये विदुः",
+        "प्रयाणकालेऽपि च मां",
+        "ते विदुर्युक्तचेतसः"
+      ],
+      "meaning": {
+        "en": "Those who know Me together with adhibhuta, adhidaiva and adhiyajna know Me even at the time of death, with minds steadfast.",
+        "kn": "ಅಧಿಭೂತ, ಅಧಿದೈವ ಮತ್ತು ಅಧಿಯಜ್ಞಗಳೊಂದಿಗೆ ನನ್ನನ್ನು ತಿಳಿದವರು, ಯುಕ್ತಚಿತ್ತರಾಗಿ ಮರಣಕಾಲದಲ್ಲೂ ನನ್ನನ್ನು ತಿಳಿದಿರುತ್ತಾರೆ."
+      }
+    }
+  ]
+}

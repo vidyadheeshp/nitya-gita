@@ -1,0 +1,720 @@
+{
+  "chapter": 6,
+  "name": {
+    "sa": "आत्मसंयमयोगः",
+    "en": "Atma Samyama Yoga",
+    "kn": "ಆತ್ಮಸಂಯಮಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "अनाश्रितः कर्मफलं",
+        "कार्यं कर्म करोति यः",
+        "स संन्यासी च योगी च",
+        "न निरग्निर्न चाक्रियः"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: One who does the duty to be done without depending on the fruit of action is both a renouncer and a yogi, not one who merely keeps no sacred fire or performs no rites.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಕರ್ಮಫಲವನ್ನು ಆಶ್ರಯಿಸದೆ ಮಾಡಬೇಕಾದ ಕರ್ಮವನ್ನು ಮಾಡುವವನು ಸಂನ್ಯಾಸಿಯೂ ಯೋಗಿಯೂ ಹೌದು; ಅಗ್ನಿಯನ್ನು ಬಿಟ್ಟವನಾಗಲಿ, ಕ್ರಿಯೆ ಮಾಡದವನಾಗಲಿ ಅಲ್ಲ."
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यं संन्यासमिति प्राहु-",
+        "र्योगं तं विद्धि पाण्डव",
+        "न ह्यसंन्यस्तसङ्कल्पो",
+        "योगी भवति कश्चन"
+      ],
+      "meaning": {
+        "en": "What they call renunciation, know that to be yoga, O Pandava; for no one becomes a yogi without giving up willful intention.",
+        "kn": "ಪಾಂಡವಾ, ಯಾವುದನ್ನು ಸಂನ್ಯಾಸ ಎನ್ನುತ್ತಾರೋ ಅದನ್ನೇ ಯೋಗವೆಂದು ತಿಳಿ; ಸಂಕಲ್ಪವನ್ನು ತ್ಯಜಿಸದವನು ಯಾರೂ ಯೋಗಿಯಾಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आरुरुक्षोर्मुनेर्योगं",
+        "कर्म कारणमुच्यते",
+        "योगारूढस्य तस्यैव",
+        "शमः कारणमुच्यते"
+      ],
+      "meaning": {
+        "en": "For the sage who wishes to climb to yoga, action is said to be the means; for the same one who has climbed to yoga, calm is said to be the means.",
+        "kn": "ಯೋಗವನ್ನು ಏರಲು ಬಯಸುವ ಮುನಿಗೆ ಕರ್ಮವೇ ಸಾಧನ ಎನ್ನಲಾಗಿದೆ; ಯೋಗಾರೂಢನಾದ ಅವನಿಗೇ ಶಮ (ಶಾಂತಿ) ಸಾಧನ ಎನ್ನಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यदा हि नेन्द्रियार्थेषु",
+        "न कर्मस्वनुषज्जते",
+        "सर्वसङ्कल्पसंन्यासी",
+        "योगारूढस्तदोच्यते"
+      ],
+      "meaning": {
+        "en": "When one is attached neither to the objects of the senses nor to actions, having renounced all willful intentions, then one is said to have climbed to yoga.",
+        "kn": "ಇಂದ್ರಿಯ ವಿಷಯಗಳಲ್ಲಾಗಲಿ ಕರ್ಮಗಳಲ್ಲಾಗಲಿ ಆಸಕ್ತನಾಗದೆ, ಎಲ್ಲ ಸಂಕಲ್ಪಗಳನ್ನು ತ್ಯಜಿಸಿದವನನ್ನು ಆಗ ಯೋಗಾರೂಢ ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "उद्धरेदात्मनाऽऽत्मानं",
+        "नात्मानमवसादयेत्",
+        "आत्मैव ह्यात्मनो बन्धु-",
+        "रात्मैव रिपुरात्मनः"
+      ],
+      "meaning": {
+        "en": "Let one lift oneself by oneself and not let oneself sink; for the self alone is the friend of the self, and the self alone is the enemy of the self.",
+        "kn": "ತನ್ನನ್ನು ತಾನೇ ಉದ್ಧರಿಸಿಕೊಳ್ಳಬೇಕು, ತನ್ನನ್ನು ತಾನೇ ಕುಗ್ಗಿಸಿಕೊಳ್ಳಬಾರದು; ಏಕೆಂದರೆ ತಾನೇ ತನಗೆ ಬಂಧು, ತಾನೇ ತನಗೆ ಶತ್ರು."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बन्धुरात्माऽऽत्मनस्तस्य",
+        "येनात्मैवात्मना जितः",
+        "अनात्मनस्तु शत्रुत्वे",
+        "वर्तेतात्मैव शत्रुवत्"
+      ],
+      "meaning": {
+        "en": "The self is the friend of one who has conquered the self by the self; but for one without self-mastery, the self acts like an enemy.",
+        "kn": "ತನ್ನನ್ನು ತಾನೇ ಗೆದ್ದವನಿಗೆ ಅವನ ಆತ್ಮವೇ ಬಂಧು; ಆತ್ಮಸಂಯಮವಿಲ್ಲದವನಿಗೆ ಅವನ ಆತ್ಮವೇ ಶತ್ರುವಿನಂತೆ ವರ್ತಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "जितात्मनः प्रशान्तस्य",
+        "परमात्मा समाहितः",
+        "शीतोष्णसुखदुःखेषु",
+        "तथा मानापमानयोः"
+      ],
+      "meaning": {
+        "en": "For one who has conquered the self and is at peace, the Supreme Self is steady in cold and heat, pleasure and pain, and in honour and dishonour.",
+        "kn": "ಆತ್ಮವನ್ನು ಗೆದ್ದ ಪ್ರಶಾಂತನಿಗೆ ಚಳಿ-ಬಿಸಿ, ಸುಖ-ದುಃಖ, ಮಾನ-ಅಪಮಾನಗಳಲ್ಲಿ ಪರಮಾತ್ಮನು ಸಮಾಹಿತನಾಗಿರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ज्ञानविज्ञानतृप्तात्मा",
+        "कूटस्थो विजितेन्द्रियः",
+        "युक्त इत्युच्यते योगी",
+        "समलोष्टाश्मकाञ्चनः"
+      ],
+      "meaning": {
+        "en": "The yogi who is satisfied with knowledge and realization, unshaken, with senses conquered, to whom a clod, a stone and gold are alike, is said to be steadfast.",
+        "kn": "ಜ್ಞಾನ-ವಿಜ್ಞಾನಗಳಿಂದ ತೃಪ್ತನಾದ, ಅಚಲನಾದ, ಇಂದ್ರಿಯಗಳನ್ನು ಗೆದ್ದ, ಮಣ್ಣಿನ ಹೆಂಟೆ, ಕಲ್ಲು, ಚಿನ್ನ ಇವುಗಳನ್ನು ಸಮನಾಗಿ ಕಾಣುವ ಯೋಗಿಯನ್ನು ಯುಕ್ತ ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सुहृन्मित्रार्युदासीन-",
+        "मध्यस्थद्वेष्यबन्धुषु",
+        "साधुष्वपि च पापेषु",
+        "समबुद्धिर्विशिष्यते"
+      ],
+      "meaning": {
+        "en": "One who has equal regard for well-wishers, friends, enemies, the indifferent, the neutral, the hateful, relatives, the good and even the sinful excels.",
+        "kn": "ಹಿತೈಷಿ, ಮಿತ್ರ, ಶತ್ರು, ಉದಾಸೀನ, ಮಧ್ಯಸ್ಥ, ದ್ವೇಷಿ, ಬಂಧು, ಸಾಧುಗಳು ಮತ್ತು ಪಾಪಿಗಳಲ್ಲಿ ಸಮಬುದ್ಧಿಯುಳ್ಳವನು ಶ್ರೇಷ್ಠ."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "योगी युञ्जीत सतत-",
+        "मात्मानं रहसि स्थितः",
+        "एकाकी यतचित्तात्मा",
+        "निराशीरपरिग्रहः"
+      ],
+      "meaning": {
+        "en": "The yogi should constantly practise concentration, staying in a secluded place, alone, with mind and body controlled, free from desires and possessions.",
+        "kn": "ಯೋಗಿಯು ಏಕಾಂತದಲ್ಲಿ ಏಕಾಕಿಯಾಗಿ, ಮನಸ್ಸು-ದೇಹವನ್ನು ನಿಗ್ರಹಿಸಿ, ಆಸೆ ಮತ್ತು ಪರಿಗ್ರಹವಿಲ್ಲದೆ ಸತತವಾಗಿ ಆತ್ಮನಲ್ಲಿ ಮನಸ್ಸನ್ನು ನಿಲ್ಲಿಸಬೇಕು."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "शुचौ देशे प्रतिष्ठाप्य",
+        "स्थिरमासनमात्मनः",
+        "नात्युच्छ्रितं नातिनीचं",
+        "चैलाजिनकुशोत्तरम्"
+      ],
+      "meaning": {
+        "en": "In a clean place, he should set up for himself a firm seat, neither too high nor too low, covered with cloth, deerskin and kusha grass.",
+        "kn": "ಶುದ್ಧವಾದ ಸ್ಥಳದಲ್ಲಿ, ತುಂಬಾ ಎತ್ತರವೂ ಅಲ್ಲದ ತುಂಬಾ ಕೆಳಗೂ ಅಲ್ಲದ, ಬಟ್ಟೆ, ಜಿಂಕೆ ಚರ್ಮ ಮತ್ತು ದರ್ಭೆಯಿಂದ ಹೊದಿಸಿದ ಸ್ಥಿರ ಆಸನವನ್ನು ತನಗಾಗಿ ಸ್ಥಾಪಿಸಿ,"
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तत्रैकाग्रं मनः कृत्वा",
+        "यतचित्तेन्द्रियक्रियः",
+        "उपविश्यासने युञ्ज्या-",
+        "द्योगमात्मविशुद्धये"
+      ],
+      "meaning": {
+        "en": "Seated there, making the mind one-pointed, with the activity of mind and senses controlled, he should practise yoga for the purification of the self.",
+        "kn": "ಅಲ್ಲಿ ಆ ಆಸನದಲ್ಲಿ ಕುಳಿತು, ಮನಸ್ಸನ್ನು ಏಕಾಗ್ರಗೊಳಿಸಿ, ಮನಸ್ಸು-ಇಂದ್ರಿಯಗಳ ಚಟುವಟಿಕೆಯನ್ನು ನಿಗ್ರಹಿಸಿ, ಆತ್ಮಶುದ್ಧಿಗಾಗಿ ಯೋಗಾಭ್ಯಾಸ ಮಾಡಬೇಕು."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "समं कायशिरोग्रीवं",
+        "धारयन्नचलं स्थिरः",
+        "संप्रेक्ष्य नासिकाग्रं स्वं",
+        "दिशश्चानवलोकयन्"
+      ],
+      "meaning": {
+        "en": "Holding the body, head and neck erect, still and steady, gazing at the tip of his nose and not looking around,",
+        "kn": "ದೇಹ, ತಲೆ, ಕುತ್ತಿಗೆಯನ್ನು ನೇರವಾಗಿ, ಅಚಲವಾಗಿ, ಸ್ಥಿರವಾಗಿ ಇಟ್ಟುಕೊಂಡು, ತನ್ನ ಮೂಗಿನ ತುದಿಯನ್ನು ನೋಡುತ್ತಾ, ಬೇರೆ ದಿಕ್ಕುಗಳನ್ನು ನೋಡದೆ,"
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रशान्तात्मा विगतभी-",
+        "र्ब्रह्मचारिव्रते स्थितः",
+        "मनः संयम्य मच्चित्तो",
+        "युक्त आसीत मत्परः"
+      ],
+      "meaning": {
+        "en": "with a peaceful mind, free from fear, firm in the vow of self-restraint, controlling the mind, thinking of Me, he should sit united with Me, intent on Me.",
+        "kn": "ಪ್ರಶಾಂತ ಮನಸ್ಸಿನಿಂದ, ಭಯವಿಲ್ಲದೆ, ಬ್ರಹ್ಮಚರ್ಯ ವ್ರತದಲ್ಲಿ ನೆಲೆಸಿ, ಮನಸ್ಸನ್ನು ನಿಗ್ರಹಿಸಿ, ನನ್ನಲ್ಲೇ ಚಿತ್ತವಿಟ್ಟು, ನನ್ನನ್ನೇ ಪರಮ ಗುರಿಯಾಗಿ ಹೊಂದಿ ಕುಳಿತಿರಬೇಕು."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "युञ्जन्नेवं सदाऽऽत्मानं",
+        "योगी नियतमानसः",
+        "शान्तिं निर्वाणपरमां",
+        "मत्संस्थामधिगच्छति"
+      ],
+      "meaning": {
+        "en": "Thus constantly keeping the mind steady, the yogi of controlled mind attains the peace that culminates in liberation, which abides in Me.",
+        "kn": "ಹೀಗೆ ಸದಾ ಮನಸ್ಸನ್ನು ಸ್ಥಿರಗೊಳಿಸುವ ನಿಯತ ಮನಸ್ಸಿನ ಯೋಗಿಯು ನಿರ್ವಾಣವೇ ಪರಮ ಗುರಿಯಾದ, ನನ್ನಲ್ಲಿ ನೆಲೆಸಿರುವ ಶಾಂತಿಯನ್ನು ಪಡೆಯುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नात्यश्नतस्तु योगोऽस्ति",
+        "न चैकान्तमनश्नतः",
+        "न चातिस्वप्नशीलस्य",
+        "जाग्रतो नैव चार्जुन"
+      ],
+      "meaning": {
+        "en": "Yoga is not for one who eats too much, nor for one who does not eat at all; nor for one who sleeps too much, nor for one who stays awake, O Arjuna.",
+        "kn": "ಅರ್ಜುನಾ, ಬಹಳ ತಿನ್ನುವವನಿಗೆ ಯೋಗವಿಲ್ಲ, ಏನೂ ತಿನ್ನದವನಿಗೂ ಇಲ್ಲ; ಬಹಳ ನಿದ್ರಿಸುವವನಿಗೂ ಇಲ್ಲ, ಎಚ್ಚರವಾಗಿಯೇ ಇರುವವನಿಗೂ ಇಲ್ಲ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "युक्ताहारविहारस्य",
+        "युक्तचेष्टस्य कर्मसु",
+        "युक्तस्वप्नावबोधस्य",
+        "योगो भवति दुःखहा"
+      ],
+      "meaning": {
+        "en": "For one who is moderate in food and recreation, moderate in effort in actions, and moderate in sleep and waking, yoga becomes the destroyer of sorrow.",
+        "kn": "ಆಹಾರ-ವಿಹಾರಗಳಲ್ಲಿ ಮಿತವಿರುವ, ಕರ್ಮಗಳಲ್ಲಿ ಮಿತ ಪ್ರಯತ್ನವಿರುವ, ನಿದ್ರೆ-ಎಚ್ಚರಗಳಲ್ಲಿ ಮಿತವಿರುವವನಿಗೆ ಯೋಗ ದುಃಖನಾಶಕವಾಗುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यदा विनियतं चित्त-",
+        "मात्मन्येवावतिष्ठते",
+        "निःस्पृहः सर्वकामेभ्यो",
+        "युक्त इत्युच्यते तदा"
+      ],
+      "meaning": {
+        "en": "When the controlled mind rests in the Self alone, free from longing for all desires, then one is said to be steady in yoga.",
+        "kn": "ನಿಗ್ರಹಿಸಿದ ಚಿತ್ತವು ಆತ್ಮನಲ್ಲೇ ನೆಲೆಸಿ, ಎಲ್ಲ ಆಸೆಗಳಲ್ಲಿ ಹಂಬಲವಿಲ್ಲದಾಗ, ಆಗ ಅವನನ್ನು ಯುಕ್ತ (ಯೋಗದಲ್ಲಿ ನೆಲೆಸಿದವನು) ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यथा दीपो निवातस्थो",
+        "नेङ्गते सोपमा स्मृता",
+        "योगिनो यतचित्तस्य",
+        "युञ्जतो योगमात्मनः"
+      ],
+      "meaning": {
+        "en": "As a lamp in a windless place does not flicker, so is the simile recalled for the yogi of controlled mind practising yoga of the Self.",
+        "kn": "ಗಾಳಿಯಿಲ್ಲದ ಸ್ಥಳದಲ್ಲಿರುವ ದೀಪ ಹೇಗೆ ಅಲುಗಾಡುವುದಿಲ್ಲವೋ, ಆತ್ಮಯೋಗದಲ್ಲಿ ತೊಡಗಿದ ಯತಚಿತ್ತ ಯೋಗಿಗೆ ಅದೇ ಉಪಮೆ ಎಂದು ನೆನಪಿಸಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यत्रोपरमते चित्तं",
+        "निरुद्धं योगसेवया",
+        "यत्र चैवात्मनाऽऽत्मानं",
+        "पश्यन्नात्मनि तुष्यति"
+      ],
+      "meaning": {
+        "en": "When the mind, restrained by the practice of yoga, becomes still, and when seeing the Self by the self one is content in the Self,",
+        "kn": "ಯೋಗಾಭ್ಯಾಸದಿಂದ ನಿರೋಧಿಸಲ್ಪಟ್ಟ ಚಿತ್ತ ಎಲ್ಲಿ ಶಾಂತವಾಗುತ್ತದೆಯೋ, ಎಲ್ಲಿ ತನ್ನಿಂದಲೇ ತನ್ನನ್ನು ಕಂಡು ಆತ್ಮನಲ್ಲಿ ತೃಪ್ತನಾಗುತ್ತಾನೋ,"
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सुखमात्यन्तिकं यत्त-",
+        "द्बुद्धिग्राह्यमतीन्द्रियम्",
+        "वेत्ति यत्र न चैवायं",
+        "स्थितश्चलति तत्त्वतः"
+      ],
+      "meaning": {
+        "en": "when one knows that boundless happiness, grasped by the intellect and beyond the senses, and being established in which one never departs from the truth,",
+        "kn": "ಬುದ್ಧಿಯಿಂದ ಗ್ರಹಿಸಬಹುದಾದ, ಇಂದ್ರಿಯಗಳಿಗೆ ಮೀರಿದ ಯಾವ ಅನಂತ ಸುಖವನ್ನು ತಿಳಿಯುತ್ತಾನೋ, ಯಾವುದರಲ್ಲಿ ನೆಲೆಸಿದವನು ತತ್ತ್ವದಿಂದ ಚಲಿಸುವುದಿಲ್ಲವೋ,"
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यं लब्ध्वा चापरं लाभं",
+        "मन्यते नाधिकं ततः",
+        "यस्मिन्स्थितो न दुःखेन",
+        "गुरुणापि विचाल्यते"
+      ],
+      "meaning": {
+        "en": "and having gained which one thinks no other gain greater, and established in which one is not shaken even by heavy sorrow:",
+        "kn": "ಯಾವುದನ್ನು ಪಡೆದ ಮೇಲೆ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಲಾಭವಿಲ್ಲವೆಂದು ಭಾವಿಸುತ್ತಾನೋ, ಯಾವುದರಲ್ಲಿ ನೆಲೆಸಿದವನು ದೊಡ್ಡ ದುಃಖದಿಂದಲೂ ವಿಚಲಿತನಾಗುವುದಿಲ್ಲವೋ,"
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तं विद्याद् दुःखसंयोग-",
+        "वियोगं योगसंज्ञितम्",
+        "स निश्चयेन योक्तव्यो",
+        "योगोऽनिर्विण्णचेतसा"
+      ],
+      "meaning": {
+        "en": "know that to be what is called yoga, the severance of contact with sorrow. This yoga should be practised with determination and with an undiscouraged mind.",
+        "kn": "ಅದನ್ನು ದುಃಖದ ಸಂಯೋಗದಿಂದ ವಿಯೋಗ, ಯೋಗ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸ್ಥಿತಿ ಎಂದು ತಿಳಿ. ಆ ಯೋಗವನ್ನು ನಿಶ್ಚಯದಿಂದ, ಬೇಸರವಿಲ್ಲದ ಮನಸ್ಸಿನಿಂದ ಅಭ್ಯಾಸ ಮಾಡಬೇಕು."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सङ्कल्पप्रभवान्कामां-",
+        "स्त्यक्त्वा सर्वानशेषतः",
+        "मनसैवेन्द्रियग्रामं",
+        "विनियम्य समन्ततः"
+      ],
+      "meaning": {
+        "en": "Giving up completely all desires born of willful intention, and restraining all the senses on every side by the mind alone,",
+        "kn": "ಸಂಕಲ್ಪದಿಂದ ಹುಟ್ಟುವ ಎಲ್ಲ ಆಸೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತ್ಯಜಿಸಿ, ಮನಸ್ಸಿನಿಂದಲೇ ಇಂದ್ರಿಯ ಸಮೂಹವನ್ನು ಎಲ್ಲ ಕಡೆಗಳಿಂದ ನಿಯಂತ್ರಿಸಿ,"
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "शनैः शनैरुपरमे-",
+        "द् बुद्ध्या धृतिगृहीतया",
+        "आत्मसंस्थं मनः कृत्वा",
+        "न किञ्चिदपि चिन्तयेत्"
+      ],
+      "meaning": {
+        "en": "one should gradually become still by an intellect held firm with steadiness; having fixed the mind in the Self, one should not think of anything at all.",
+        "kn": "ಧೈರ್ಯದಿಂದ ಹಿಡಿದ ಬುದ್ಧಿಯಿಂದ ಕ್ರಮೇಣ ಶಾಂತನಾಗಬೇಕು; ಮನಸ್ಸನ್ನು ಆತ್ಮನಲ್ಲಿ ನಿಲ್ಲಿಸಿ ಏನನ್ನೂ ಚಿಂತಿಸಬಾರದು."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यतो यतो निश्चरति",
+        "मनश्चञ्चलमस्थिरम्",
+        "ततस्ततो नियम्यैत-",
+        "दात्मन्येव वशं नयेत्"
+      ],
+      "meaning": {
+        "en": "Wherever the restless, unsteady mind wanders, from there one should restrain it and bring it under the control of the Self alone.",
+        "kn": "ಚಂಚಲ, ಅಸ್ಥಿರ ಮನಸ್ಸು ಎಲ್ಲೆಲ್ಲಿ ಹೊರಟು ಹೋಗುತ್ತದೋ, ಅಲ್ಲಲ್ಲಿಂದ ಅದನ್ನು ನಿಗ್ರಹಿಸಿ ಆತ್ಮನ ವಶಕ್ಕೇ ತರಬೇಕು."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रशान्तमनसं ह्येनं",
+        "योगिनं सुखमुत्तमम्",
+        "उपैति शान्तरजसं",
+        "ब्रह्मभूतमकल्मषम्"
+      ],
+      "meaning": {
+        "en": "For supreme happiness comes to this yogi whose mind is perfectly calm, whose passion is stilled, who has become Brahman and is free from sin.",
+        "kn": "ಪ್ರಶಾಂತ ಮನಸ್ಸಿನ, ರಜೋಗುಣ ಶಾಂತವಾದ, ಬ್ರಹ್ಮಭೂತನಾದ, ಪಾಪರಹಿತನಾದ ಈ ಯೋಗಿಗೆ ಉತ್ತಮ ಸುಖ ಬಂದು ಸೇರುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "युञ्जन्नेवं सदाऽऽत्मानं",
+        "योगी विगतकल्मषः",
+        "सुखेन ब्रह्मसंस्पर्श-",
+        "मत्यन्तं सुखमश्नुते"
+      ],
+      "meaning": {
+        "en": "Thus constantly uniting the self, the yogi free from sin easily enjoys the boundless happiness of contact with Brahman.",
+        "kn": "ಹೀಗೆ ಸದಾ ಆತ್ಮನನ್ನು ಯೋಗದಲ್ಲಿ ತೊಡಗಿಸುವ ಪಾಪರಹಿತ ಯೋಗಿಯು ಸುಲಭವಾಗಿ ಬ್ರಹ್ಮಸ್ಪರ್ಶದ ಅನಂತ ಸುಖವನ್ನು ಅನುಭವಿಸುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्वभूतस्थमात्मानं",
+        "सर्वभूतानि चात्मनि",
+        "ईक्षते योगयुक्तात्मा",
+        "सर्वत्र समदर्शनः"
+      ],
+      "meaning": {
+        "en": "One whose self is united by yoga sees the Self in all beings and all beings in the Self, seeing the same everywhere.",
+        "kn": "ಯೋಗಯುಕ್ತ ಆತ್ಮನು ಎಲ್ಲೆಡೆ ಸಮದೃಷ್ಟಿಯುಳ್ಳವನಾಗಿ, ಎಲ್ಲ ಜೀವಿಗಳಲ್ಲಿ ಆತ್ಮನನ್ನೂ ಆತ್ಮನಲ್ಲಿ ಎಲ್ಲ ಜೀವಿಗಳನ್ನೂ ಕಾಣುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 30,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यो मां पश्यति सर्वत्र",
+        "सर्वं च मयि पश्यति",
+        "तस्याहं न प्रणश्यामि",
+        "स च मे न प्रणश्यति"
+      ],
+      "meaning": {
+        "en": "One who sees Me everywhere and sees everything in Me, for such a one I am not lost, and that one is not lost to Me.",
+        "kn": "ಯಾರು ನನ್ನನ್ನು ಎಲ್ಲೆಡೆ ಕಾಣುತ್ತಾನೋ, ಎಲ್ಲವನ್ನೂ ನನ್ನಲ್ಲಿ ಕಾಣುತ್ತಾನೋ, ಅವನಿಗೆ ನಾನು ನಾಶವಾಗುವುದಿಲ್ಲ, ಅವನೂ ನನಗೆ ನಾಶವಾಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 31,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्वभूतस्थितं यो मां",
+        "भजत्येकत्वमास्थितः",
+        "सर्वथा वर्तमानोऽपि",
+        "स योगी मयि वर्तते"
+      ],
+      "meaning": {
+        "en": "The yogi who, established in oneness, worships Me as dwelling in all beings, lives in Me, however he may be living.",
+        "kn": "ಏಕತ್ವದಲ್ಲಿ ನೆಲೆಸಿ ಸರ್ವಭೂತಗಳಲ್ಲಿರುವ ನನ್ನನ್ನು ಭಜಿಸುವ ಯೋಗಿಯು ಹೇಗೆ ವರ್ತಿಸುತ್ತಿದ್ದರೂ ನನ್ನಲ್ಲೇ ಇರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 32,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आत्मौपम्येन सर्वत्र",
+        "समं पश्यति योऽर्जुन",
+        "सुखं वा यदि वा दुःखं",
+        "सः योगी परमो मतः"
+      ],
+      "meaning": {
+        "en": "One who sees the same everywhere by comparison with oneself, whether in pleasure or pain, O Arjuna, is considered the highest yogi.",
+        "kn": "ಅರ್ಜುನಾ, ತನ್ನೊಂದಿಗೆ ಹೋಲಿಸಿ ಸುಖವಾಗಲಿ ದುಃಖವಾಗಲಿ ಎಲ್ಲೆಡೆ ಸಮವಾಗಿ ಕಾಣುವವನು ಪರಮ ಯೋಗಿ ಎಂದು ಪರಿಗಣಿಸಲ್ಪಟ್ಟಿದ್ದಾನೆ."
+      }
+    },
+    {
+      "verse": 33,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "योऽयं योगस्त्वया प्रोक्तः",
+        "साम्येन मधुसूदन",
+        "एतस्याहं न पश्यामि",
+        "चञ्चलत्वात् स्थितिं स्थिराम्"
+      ],
+      "meaning": {
+        "en": "Arjuna said: This yoga of equanimity that You have taught, O Madhusudana, I do not see a steady footing for it, because of the restlessness of the mind.",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಮಧುಸೂದನಾ, ನೀನು ಸಮತ್ವದಿಂದ ಹೇಳಿದ ಈ ಯೋಗದ ಸ್ಥಿರ ಸ್ಥಿತಿಯನ್ನು ಮನಸ್ಸಿನ ಚಂಚಲತೆಯಿಂದ ನಾನು ಕಾಣುತ್ತಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 34,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "चञ्चलं हि मनः कृष्ण",
+        "प्रमाथि बलवद्दृढम्",
+        "तस्याहं निग्रहं मन्ये",
+        "वायोरिव सुदुष्करम्"
+      ],
+      "meaning": {
+        "en": "For the mind is restless, turbulent, strong and stubborn, O Krishna; I think it is as hard to control as the wind.",
+        "kn": "ಕೃಷ್ಣಾ, ಮನಸ್ಸು ಚಂಚಲ, ಪ್ರಕ್ಷುಬ್ಧ, ಬಲವಾದದ್ದು, ಹಠಮಾರಿ; ಅದನ್ನು ನಿಗ್ರಹಿಸುವುದು ಗಾಳಿಯನ್ನು ಹಿಡಿಯುವಷ್ಟೇ ಕಷ್ಟ ಎಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 35,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "असंशयं महाबाहो",
+        "मनो दुर्निग्रहं चलं",
+        "अभ्यासेन तु कौन्तेय",
+        "वैराग्येण च गृह्यते"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Without doubt, O mighty-armed, the mind is restless and hard to restrain; but by practice and by dispassion, O son of Kunti, it can be held.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಮಹಾಬಾಹುವೇ, ಮನಸ್ಸು ಚಂಚಲ ಮತ್ತು ನಿಗ್ರಹಿಸಲು ಕಷ್ಟ ಎಂಬುದು ಸಂದೇಹವಿಲ್ಲ; ಆದರೆ ಕೌಂತೇಯಾ, ಅಭ್ಯಾಸ ಮತ್ತು ವೈರಾಗ್ಯದಿಂದ ಅದನ್ನು ಹಿಡಿಯಬಹುದು."
+      }
+    },
+    {
+      "verse": 36,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "असंयतात्मना योगो",
+        "दुष्प्राप इति मे मतिः",
+        "वश्यात्मना तु यतता",
+        "शक्योऽवाप्तुमुपायतः"
+      ],
+      "meaning": {
+        "en": "Yoga is hard to attain for one whose self is not controlled; this is My view. But one who is self-controlled and strives can attain it by the right means.",
+        "kn": "ಆತ್ಮಸಂಯಮವಿಲ್ಲದವನಿಗೆ ಯೋಗ ಸಿಗುವುದು ಕಷ್ಟ ಎಂಬುದು ನನ್ನ ಅಭಿಪ್ರಾಯ; ಆದರೆ ಮನಸ್ಸನ್ನು ವಶಪಡಿಸಿಕೊಂಡು ಪ್ರಯತ್ನಿಸುವವನು ಸರಿಯಾದ ಉಪಾಯದಿಂದ ಅದನ್ನು ಪಡೆಯಬಹುದು."
+      }
+    },
+    {
+      "verse": 37,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "अयतिः श्रद्धयोपेतो",
+        "योगाच्चलितमानसः",
+        "अप्राप्य योगसंसिद्धिं",
+        "कां गतिं कृष्ण गच्छति"
+      ],
+      "meaning": {
+        "en": "Arjuna said: One who has faith but does not strive, whose mind wanders from yoga and who fails to reach perfection in yoga, what end does he come to, O Krishna?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಶ್ರದ್ಧೆಯುಳ್ಳವನಾಗಿದ್ದರೂ ಪ್ರಯತ್ನ ಸಾಲದೆ, ಮನಸ್ಸು ಯೋಗದಿಂದ ಚಲಿಸಿ, ಯೋಗಸಿದ್ಧಿಯನ್ನು ಪಡೆಯದವನು ಕೃಷ್ಣಾ, ಯಾವ ಗತಿಯನ್ನು ಹೊಂದುತ್ತಾನೆ?"
+      }
+    },
+    {
+      "verse": 38,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कच्चिन्नोभयविभ्रष्ट-",
+        "श्छिन्नाभ्रमिव नश्यति",
+        "अप्रतिष्ठो महाबाहो",
+        "विमूढो ब्रह्मणः पथि"
+      ],
+      "meaning": {
+        "en": "Fallen from both, does he not perish like a broken cloud, without support, O mighty-armed, deluded on the path of Brahman?",
+        "kn": "ಮಹಾಬಾಹುವೇ, ಎರಡರಿಂದಲೂ ಭ್ರಷ್ಟನಾದ ಅವನು, ಆಧಾರವಿಲ್ಲದೆ ಬ್ರಹ್ಮಮಾರ್ಗದಲ್ಲಿ ಮೂಢನಾಗಿ, ಹರಿದ ಮೋಡದಂತೆ ನಾಶವಾಗುವುದಿಲ್ಲವೇ?"
+      }
+    },
+    {
+      "verse": 39,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एतन्मे संशयं कृष्ण",
+        "छेत्तुमर्हस्यशेषतः",
+        "त्वदन्यः संशयस्यास्य",
+        "छेत्ता न ह्युपपद्यते"
+      ],
+      "meaning": {
+        "en": "You should dispel this doubt of mine completely, O Krishna; there is no one other than You who can remove this doubt.",
+        "kn": "ಕೃಷ್ಣಾ, ನನ್ನ ಈ ಸಂಶಯವನ್ನು ನೀನು ಸಂಪೂರ್ಣವಾಗಿ ಕತ್ತರಿಸಬೇಕು; ನಿನ್ನ ಹೊರತು ಈ ಸಂಶಯವನ್ನು ಕತ್ತರಿಸುವವನು ಬೇರೆ ಯಾರೂ ಇಲ್ಲ."
+      }
+    },
+    {
+      "verse": 40,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "पार्थ नैवेह नामुत्र",
+        "विनाशस्तस्य विद्यते",
+        "नहि कल्याणकृत्कश्चि-",
+        "द्दुर्गतिं तात गच्छति"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: O Partha, there is no destruction for him either here or hereafter; no one who does good, my friend, ever comes to a bad end.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಪಾರ್ಥಾ, ಅವನಿಗೆ ಇಲ್ಲಿಯಾಗಲಿ ಮುಂದಾಗಲಿ ನಾಶವಿಲ್ಲ; ಮಿತ್ರನೇ, ಒಳ್ಳೆಯದನ್ನು ಮಾಡುವ ಯಾರೂ ದುರ್ಗತಿಗೆ ಹೋಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 41,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्राप्य पुण्यकृतां लोका-",
+        "नुषित्वा शाश्वतीः समाः",
+        "शुचीनां श्रीमतां गेहे",
+        "योगभ्रष्टोऽभिजायते"
+      ],
+      "meaning": {
+        "en": "Having attained the worlds of the righteous and dwelt there for many years, one fallen from yoga is born in the house of the pure and prosperous.",
+        "kn": "ಯೋಗಭ್ರಷ್ಟನು ಪುಣ್ಯಾತ್ಮರ ಲೋಕಗಳನ್ನು ಪಡೆದು, ಅನೇಕ ವರ್ಷಗಳ ಕಾಲ ಅಲ್ಲಿ ವಾಸಿಸಿ, ಶುದ್ಧರೂ ಸಂಪನ್ನರೂ ಆದವರ ಮನೆಯಲ್ಲಿ ಹುಟ್ಟುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 42,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अथवा योगिनामेव",
+        "कुले भवति धीमताम्",
+        "एतद्धि दुर्लभतरं",
+        "लोके जन्म यदीदृशम्"
+      ],
+      "meaning": {
+        "en": "Or he is born in the family of wise yogis themselves; such a birth is very hard to obtain in this world.",
+        "kn": "ಅಥವಾ ಜ್ಞಾನಿಗಳಾದ ಯೋಗಿಗಳ ಕುಲದಲ್ಲೇ ಹುಟ್ಟುತ್ತಾನೆ; ಇಂತಹ ಜನ್ಮ ಲೋಕದಲ್ಲಿ ಬಹಳ ದುರ್ಲಭ."
+      }
+    },
+    {
+      "verse": 43,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तत्र तं बुद्धिसंयोगं",
+        "लभते पौर्वदेहिकम्",
+        "यतते च ततो भूयः",
+        "संसिद्धौ कुरुनन्दन"
+      ],
+      "meaning": {
+        "en": "There he regains the understanding acquired in his previous life, and strives again for perfection from that point, O joy of the Kurus.",
+        "kn": "ಅಲ್ಲಿ ಅವನು ಹಿಂದಿನ ದೇಹದಲ್ಲಿ ಪಡೆದ ಬುದ್ಧಿಸಂಯೋಗವನ್ನು ಮತ್ತೆ ಪಡೆಯುತ್ತಾನೆ; ಕುರುನಂದನಾ, ಅಲ್ಲಿಂದ ಸಂಸಿದ್ಧಿಗಾಗಿ ಮತ್ತೆ ಹೆಚ್ಚು ಪ್ರಯತ್ನಿಸುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 44,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "पूर्वाभ्यासेन तेनैव",
+        "ह्रियते ह्यवशोऽपि सः",
+        "जिज्ञासुरपि योगस्य",
+        "शब्दब्रह्मातिवर्तते"
+      ],
+      "meaning": {
+        "en": "By that very earlier practice he is carried on even against his will; even one who merely wishes to know yoga goes beyond the Vedic word.",
+        "kn": "ಆ ಹಿಂದಿನ ಅಭ್ಯಾಸದಿಂದಲೇ ಅವನು ಅವಶನಾಗಿಯೂ ಸೆಳೆಯಲ್ಪಡುತ್ತಾನೆ; ಯೋಗವನ್ನು ತಿಳಿಯಲು ಬಯಸುವವನು ಕೂಡ ವೇದದ ಶಬ್ದಬ್ರಹ್ಮವನ್ನು ಮೀರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 45,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रयत्नाद्यतमानस्तु",
+        "योगी संशुद्धकिल्बिषः",
+        "अनेकजन्मसंसिद्ध-",
+        "स्ततो याति परां गतिम्"
+      ],
+      "meaning": {
+        "en": "But the yogi who strives with effort, cleansed of sin, perfected through many births, then reaches the highest goal.",
+        "kn": "ಆದರೆ ಪ್ರಯತ್ನದಿಂದ ಶ್ರಮಿಸುವ, ಪಾಪಗಳನ್ನು ತೊಳೆದುಕೊಂಡ, ಅನೇಕ ಜನ್ಮಗಳಿಂದ ಸಿದ್ಧಿ ಪಡೆದ ಯೋಗಿಯು ಆಗ ಪರಮ ಗತಿಯನ್ನು ಹೊಂದುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 46,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तपस्विभ्योऽधिको योगी",
+        "ज्ञानिभ्योऽपि मतोऽधिकः",
+        "कर्मिभ्यश्चाधिको योगी",
+        "तस्माद्योगी भवार्जुन"
+      ],
+      "meaning": {
+        "en": "The yogi is greater than the ascetics, and is thought greater even than the learned; the yogi is greater than those who perform rites. Therefore be a yogi, O Arjuna.",
+        "kn": "ಯೋಗಿಯು ತಪಸ್ವಿಗಳಿಗಿಂತ ಶ್ರೇಷ್ಠ, ಜ್ಞಾನಿಗಳಿಗಿಂತಲೂ ಶ್ರೇಷ್ಠ ಎಂದು ಭಾವಿಸಲಾಗಿದೆ; ಕರ್ಮಿಗಳಿಗಿಂತಲೂ ಯೋಗಿ ಶ್ರೇಷ್ಠ. ಆದ್ದರಿಂದ ಅರ್ಜುನಾ, ಯೋಗಿಯಾಗು."
+      }
+    },
+    {
+      "verse": 47,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "योगिनामपि सर्वेषां",
+        "मद्गतेनान्तरात्मना",
+        "श्रद्धावान्भजते यो मां",
+        "स मे युक्ततमो मतः"
+      ],
+      "meaning": {
+        "en": "And of all yogis, the one who, with inner self absorbed in Me, worships Me with faith, I consider the most united.",
+        "kn": "ಎಲ್ಲ ಯೋಗಿಗಳಲ್ಲೂ, ನನ್ನಲ್ಲೇ ನೆಲೆಸಿದ ಅಂತರಾತ್ಮದಿಂದ ಶ್ರದ್ಧೆಯಿಂದ ನನ್ನನ್ನು ಭಜಿಸುವವನು ಅತ್ಯಂತ ಯುಕ್ತನು ಎಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ."
+      }
+    }
+  ]
+}

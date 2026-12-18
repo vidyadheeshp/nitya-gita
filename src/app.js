@@ -23,16 +23,38 @@ if (Number(root.dataset.unlock) > Date.now()) {
   document.getElementById('locked').hidden = false;
 }
 
-const list = document.querySelectorAll('.archive li');
-if (list.length) {
-  for (const li of list) if (Number(li.dataset.at) > Date.now()) li.remove();
-  const newest = document.querySelector('.archive li a');
-  if (newest && document.getElementById('today')) {
-    const today = document.getElementById('today');
-    today.href = newest.href;
-    today.hidden = false;
+const now = Date.now();
+const DAY = 86_400_000;
+
+// Home page: the button to the newest open shloka.
+const todayBtn = document.getElementById('today');
+if (todayBtn) {
+  const open = JSON.parse(todayBtn.dataset.list).filter(([, at]) => at <= now);
+  if (open.length) {
+    todayBtn.href = `d/${open.at(-1)[0]}/`;
+    todayBtn.hidden = false;
     document.getElementById('soon').hidden = true;
   }
+}
+
+// Chapter cards: how many shlokas are open, shown as a progress bar.
+for (const card of document.querySelectorAll('.ch[data-ats]')) {
+  const open = card.dataset.ats.split(',').filter(Boolean).filter((at) => Number(at) <= now).length;
+  const total = Number(card.dataset.total);
+  const reviewCopy = card.style.getPropertyValue('--pct') !== '0%';
+  if (!reviewCopy) {
+    card.style.setProperty('--pct', `${Math.round((open / total) * 100)}%`);
+    const meta = card.querySelector('.chmeta');
+    if (open) meta.insertAdjacentHTML('beforeend', `<span class="openn">${open} open</span>`);
+  }
+  if (!open && !reviewCopy) card.classList.add('soon');
+}
+
+// Chapter page: tiles that are not open yet are greyed out; today's tile gets a gold ring.
+for (const tile of document.querySelectorAll('.tile[data-at]')) {
+  const at = Number(tile.dataset.at);
+  if (at > now) { tile.classList.add('soon'); tile.removeAttribute('href'); }
+  else if (at > 0 && now - at < DAY) tile.classList.add('today');
 }
 
 const forward = document.getElementById('forward');

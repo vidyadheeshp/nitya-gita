@@ -1,0 +1,643 @@
+{
+  "chapter": 10,
+  "name": {
+    "sa": "विभूतियोगः",
+    "en": "Vibhuti Yoga",
+    "kn": "ವಿಭೂತಿಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "भूय एव महाबाहो",
+        "शृणु मे परमं वचः",
+        "यत्तेऽहं प्रीयमाणाय",
+        "वक्ष्यामि हितकाम्यया"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Again, O mighty-armed, hear My supreme word, which I shall speak to you, who are delighted, out of desire for your welfare.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಮಹಾಬಾಹುವೇ, ಮತ್ತೆ ನನ್ನ ಪರಮ ವಚನವನ್ನು ಕೇಳು; ಸಂತೋಷಪಡುವ ನಿನಗೆ ಹಿತವನ್ನು ಬಯಸಿ ಅದನ್ನು ಹೇಳುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न मे विदुः सुरगणाः",
+        "प्रभवं न महर्षयः",
+        "अहमादिर्हि देवानां",
+        "महर्षीणां च सर्वशः"
+      ],
+      "meaning": {
+        "en": "Neither the hosts of gods nor the great sages know My origin; for I am the source of the gods and the great sages in every way.",
+        "kn": "ನನ್ನ ಉತ್ಪತ್ತಿಯನ್ನು ದೇವತೆಗಳ ಗಣಗಳಾಗಲಿ ಮಹರ್ಷಿಗಳಾಗಲಿ ಅರಿಯರು; ಏಕೆಂದರೆ ನಾನೇ ದೇವತೆಗಳಿಗೂ ಮಹರ್ಷಿಗಳಿಗೂ ಎಲ್ಲ ವಿಧದಲ್ಲೂ ಆದಿ."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यो मामजमनादिं च",
+        "वेत्ति लोकमहेश्वरम्",
+        "असम्मूढः स मर्त्येषु",
+        "सर्वपापैः प्रमुच्यते"
+      ],
+      "meaning": {
+        "en": "One who knows Me as unborn, beginningless and the great Lord of the worlds is undeluded among mortals and freed from all sins.",
+        "kn": "ನನ್ನನ್ನು ಜನ್ಮರಹಿತನೂ ಅನಾದಿಯೂ ಲೋಕಮಹೇಶ್ವರನೂ ಎಂದು ತಿಳಿದವನು, ಮನುಷ್ಯರಲ್ಲಿ ಮೋಹರಹಿತನಾಗಿ, ಎಲ್ಲ ಪಾಪಗಳಿಂದ ಮುಕ್ತನಾಗುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बुद्धिर्ज्ञानमसंमोहः",
+        "क्षमा सत्यं दमः शमः",
+        "सुखं दुःखं भवोऽभावो",
+        "भयं चाभयमेव च"
+      ],
+      "meaning": {
+        "en": "Intelligence, knowledge, freedom from delusion, forbearance, truth, self-control, calm, pleasure and pain, existence and non-existence, fear and fearlessness,",
+        "kn": "ಬುದ್ಧಿ, ಜ್ಞಾನ, ಮೋಹರಾಹಿತ್ಯ, ಕ್ಷಮೆ, ಸತ್ಯ, ದಮ, ಶಮ, ಸುಖ-ದುಃಖ, ಹುಟ್ಟು-ಸಾವು, ಭಯ ಮತ್ತು ಅಭಯ,"
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अहिंसा समता तुष्टि-",
+        "स्तपो दानं यशोऽयशः",
+        "भवन्ति भावा भूतानां",
+        "मत्त एव पृथग्विधाः"
+      ],
+      "meaning": {
+        "en": "non-violence, equanimity, contentment, austerity, charity, fame and infamy: the various states of beings arise from Me alone.",
+        "kn": "ಅಹಿಂಸೆ, ಸಮತೆ, ತೃಪ್ತಿ, ತಪಸ್ಸು, ದಾನ, ಯಶಸ್ಸು, ಅಪಯಶಸ್ಸು: ಜೀವಿಗಳ ಈ ವಿವಿಧ ಭಾವಗಳು ನನ್ನಿಂದಲೇ ಉಂಟಾಗುತ್ತವೆ."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "महर्षयः सप्त पूर्वे",
+        "चत्वारो मनवस्तथा",
+        "मद्भावा मानसा जाता",
+        "येषां लोक इमाः प्रजाः"
+      ],
+      "meaning": {
+        "en": "The seven great sages of old and the four Manus, born of My mind and sharing My nature, from whom these creatures in the world descend.",
+        "kn": "ಹಿಂದಿನ ಏಳು ಮಹರ್ಷಿಗಳು ಮತ್ತು ನಾಲ್ವರು ಮನುಗಳು ನನ್ನ ಭಾವವುಳ್ಳವರಾಗಿ ನನ್ನ ಮನಸ್ಸಿನಿಂದ ಹುಟ್ಟಿದರು; ಅವರಿಂದ ಈ ಲೋಕದ ಪ್ರಜೆಗಳು ಹುಟ್ಟಿದರು."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एतां विभूतिं योगं च",
+        "मम यो वेत्ति तत्त्वतः",
+        "सोऽविकम्पेन योगेन",
+        "युज्यते नात्र संशयः"
+      ],
+      "meaning": {
+        "en": "One who truly knows this glory and yoga of Mine is united by unshakable yoga; of this there is no doubt.",
+        "kn": "ನನ್ನ ಈ ವಿಭೂತಿಯನ್ನೂ ಯೋಗವನ್ನೂ ತತ್ತ್ವತಃ ತಿಳಿದವನು ಅಚಲ ಯೋಗದಿಂದ ಕೂಡುತ್ತಾನೆ; ಇದರಲ್ಲಿ ಸಂಶಯವಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अहं सर्वस्य प्रभवो",
+        "मत्तः सर्वं प्रवर्तते",
+        "इति मत्वा भजन्ते मां",
+        "बुधा भावसमन्विताः"
+      ],
+      "meaning": {
+        "en": "I am the source of all; from Me everything proceeds. Knowing this, the wise worship Me, filled with devotion.",
+        "kn": "ನಾನು ಎಲ್ಲದರ ಉತ್ಪತ್ತಿ ಸ್ಥಾನ; ನನ್ನಿಂದಲೇ ಎಲ್ಲವೂ ಪ್ರವರ್ತಿಸುತ್ತದೆ ಎಂದು ತಿಳಿದು ಜ್ಞಾನಿಗಳು ಭಾವಪೂರ್ಣರಾಗಿ ನನ್ನನ್ನು ಭಜಿಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मच्चित्ता मद्गतप्राणा",
+        "बोधयन्तः परस्परम्",
+        "कथयन्तश्च मां नित्यं",
+        "तुष्यन्ति च रमन्ति च"
+      ],
+      "meaning": {
+        "en": "With minds on Me and lives devoted to Me, enlightening one another and always speaking of Me, they are content and delight in Me.",
+        "kn": "ನನ್ನಲ್ಲೇ ಚಿತ್ತ, ನನ್ನಲ್ಲೇ ಪ್ರಾಣ ಇಟ್ಟವರು ಪರಸ್ಪರ ತಿಳಿಸುತ್ತಾ, ನನ್ನ ಬಗ್ಗೆ ಸದಾ ಮಾತನಾಡುತ್ತಾ ತೃಪ್ತರಾಗುತ್ತಾರೆ, ಆನಂದಿಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तेषां सततयुक्तानां",
+        "भजतां प्रीतिपूर्वकम्",
+        "ददामि बुद्धियोगं तं",
+        "येन मामुपयान्ति ते"
+      ],
+      "meaning": {
+        "en": "To those who are constantly devoted and worship with love, I give that yoga of understanding by which they come to Me.",
+        "kn": "ಸತತ ಯುಕ್ತರಾಗಿ ಪ್ರೀತಿಪೂರ್ವಕವಾಗಿ ಭಜಿಸುವ ಅವರಿಗೆ ನಾನು ಆ ಬುದ್ಧಿಯೋಗವನ್ನು ಕೊಡುತ್ತೇನೆ, ಅದರಿಂದ ಅವರು ನನ್ನನ್ನು ಸೇರುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तेषामेवानुकम्पार्थ-",
+        "महमज्ञानजं तमः",
+        "नाशयाम्यात्मभावस्थो",
+        "ज्ञानदीपेन भास्वता"
+      ],
+      "meaning": {
+        "en": "Out of compassion for them alone, dwelling in their hearts, I destroy the darkness born of ignorance with the shining lamp of knowledge.",
+        "kn": "ಅವರ ಮೇಲಿನ ಅನುಕಂಪದಿಂದಲೇ, ಅವರ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಿ, ಪ್ರಕಾಶಮಾನವಾದ ಜ್ಞಾನದೀಪದಿಂದ ಅಜ್ಞಾನದಿಂದ ಹುಟ್ಟಿದ ಕತ್ತಲೆಯನ್ನು ನಾನು ನಾಶಮಾಡುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "परं ब्रह्म परं धाम",
+        "पवित्रं परमं भवान्",
+        "पुरुषं शाश्वतं दिव्य-",
+        "मादिदेवमजं विभुम्"
+      ],
+      "meaning": {
+        "en": "Arjuna said: You are the Supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal god, unborn and all-pervading.",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ನೀನು ಪರಬ್ರಹ್ಮ, ಪರಮ ಧಾಮ, ಪರಮ ಪವಿತ್ರ; ಶಾಶ್ವತ, ದಿವ್ಯ ಪುರುಷ, ಆದಿದೇವ, ಜನ್ಮರಹಿತ, ವಿಭು."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आहुस्त्वामृषयः सर्वे",
+        "देवर्षिर्नारदस्तथा",
+        "असितो देवलो व्यासः",
+        "स्वयं चैव ब्रवीषि मे"
+      ],
+      "meaning": {
+        "en": "All the sages declare You so, and so do the divine sage Narada, Asita, Devala and Vyasa; and You Yourself tell me so.",
+        "kn": "ಎಲ್ಲ ಋಷಿಗಳೂ, ದೇವರ್ಷಿ ನಾರದನೂ, ಅಸಿತ, ದೇವಲ, ವ್ಯಾಸರೂ ನಿನ್ನನ್ನು ಹೀಗೆ ಹೇಳುತ್ತಾರೆ; ನೀನೇ ಸ್ವತಃ ನನಗೆ ಹೇಳುತ್ತಿರುವೆ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्वमेतदृतं मन्ये",
+        "यन्मां वदसि केशव",
+        "न हि ते भगवन् व्यक्तिं",
+        "विदुर्देवा न दानवाः"
+      ],
+      "meaning": {
+        "en": "I believe all this that You tell me to be true, O Keshava; for neither the gods nor the demons, O Lord, know Your manifestation.",
+        "kn": "ಕೇಶವಾ, ನೀನು ನನಗೆ ಹೇಳುವ ಈ ಎಲ್ಲವನ್ನೂ ಸತ್ಯವೆಂದು ನಂಬುತ್ತೇನೆ; ಭಗವನ್, ನಿನ್ನ ಪ್ರಕಟರೂಪವನ್ನು ದೇವತೆಗಳಾಗಲಿ ದಾನವರಾಗಲಿ ಅರಿಯರು."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "स्वयमेवात्मनाऽत्मानं",
+        "वेत्थ त्वं पुरुषोत्तम",
+        "भूतभावन भूतेश",
+        "देवदेव जगत्पते"
+      ],
+      "meaning": {
+        "en": "You alone know Yourself by Yourself, O Supreme Person, source of beings, Lord of beings, God of gods, Lord of the world.",
+        "kn": "ಪುರುಷೋತ್ತಮಾ, ಭೂತಭಾವನ, ಭೂತೇಶ, ದೇವದೇವ, ಜಗತ್ಪತಿ, ನಿನ್ನನ್ನು ನೀನೇ ನಿನ್ನಿಂದಲೇ ತಿಳಿದಿರುವೆ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "वक्तुमर्हस्यशेषेण",
+        "दिव्या ह्यात्मविभूतयः",
+        "याभिर्विभूतिभिर्लोका-",
+        "निमांस्त्वं व्याप्य तिष्ठसि"
+      ],
+      "meaning": {
+        "en": "You should tell me fully of Your divine glories, by which glories You pervade and abide in these worlds.",
+        "kn": "ಯಾವ ವಿಭೂತಿಗಳಿಂದ ನೀನು ಈ ಲೋಕಗಳನ್ನು ವ್ಯಾಪಿಸಿ ನೆಲೆಸಿರುವೆಯೋ, ನಿನ್ನ ಆ ದಿವ್ಯ ಆತ್ಮವಿಭೂತಿಗಳನ್ನು ನೀನು ಸಂಪೂರ್ಣವಾಗಿ ಹೇಳಬೇಕು."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कथं विद्यामहं योगिं-",
+        "स्त्वां सदा परिचिन्तयन्",
+        "केषु केषु च भावेषु",
+        "चिन्त्योऽसि भगवन्मया"
+      ],
+      "meaning": {
+        "en": "How shall I know You, O yogi, by constantly meditating on You? And in which various forms are You to be thought of by me, O Lord?",
+        "kn": "ಯೋಗಿನ್, ನಿನ್ನನ್ನು ಸದಾ ಚಿಂತಿಸುತ್ತಾ ನಾನು ನಿನ್ನನ್ನು ಹೇಗೆ ತಿಳಿಯಲಿ? ಭಗವನ್, ಯಾವ ಯಾವ ಭಾವಗಳಲ್ಲಿ ನಾನು ನಿನ್ನನ್ನು ಧ್ಯಾನಿಸಬೇಕು?"
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "विस्तरेणात्मनो योगं",
+        "विभूतिं च जनार्दन",
+        "भूयः कथय तृप्तिर्हि",
+        "शृण्वतो नास्ति मेऽमृतम्"
+      ],
+      "meaning": {
+        "en": "Describe again in detail Your yoga and Your glories, O Janardana; for I am not satisfied with hearing Your nectar-like words.",
+        "kn": "ಜನಾರ್ದನಾ, ನಿನ್ನ ಯೋಗವನ್ನೂ ವಿಭೂತಿಯನ್ನೂ ಮತ್ತೆ ವಿಸ್ತಾರವಾಗಿ ಹೇಳು; ಅಮೃತದಂತಹ ನಿನ್ನ ಮಾತನ್ನು ಕೇಳಿ ನನಗೆ ತೃಪ್ತಿಯೇ ಇಲ್ಲ."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "हन्त ते कथयिष्यामि",
+        "दिव्या ह्यात्मविभूतयः",
+        "प्राधान्यतः कुरुश्रेष्ठ",
+        "नास्त्यन्तो विस्तरस्य मे"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Very well, I shall tell you of My divine glories, the chief ones, O best of the Kurus; for there is no end to their detail.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಆಯಿತು, ಕುರುಶ್ರೇಷ್ಠಾ, ನನ್ನ ದಿವ್ಯ ವಿಭೂತಿಗಳನ್ನು ಪ್ರಮುಖವಾದವುಗಳನ್ನು ಹೇಳುತ್ತೇನೆ; ಏಕೆಂದರೆ ನನ್ನ ವಿಸ್ತಾರಕ್ಕೆ ಅಂತ್ಯವಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अहमात्मा गुडाकेश",
+        "सर्वभूताशयस्थितः",
+        "अहमादिश्च मध्यं च",
+        "भूतानामन्त एव च"
+      ],
+      "meaning": {
+        "en": "I am the Self, O Gudakesha, dwelling in the heart of all beings; I am the beginning, the middle and the end of beings.",
+        "kn": "ಗುಡಾಕೇಶಾ, ನಾನು ಎಲ್ಲ ಜೀವಿಗಳ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಿರುವ ಆತ್ಮ; ಜೀವಿಗಳ ಆದಿ, ಮಧ್ಯ ಮತ್ತು ಅಂತ್ಯವೂ ನಾನೇ."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आदित्यानामहं विष्णु-",
+        "र्ज्योतिषां रविरंशुमान्",
+        "मरीचिर्मरुतामस्मि",
+        "नक्षत्राणामहं शशी"
+      ],
+      "meaning": {
+        "en": "Among the Adityas I am Vishnu; among lights, the radiant sun; I am Marici among the Maruts, and among the stars, the moon.",
+        "kn": "ಆದಿತ್ಯರಲ್ಲಿ ನಾನು ವಿಷ್ಣು; ಬೆಳಗುವವುಗಳಲ್ಲಿ ಕಿರಣಗಳ ಸೂರ್ಯ; ಮರುತ್ತುಗಳಲ್ಲಿ ಮರೀಚಿ; ನಕ್ಷತ್ರಗಳಲ್ಲಿ ಚಂದ್ರ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "वेदानां सामवेदोऽस्मि",
+        "देवानामस्मि वासवः",
+        "इन्द्रियाणां मनश्चास्मि",
+        "भूतानामस्मि चेतना"
+      ],
+      "meaning": {
+        "en": "Among the Vedas I am the Sama Veda; among the gods, Indra; among the senses, the mind; and in beings, consciousness.",
+        "kn": "ವೇದಗಳಲ್ಲಿ ಸಾಮವೇದ; ದೇವತೆಗಳಲ್ಲಿ ಇಂದ್ರ; ಇಂದ್ರಿಯಗಳಲ್ಲಿ ಮನಸ್ಸು; ಜೀವಿಗಳಲ್ಲಿ ಚೇತನ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "रुद्राणां शङ्करश्चास्मि",
+        "वित्तेशो यक्षरक्षसाम्",
+        "वसूनां पावकश्चास्मि",
+        "मेरुः शिखरिणामहम्"
+      ],
+      "meaning": {
+        "en": "Among the Rudras I am Shankara; among the Yakshas and Rakshasas, Kubera; among the Vasus, Agni; and among mountains, Meru.",
+        "kn": "ರುದ್ರರಲ್ಲಿ ಶಂಕರ; ಯಕ್ಷ-ರಾಕ್ಷಸರಲ್ಲಿ ಕುಬೇರ; ವಸುಗಳಲ್ಲಿ ಅಗ್ನಿ; ಪರ್ವತಗಳಲ್ಲಿ ಮೇರು."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "पुरोधसां च मुख्यं मां",
+        "विद्धि पार्थ बृहस्पतिम्",
+        "सेनानीनामहं स्कन्दः",
+        "सरसामस्मि सागरः"
+      ],
+      "meaning": {
+        "en": "Know Me, O Partha, as Brihaspati, the chief of priests; among generals I am Skanda; among bodies of water, the ocean.",
+        "kn": "ಪಾರ್ಥಾ, ಪುರೋಹಿತರಲ್ಲಿ ಮುಖ್ಯನಾದ ಬೃಹಸ್ಪತಿ ನಾನೆಂದು ತಿಳಿ; ಸೇನಾಪತಿಗಳಲ್ಲಿ ಸ್ಕಂದ; ಜಲಾಶಯಗಳಲ್ಲಿ ಸಾಗರ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "महर्षीणां भृगुरहं",
+        "गिरामस्म्येकमक्षरम्",
+        "यज्ञानां जपयज्ञोऽस्मि",
+        "स्थावराणां हिमालयः"
+      ],
+      "meaning": {
+        "en": "Among great sages I am Bhrigu; among words, the single syllable Om; among sacrifices, the sacrifice of silent repetition; among immovable things, the Himalaya.",
+        "kn": "ಮಹರ್ಷಿಗಳಲ್ಲಿ ಭೃಗು; ವಾಕ್ಯಗಳಲ್ಲಿ ಏಕಾಕ್ಷರ (ಓಂ); ಯಜ್ಞಗಳಲ್ಲಿ ಜಪಯಜ್ಞ; ಸ್ಥಿರವಾದವುಗಳಲ್ಲಿ ಹಿಮಾಲಯ."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अश्वत्थः सर्ववृक्षाणां",
+        "देवर्षीणां च नारदः",
+        "गन्धर्वाणां चित्ररथः",
+        "सिद्धानां कपिलो मुनिः"
+      ],
+      "meaning": {
+        "en": "Among all trees I am the peepal (ashvattha); among divine sages, Narada; among Gandharvas, Chitraratha; among the perfected, the sage Kapila.",
+        "kn": "ಎಲ್ಲ ವೃಕ್ಷಗಳಲ್ಲಿ ಅಶ್ವತ್ಥ; ದೇವರ್ಷಿಗಳಲ್ಲಿ ನಾರದ; ಗಂಧರ್ವರಲ್ಲಿ ಚಿತ್ರರಥ; ಸಿದ್ಧರಲ್ಲಿ ಕಪಿಲ ಮುನಿ."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "उच्चैःश्रवसमश्वानां",
+        "विद्धि माममृतोद्भवम्",
+        "ऐरावतं गजेन्द्राणां",
+        "नराणां च नराधिपम्"
+      ],
+      "meaning": {
+        "en": "Know Me among horses as Ucchaihshravas, born of the nectar; among lordly elephants, Airavata; and among men, the king.",
+        "kn": "ಕುದುರೆಗಳಲ್ಲಿ ಅಮೃತದಿಂದ ಹುಟ್ಟಿದ ಉಚ್ಚೈಃಶ್ರವಸ್ಸು ನಾನು; ಗಜೇಂದ್ರರಲ್ಲಿ ಐರಾವತ; ಮನುಷ್ಯರಲ್ಲಿ ರಾಜ."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आयुधानामहं वज्रं",
+        "धेनूनामस्मि कामधुक्",
+        "प्रजनश्चास्मि कन्दर्पः",
+        "सर्पाणामस्मि वासुकिः"
+      ],
+      "meaning": {
+        "en": "Among weapons I am the thunderbolt; among cows, the wish-fulfilling cow; I am Kandarpa, the cause of offspring; among serpents, Vasuki.",
+        "kn": "ಆಯುಧಗಳಲ್ಲಿ ವಜ್ರ; ಹಸುಗಳಲ್ಲಿ ಕಾಮಧೇನು; ಸಂತಾನೋತ್ಪತ್ತಿಗೆ ಕಾರಣನಾದ ಕಂದರ್ಪ (ಕಾಮ); ಸರ್ಪಗಳಲ್ಲಿ ವಾಸುಕಿ."
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अनन्तश्चास्मि नागानां",
+        "वरुणो यादसामहम्",
+        "पितॄणामर्यमा चास्मि",
+        "यमः संयमतामहम्"
+      ],
+      "meaning": {
+        "en": "Among nagas I am Ananta; among water beings, Varuna; among ancestors, Aryaman; and among those who restrain, Yama.",
+        "kn": "ನಾಗಗಳಲ್ಲಿ ಅನಂತ; ಜಲಜೀವಿಗಳಲ್ಲಿ ವರುಣ; ಪಿತೃಗಳಲ್ಲಿ ಅರ್ಯಮಾ; ನಿಗ್ರಹಿಸುವವರಲ್ಲಿ ಯಮ."
+      }
+    },
+    {
+      "verse": 30,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रह्लादश्चास्मि दैत्यानां",
+        "कालः कलयतामहम्",
+        "मृगाणां च मृगेन्द्रोऽहं",
+        "वैनतेयश्च पक्षिणाम्"
+      ],
+      "meaning": {
+        "en": "Among the demons I am Prahlada; among reckoners, Time; among beasts, the lion; and among birds, Garuda.",
+        "kn": "ದೈತ್ಯರಲ್ಲಿ ಪ್ರಹ್ಲಾದ; ಎಣಿಸುವವುಗಳಲ್ಲಿ ಕಾಲ; ಮೃಗಗಳಲ್ಲಿ ಸಿಂಹ; ಪಕ್ಷಿಗಳಲ್ಲಿ ಗರುಡ."
+      }
+    },
+    {
+      "verse": 31,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "पवनः पवतामस्मि",
+        "रामः शस्त्रभृतामहम्",
+        "झषाणां मकरश्चास्मि",
+        "स्रोतसामस्मि जाह्नवी"
+      ],
+      "meaning": {
+        "en": "Among purifiers I am the wind; among wielders of weapons, Rama; among fishes, the shark; and among rivers, the Ganga.",
+        "kn": "ಪವಿತ್ರಗೊಳಿಸುವವುಗಳಲ್ಲಿ ವಾಯು; ಶಸ್ತ್ರಧಾರಿಗಳಲ್ಲಿ ರಾಮ; ಮೀನುಗಳಲ್ಲಿ ಮಕರ; ನದಿಗಳಲ್ಲಿ ಗಂಗೆ."
+      }
+    },
+    {
+      "verse": 32,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्गाणामादिरन्तश्च",
+        "मध्यं चैवाहमर्जुन",
+        "अध्यात्मविद्या विद्यानां",
+        "वादः प्रवदतामहम्"
+      ],
+      "meaning": {
+        "en": "Of creations I am the beginning, the end and the middle, O Arjuna; of sciences, the science of the Self; and of debaters, the debate itself.",
+        "kn": "ಅರ್ಜುನಾ, ಸೃಷ್ಟಿಗಳ ಆದಿ, ಅಂತ್ಯ ಮತ್ತು ಮಧ್ಯವೂ ನಾನೇ; ವಿದ್ಯೆಗಳಲ್ಲಿ ಅಧ್ಯಾತ್ಮವಿದ್ಯೆ; ವಾದಿಸುವವರಲ್ಲಿ ವಾದ."
+      }
+    },
+    {
+      "verse": 33,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अक्षराणामकारोऽस्मि",
+        "द्वन्द्वः सामासिकस्य च",
+        "अहमेवाक्षयः कालो",
+        "धाताऽहं विश्वतोमुखः"
+      ],
+      "meaning": {
+        "en": "Of letters I am the letter A; of compounds, the dvandva; I am the inexhaustible Time; I am the Creator facing every direction.",
+        "kn": "ಅಕ್ಷರಗಳಲ್ಲಿ ಅಕಾರ; ಸಮಾಸಗಳಲ್ಲಿ ದ್ವಂದ್ವ; ಅಕ್ಷಯವಾದ ಕಾಲವೂ ನಾನೇ; ಎಲ್ಲ ದಿಕ್ಕುಗಳಿಗೆ ಮುಖವುಳ್ಳ ಧಾತನೂ ನಾನೇ."
+      }
+    },
+    {
+      "verse": 34,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मृत्युः सर्वहरश्चाह-",
+        "मुद्भवश्च भविष्यताम्",
+        "कीर्तिः श्रीर्वाक्च नारीणां",
+        "स्मृतिर्मेधा धृतिः क्षमा"
+      ],
+      "meaning": {
+        "en": "I am all-devouring death and the origin of what is yet to be; among feminine qualities I am fame, prosperity, speech, memory, intelligence, steadfastness and forbearance.",
+        "kn": "ಎಲ್ಲವನ್ನೂ ಹರಣ ಮಾಡುವ ಮೃತ್ಯುವೂ, ಮುಂದೆ ಆಗುವವುಗಳ ಉತ್ಪತ್ತಿಯೂ ನಾನೇ; ಸ್ತ್ರೀಯರಲ್ಲಿ ಕೀರ್ತಿ, ಶ್ರೀ, ವಾಕ್, ಸ್ಮೃತಿ, ಮೇಧಾ, ಧೃತಿ, ಕ್ಷಮೆ."
+      }
+    },
+    {
+      "verse": 35,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बृहत्साम तथा साम्नां",
+        "गायत्री छन्दसामहम्",
+        "मासानां मार्गशीर्षोऽह-",
+        "मृतूनां कुसुमाकरः"
+      ],
+      "meaning": {
+        "en": "Among Sama hymns I am the Brihat-sama; among metres, the Gayatri; among months, Margashirsha; among seasons, spring.",
+        "kn": "ಸಾಮಗಳಲ್ಲಿ ಬೃಹತ್ಸಾಮ; ಛಂದಸ್ಸುಗಳಲ್ಲಿ ಗಾಯತ್ರಿ; ತಿಂಗಳುಗಳಲ್ಲಿ ಮಾರ್ಗಶೀರ್ಷ; ಋತುಗಳಲ್ಲಿ ವಸಂತ."
+      }
+    },
+    {
+      "verse": 36,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "द्यूतं छलयतामस्मि",
+        "तेजस्तेजस्विनामहम्",
+        "जयोऽस्मि व्यवसायोऽस्मि",
+        "सत्त्वं सत्त्ववतामहम्"
+      ],
+      "meaning": {
+        "en": "Of the deceitful I am gambling; of the splendid, splendour; I am victory, I am resolve; and I am the goodness (sattva) of the good.",
+        "kn": "ವಂಚಕರಲ್ಲಿ ದ್ಯೂತ (ಜೂಜು); ತೇಜಸ್ವಿಗಳಲ್ಲಿ ತೇಜಸ್ಸು; ನಾನೇ ಜಯ, ನಾನೇ ನಿಶ್ಚಯ; ಸತ್ತ್ವವುಳ್ಳವರಲ್ಲಿ ಸತ್ತ್ವ."
+      }
+    },
+    {
+      "verse": 37,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "वृष्णीनां वासुदेवोऽस्मि",
+        "पाण्डवानां धनंजयः",
+        "मुनीनामप्यहं व्यासः",
+        "कवीनामुशना कविः"
+      ],
+      "meaning": {
+        "en": "Among the Vrishnis I am Vasudeva; among the Pandavas, Dhananjaya; among sages, Vyasa; and among poets, the poet Ushanas.",
+        "kn": "ವೃಷ್ಣಿಗಳಲ್ಲಿ ವಾಸುದೇವ; ಪಾಂಡವರಲ್ಲಿ ಧನಂಜಯ; ಮುನಿಗಳಲ್ಲಿ ವ್ಯಾಸ; ಕವಿಗಳಲ್ಲಿ ಕವಿ ಉಶನಸ್ (ಶುಕ್ರಾಚಾರ್ಯ)."
+      }
+    },
+    {
+      "verse": 38,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "दण्डो दमयतामस्मि",
+        "नीतिरस्मि जिगीषताम्",
+        "मौनं चैवास्मि गुह्यानां",
+        "ज्ञानं ज्ञानवतामहम्"
+      ],
+      "meaning": {
+        "en": "Of those who punish I am the rod; of those who seek to conquer, statecraft; of secrets I am silence; and of the knowers I am knowledge.",
+        "kn": "ದಂಡ ನೀಡುವವರಲ್ಲಿ ದಂಡ; ಗೆಲ್ಲಲು ಬಯಸುವವರಲ್ಲಿ ನೀತಿ; ಗುಟ್ಟುಗಳಲ್ಲಿ ಮೌನ; ಜ್ಞಾನಿಗಳಲ್ಲಿ ಜ್ಞಾನ."
+      }
+    },
+    {
+      "verse": 39,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यच्चापि सर्वभूतानां",
+        "बीजं तदहमर्जुन",
+        "न तदस्ति विना यत्स्या-",
+        "न्मया भूतं चराचरम्"
+      ],
+      "meaning": {
+        "en": "And whatever is the seed of all beings, that I am, O Arjuna; there is nothing moving or unmoving that can exist without Me.",
+        "kn": "ಅರ್ಜುನಾ, ಎಲ್ಲ ಜೀವಿಗಳ ಬೀಜವೂ ನಾನೇ; ನನ್ನನ್ನು ಬಿಟ್ಟು ಇರಬಲ್ಲ ಚರಾಚರ ವಸ್ತು ಯಾವುದೂ ಇಲ್ಲ."
+      }
+    },
+    {
+      "verse": 40,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नान्तोऽस्ति मम दिव्यानां",
+        "विभूतीनां परंतप",
+        "एष तूद्देशतः प्रोक्तो",
+        "विभूतेर्विस्तरो मया"
+      ],
+      "meaning": {
+        "en": "There is no end to My divine glories, O scorcher of foes; this is only a brief account of the extent of My glory.",
+        "kn": "ಪರಂತಪಾ, ನನ್ನ ದಿವ್ಯ ವಿಭೂತಿಗಳಿಗೆ ಅಂತ್ಯವಿಲ್ಲ; ಈ ವಿಭೂತಿಯ ವಿಸ್ತಾರವನ್ನು ನಾನು ಸಂಕ್ಷೇಪವಾಗಿ ಮಾತ್ರ ಹೇಳಿದ್ದೇನೆ."
+      }
+    },
+    {
+      "verse": 41,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यद्यद्विभूतिमत्सत्त्वं",
+        "श्रीमदूर्जितमेव वा",
+        "तत्तदेवावगच्छ त्वं",
+        "मम तेजोंऽशसंभवम्"
+      ],
+      "meaning": {
+        "en": "Whatever being is glorious, prosperous or vigorous, know that to have arisen from a fragment of My splendour.",
+        "kn": "ಯಾವ ಜೀವಿ ವಿಭೂತಿಯುಳ್ಳದ್ದೋ, ಶ್ರೀಮಂತವೋ, ಶಕ್ತಿಶಾಲಿಯೋ ಅದು ನನ್ನ ತೇಜಸ್ಸಿನ ಒಂದು ಅಂಶದಿಂದ ಹುಟ್ಟಿದ್ದು ಎಂದು ನೀನು ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 42,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अथवा बहुनैतेन",
+        "किं ज्ञातेन तवार्जुन",
+        "विष्टभ्याहमिदं कृत्स्न-",
+        "मेकांशेन स्थितो जगत्"
+      ],
+      "meaning": {
+        "en": "Or what need is there, O Arjuna, for all this detailed knowledge? I stand sustaining this entire world with a single fragment of Myself.",
+        "kn": "ಅಥವಾ ಅರ್ಜುನಾ, ಈ ಬಹಳ ತಿಳಿವಳಿಕೆಯಿಂದ ನಿನಗೇನು? ನಾನು ಈ ಇಡೀ ಜಗತ್ತನ್ನು ನನ್ನ ಒಂದೇ ಅಂಶದಿಂದ ಧರಿಸಿ ನಿಂತಿದ್ದೇನೆ."
+      }
+    }
+  ]
+}

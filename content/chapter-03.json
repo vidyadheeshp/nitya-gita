@@ -1,0 +1,659 @@
+{
+  "chapter": 3,
+  "name": {
+    "sa": "कर्मयोगः",
+    "en": "Karma Yoga",
+    "kn": "ಕರ್ಮಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "ज्यायसी चेत्कर्मणस्ते",
+        "मता बुद्धिर्जनार्दन",
+        "तत्किं कर्मणि घोरे मां",
+        "नियोजयसि केशव"
+      ],
+      "meaning": {
+        "en": "Arjuna said: If you consider understanding superior to action, O Janardana, then why do you urge me to this terrible action, O Keshava?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಜನಾರ್ದನಾ, ಕರ್ಮಕ್ಕಿಂತ ಜ್ಞಾನವೇ ಶ್ರೇಷ್ಠ ಎಂದು ನೀನು ಭಾವಿಸಿದರೆ, ಕೇಶವಾ, ಹಾಗಾದರೆ ಈ ಘೋರ ಕರ್ಮದಲ್ಲಿ ನನ್ನನ್ನು ಏಕೆ ತೊಡಗಿಸುತ್ತೀಯೆ?"
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "व्यामिश्रेणेव वाक्येन",
+        "बुद्धिं मोहयसीव मे",
+        "तदेकं वद निश्चित्य",
+        "येन श्रेयोऽहमाप्नुयाम्"
+      ],
+      "meaning": {
+        "en": "With words that seem mixed up you seem to confuse my mind. Tell me one thing for certain, by which I may attain the highest good.",
+        "kn": "ಮಿಶ್ರವಾದಂತೆ ಕಾಣುವ ಮಾತುಗಳಿಂದ ನೀನು ನನ್ನ ಮನಸ್ಸನ್ನು ಗೊಂದಲಗೊಳಿಸುತ್ತಿರುವಂತಿದೆ. ನಾನು ಶ್ರೇಯಸ್ಸನ್ನು ಪಡೆಯುವಂತೆ ಒಂದನ್ನೇ ನಿಶ್ಚಯವಾಗಿ ಹೇಳು."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "लोकेऽस्मिन्द्विविधा निष्ठा",
+        "पुरा प्रोक्ता मयानघ",
+        "ज्ञानयोगेन सांख्यानां",
+        "कर्मयोगेन योगिनाम्"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: In this world, O sinless one, a twofold path was taught by Me long ago: the path of knowledge for the Sankhyas, and the path of action for the yogis.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಅನಘನೇ, ಈ ಲೋಕದಲ್ಲಿ ಎರಡು ವಿಧದ ನಿಷ್ಠೆಯನ್ನು ನಾನು ಹಿಂದೆ ಹೇಳಿದ್ದೇನೆ: ಸಾಂಖ್ಯರಿಗೆ ಜ್ಞಾನಯೋಗ, ಯೋಗಿಗಳಿಗೆ ಕರ್ಮಯೋಗ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न कर्मणामनारम्भा-",
+        "न्नैष्कर्म्यं पुरुषोऽश्नुते",
+        "न च संन्यसनादेव",
+        "सिद्धिं समधिगच्छति"
+      ],
+      "meaning": {
+        "en": "Not by abstaining from actions does a person reach freedom from action, nor by mere renunciation does one attain perfection.",
+        "kn": "ಕರ್ಮಗಳನ್ನು ಆರಂಭಿಸದೆ ಇರುವುದರಿಂದ ಮನುಷ್ಯನು ಕರ್ಮರಹಿತ ಸ್ಥಿತಿಯನ್ನು ಪಡೆಯುವುದಿಲ್ಲ; ಕೇವಲ ಸಂನ್ಯಾಸದಿಂದಲೂ ಸಿದ್ಧಿಯನ್ನು ಹೊಂದುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न हि कश्चित्क्षणमपि",
+        "जातु तिष्ठत्यकर्मकृत्",
+        "कार्यते ह्यवशः कर्म",
+        "सर्वः प्रकृतिजैर्गुणैः"
+      ],
+      "meaning": {
+        "en": "No one can remain even for a moment without doing action; everyone is made to act helplessly by the qualities born of nature.",
+        "kn": "ಯಾರೂ ಒಂದು ಕ್ಷಣವೂ ಕರ್ಮ ಮಾಡದೆ ಇರಲಾರರು; ಪ್ರಕೃತಿಯಿಂದ ಹುಟ್ಟಿದ ಗುಣಗಳಿಂದ ಎಲ್ಲರೂ ಅವಶರಾಗಿ ಕರ್ಮ ಮಾಡುವಂತೆ ಮಾಡಲ್ಪಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कर्मेन्द्रियाणि संयम्य",
+        "य आस्ते मनसा स्मरन्",
+        "इन्द्रियार्थान्विमूढात्मा",
+        "मिथ्याचारः स उच्यते"
+      ],
+      "meaning": {
+        "en": "One who restrains the organs of action but sits dwelling in the mind on the objects of the senses, deluded, is called a hypocrite.",
+        "kn": "ಕರ್ಮೇಂದ್ರಿಯಗಳನ್ನು ನಿಗ್ರಹಿಸಿ, ಮನಸ್ಸಿನಲ್ಲಿ ಇಂದ್ರಿಯ ವಿಷಯಗಳನ್ನು ನೆನೆಯುತ್ತಾ ಕುಳಿತವನು ಮೂಢನು; ಅವನನ್ನು ಮಿಥ್ಯಾಚಾರಿ (ಕಪಟಿ) ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यस्त्विन्द्रियाणि मनसा",
+        "नियम्यारभतेऽर्जुन",
+        "कर्मेन्द्रियैः कर्मयोग-",
+        "मसक्तः स विशिष्यते"
+      ],
+      "meaning": {
+        "en": "But one who controls the senses with the mind and, without attachment, engages the organs of action in karma yoga, O Arjuna, excels.",
+        "kn": "ಆದರೆ ಅರ್ಜುನಾ, ಮನಸ್ಸಿನಿಂದ ಇಂದ್ರಿಯಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ, ಆಸಕ್ತಿಯಿಲ್ಲದೆ ಕರ್ಮೇಂದ್ರಿಯಗಳಿಂದ ಕರ್ಮಯೋಗವನ್ನು ಆರಂಭಿಸುವವನು ಶ್ರೇಷ್ಠ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नियतं कुरु कर्म त्वं",
+        "कर्म ज्यायो ह्यकर्मणः",
+        "शरीरयात्रापि च ते",
+        "न प्रसिद्ध्येदकर्मणः"
+      ],
+      "meaning": {
+        "en": "Do your prescribed duty, for action is better than inaction; even the upkeep of your body would not be possible without action.",
+        "kn": "ನೀನು ನಿಯತ ಕರ್ಮವನ್ನು ಮಾಡು; ಕರ್ಮ ಮಾಡದಿರುವುದಕ್ಕಿಂತ ಮಾಡುವುದು ಶ್ರೇಷ್ಠ. ಕರ್ಮ ಮಾಡದಿದ್ದರೆ ನಿನ್ನ ದೇಹಯಾತ್ರೆಯೂ ನಡೆಯುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यज्ञार्थात्कर्मणोऽन्यत्र",
+        "लोकोऽयं कर्मबन्धनः",
+        "तदर्थं कर्म कौन्तेय",
+        "मुक्तसंगः समाचर"
+      ],
+      "meaning": {
+        "en": "Except for action done as sacrifice, this world is bound by action. So act for that purpose, O son of Kunti, free from attachment.",
+        "kn": "ಯಜ್ಞಕ್ಕಾಗಿ ಮಾಡುವ ಕರ್ಮವನ್ನು ಬಿಟ್ಟು ಇತರ ಕರ್ಮದಿಂದ ಈ ಲೋಕ ಬಂಧನಕ್ಕೊಳಗಾಗುತ್ತದೆ. ಆದ್ದರಿಂದ ಕೌಂತೇಯಾ, ಆಸಕ್ತಿ ಬಿಟ್ಟು ಅದಕ್ಕಾಗಿ ಕರ್ಮವನ್ನು ಮಾಡು."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सहयज्ञाः प्रजाः सृष्ट्वा",
+        "पुरोवाच प्रजापतिः",
+        "अनेन प्रसविष्यध्व-",
+        "मेष वोऽस्त्विष्टकामधुक्"
+      ],
+      "meaning": {
+        "en": "Having created beings together with sacrifice, Prajapati said in the beginning: “By this may you prosper; may this be the cow that grants your wishes.”",
+        "kn": "ಪ್ರಜಾಪತಿಯು ಆರಂಭದಲ್ಲಿ ಯಜ್ಞದೊಂದಿಗೆ ಪ್ರಜೆಗಳನ್ನು ಸೃಷ್ಟಿಸಿ ಹೇಳಿದನು: “ಇದರಿಂದ ನೀವು ವೃದ್ಧಿ ಹೊಂದಿರಿ; ಇದು ನಿಮ್ಮ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ಕರೆಯುವ ಕಾಮಧೇನುವಾಗಲಿ.”"
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "देवान्भावयतानेन",
+        "ते देवा भावयन्तु वः",
+        "परस्परं भावयन्तः",
+        "श्रेयः परमवाप्स्यथ"
+      ],
+      "meaning": {
+        "en": "“Nourish the gods with this, and may those gods nourish you. Nourishing one another, you will attain the highest good.”",
+        "kn": "“ಇದರಿಂದ ದೇವತೆಗಳನ್ನು ಪೋಷಿಸಿ; ಆ ದೇವತೆಗಳು ನಿಮ್ಮನ್ನು ಪೋಷಿಸಲಿ. ಪರಸ್ಪರ ಪೋಷಿಸುತ್ತಾ ಪರಮ ಶ್ರೇಯಸ್ಸನ್ನು ಪಡೆಯುವಿರಿ.”"
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "इष्टान्भोगान्हि वो देवा",
+        "दास्यन्ते यज्ञभाविताः",
+        "तैर्दत्तानप्रदायैभ्यो",
+        "यो भुङ्क्ते स्तेन एव सः"
+      ],
+      "meaning": {
+        "en": "The gods, nourished by sacrifice, will give you the enjoyments you desire. One who enjoys what they have given without offering anything in return is a thief.",
+        "kn": "ಯಜ್ಞದಿಂದ ಪೋಷಿತರಾದ ದೇವತೆಗಳು ನಿಮಗೆ ಇಷ್ಟವಾದ ಭೋಗಗಳನ್ನು ಕೊಡುವರು. ಅವರು ಕೊಟ್ಟದ್ದನ್ನು ಅವರಿಗೆ ಏನನ್ನೂ ಅರ್ಪಿಸದೆ ಅನುಭವಿಸುವವನು ಕಳ್ಳನೇ."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यज्ञशिष्टाशिनः सन्तो",
+        "मुच्यन्ते सर्वकिल्बिषैः",
+        "भुञ्जते ते त्वघं पापा",
+        "ये पचन्त्यात्मकारणात्"
+      ],
+      "meaning": {
+        "en": "The good who eat what remains from sacrifice are freed from all sins; but those sinful ones who cook only for themselves eat sin.",
+        "kn": "ಯಜ್ಞದ ಉಳಿಕೆಯನ್ನು ಉಣ್ಣುವ ಸತ್ಪುರುಷರು ಎಲ್ಲ ಪಾಪಗಳಿಂದ ಮುಕ್ತರಾಗುತ್ತಾರೆ; ತಮಗಾಗಿ ಮಾತ್ರ ಅಡುಗೆ ಮಾಡುವ ಪಾಪಿಗಳು ಪಾಪವನ್ನೇ ಉಣ್ಣುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अन्नाद्भवन्ति भूतानि",
+        "पर्जन्यादन्नसम्भवः",
+        "यज्ञाद्भवति पर्जन्यो",
+        "यज्ञः कर्मसमुद्भवः"
+      ],
+      "meaning": {
+        "en": "Beings come from food, food from rain, rain from sacrifice, and sacrifice from action.",
+        "kn": "ಅನ್ನದಿಂದ ಜೀವಿಗಳು ಉಂಟಾಗುತ್ತವೆ, ಮಳೆಯಿಂದ ಅನ್ನ ಉಂಟಾಗುತ್ತದೆ, ಯಜ್ಞದಿಂದ ಮಳೆ ಉಂಟಾಗುತ್ತದೆ, ಯಜ್ಞವು ಕರ್ಮದಿಂದ ಹುಟ್ಟುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कर्म ब्रह्मोद्भवं विद्धि",
+        "ब्रह्माक्षरसमुद्भवम्",
+        "तस्मात्सर्वगतं ब्रह्म",
+        "नित्यं यज्ञे प्रतिष्ठितम्"
+      ],
+      "meaning": {
+        "en": "Know that action arises from Brahman (the Veda), and the Veda from the Imperishable. Therefore the all-pervading Brahman is ever established in sacrifice.",
+        "kn": "ಕರ್ಮವು ಬ್ರಹ್ಮ (ವೇದ)ದಿಂದ ಹುಟ್ಟಿದೆ, ಬ್ರಹ್ಮವು ಅಕ್ಷರ (ಪರಮಾತ್ಮ)ದಿಂದ ಹುಟ್ಟಿದೆ ಎಂದು ತಿಳಿ. ಆದ್ದರಿಂದ ಸರ್ವವ್ಯಾಪಿ ಬ್ರಹ್ಮವು ಸದಾ ಯಜ್ಞದಲ್ಲಿ ನೆಲೆಸಿದೆ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एवं प्रवर्तितं चक्रं",
+        "नानुवर्तयतीह यः",
+        "अघायुरिन्द्रियारामो",
+        "मोघं पार्थ स जीवति"
+      ],
+      "meaning": {
+        "en": "One who does not follow the wheel thus set in motion, living in sin and delighting in the senses, lives in vain, O Partha.",
+        "kn": "ಪಾರ್ಥಾ, ಹೀಗೆ ಪ್ರವರ್ತಿಸಿದ ಚಕ್ರವನ್ನು ಇಲ್ಲಿ ಅನುಸರಿಸದವನು, ಪಾಪಜೀವಿಯಾಗಿ ಇಂದ್ರಿಯಸುಖದಲ್ಲಿ ರಮಿಸುವವನು, ವ್ಯರ್ಥವಾಗಿ ಬದುಕುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यस्त्वात्मरतिरेव स्या-",
+        "दात्मतृप्तश्च मानवः",
+        "आत्मन्येव च सन्तुष्ट-",
+        "स्तस्य कार्यं न विद्यते"
+      ],
+      "meaning": {
+        "en": "But the person who delights in the Self, is satisfied in the Self and content in the Self alone, has no duty left to perform.",
+        "kn": "ಆದರೆ ಆತ್ಮನಲ್ಲೇ ರತನಾಗಿ, ಆತ್ಮನಲ್ಲೇ ತೃಪ್ತನಾಗಿ, ಆತ್ಮನಲ್ಲೇ ಸಂತುಷ್ಟನಾಗಿರುವ ಮನುಷ್ಯನಿಗೆ ಮಾಡಬೇಕಾದ ಕರ್ತವ್ಯ ಉಳಿದಿರುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नैव तस्य कृतेनार्थो",
+        "नाकृतेनेह कश्चन",
+        "न चास्य सर्वभूतेषु",
+        "कश्चिदर्थव्यपाश्रयः"
+      ],
+      "meaning": {
+        "en": "Such a person has no interest in what is done or left undone here, and depends on no being for any purpose.",
+        "kn": "ಅವನಿಗೆ ಮಾಡುವುದರಿಂದ ಪ್ರಯೋಜನವಿಲ್ಲ, ಮಾಡದಿರುವುದರಿಂದಲೂ ಇಲ್ಲಿ ಏನೂ ಇಲ್ಲ; ಯಾವ ಪ್ರಯೋಜನಕ್ಕೂ ಅವನು ಯಾವ ಜೀವಿಯನ್ನೂ ಆಶ್ರಯಿಸುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्मादसक्तः सततं",
+        "कार्यं कर्म समाचर",
+        "असक्तो ह्याचरन्कर्म",
+        "परमाप्नोति पूरुषः"
+      ],
+      "meaning": {
+        "en": "Therefore, always perform your duty without attachment; for by acting without attachment a person attains the Supreme.",
+        "kn": "ಆದ್ದರಿಂದ ಆಸಕ್ತಿ ಬಿಟ್ಟು ಮಾಡಬೇಕಾದ ಕರ್ಮವನ್ನು ಸದಾ ಮಾಡು; ಆಸಕ್ತಿಯಿಲ್ಲದೆ ಕರ್ಮ ಮಾಡುವ ಮನುಷ್ಯನು ಪರಮಾತ್ಮನನ್ನು ಪಡೆಯುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कर्मणैव हि संसिद्धि-",
+        "मास्थिता जनकादयः",
+        "लोकसंग्रहमेवापि",
+        "संपश्यन्कर्तुमर्हसि"
+      ],
+      "meaning": {
+        "en": "Through action alone Janaka and others attained perfection. Looking also to the welfare of the world, you should act.",
+        "kn": "ಜನಕನೇ ಮೊದಲಾದವರು ಕರ್ಮದಿಂದಲೇ ಸಂಸಿದ್ಧಿಯನ್ನು ಪಡೆದರು. ಲೋಕಸಂಗ್ರಹವನ್ನು (ಲೋಕದ ಹಿತವನ್ನು) ಗಮನದಲ್ಲಿಟ್ಟುಕೊಂಡಾದರೂ ನೀನು ಕರ್ಮ ಮಾಡಬೇಕು."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यद्यदाचरति श्रेष्ठ-",
+        "स्तत्तदेवेतरो जनः",
+        "स यत्प्रमाणं कुरुते",
+        "लोकस्तदनुवर्तते"
+      ],
+      "meaning": {
+        "en": "Whatever a great person does, others follow; whatever standard he sets, the world follows.",
+        "kn": "ಶ್ರೇಷ್ಠನು ಏನೇನು ಆಚರಿಸುತ್ತಾನೋ ಅದನ್ನೇ ಇತರ ಜನರು ಅನುಸರಿಸುತ್ತಾರೆ; ಅವನು ಯಾವುದನ್ನು ಪ್ರಮಾಣ ಮಾಡುತ್ತಾನೋ ಅದನ್ನು ಲೋಕ ಅನುಸರಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न मे पार्थास्ति कर्तव्यं",
+        "त्रिषु लोकेषु किञ्चन",
+        "नानवाप्तमवाप्तव्यं",
+        "वर्त एव च कर्मणि"
+      ],
+      "meaning": {
+        "en": "For Me, O Partha, there is no duty in the three worlds, and nothing unattained that I must attain; yet I remain engaged in action.",
+        "kn": "ಪಾರ್ಥಾ, ಮೂರು ಲೋಕಗಳಲ್ಲಿ ನನಗೆ ಮಾಡಬೇಕಾದದ್ದು ಏನೂ ಇಲ್ಲ, ಪಡೆಯದೆ ಪಡೆಯಬೇಕಾದದ್ದೂ ಇಲ್ಲ; ಆದರೂ ನಾನು ಕರ್ಮದಲ್ಲಿ ತೊಡಗಿಯೇ ಇದ್ದೇನೆ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यदि ह्यहं न वर्तेयं",
+        "जातु कर्मण्यतन्द्रितः",
+        "मम वर्त्मानुवर्तन्ते",
+        "मनुष्याः पार्थ सर्वशः"
+      ],
+      "meaning": {
+        "en": "If I did not ever engage in action, untiring, O Partha, people would follow My path in every way.",
+        "kn": "ಪಾರ್ಥಾ, ನಾನು ಆಲಸ್ಯವಿಲ್ಲದೆ ಕರ್ಮದಲ್ಲಿ ತೊಡಗದಿದ್ದರೆ, ಮನುಷ್ಯರು ಎಲ್ಲ ವಿಧದಲ್ಲೂ ನನ್ನ ದಾರಿಯನ್ನೇ ಅನುಸರಿಸುವರು."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "उत्सीदेयुरिमे लोका",
+        "न कुर्यां कर्म चेदहम्",
+        "सङ्करस्य च कर्ता स्या-",
+        "मुपहन्यामिमाः प्रजाः"
+      ],
+      "meaning": {
+        "en": "These worlds would perish if I did not act; I would cause confusion and ruin these beings.",
+        "kn": "ನಾನು ಕರ್ಮ ಮಾಡದಿದ್ದರೆ ಈ ಲೋಕಗಳು ನಾಶವಾಗುತ್ತವೆ; ನಾನು ಗೊಂದಲಕ್ಕೆ ಕಾರಣನಾಗಿ ಈ ಪ್ರಜೆಗಳನ್ನು ನಾಶಮಾಡುವವನಾಗುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सक्ताः कर्मण्यविद्वांसो",
+        "यथा कुर्वन्ति भारत",
+        "कुर्याद्विद्वांस्तथासक्त-",
+        "श्चिकीर्षुर्लोकसंग्रहम्"
+      ],
+      "meaning": {
+        "en": "As the unwise act attached to action, O Bharata, so should the wise act without attachment, wishing the welfare of the world.",
+        "kn": "ಭಾರತಾ, ಅಜ್ಞಾನಿಗಳು ಕರ್ಮದಲ್ಲಿ ಆಸಕ್ತರಾಗಿ ಹೇಗೆ ಮಾಡುತ್ತಾರೋ, ಹಾಗೆಯೇ ವಿದ್ವಾಂಸನು ಆಸಕ್ತಿಯಿಲ್ಲದೆ ಲೋಕಹಿತವನ್ನು ಬಯಸಿ ಕರ್ಮ ಮಾಡಬೇಕು."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न बुद्धिभेदं जनये-",
+        "दज्ञानां कर्मसङ्गिनाम्",
+        "जोषयेत्सर्वकर्माणि",
+        "विद्वान् युक्तः समाचरन्"
+      ],
+      "meaning": {
+        "en": "The wise should not unsettle the minds of the unwise who are attached to action; rather, acting in harmony with yoga, they should inspire them to do all actions well.",
+        "kn": "ಕರ್ಮದಲ್ಲಿ ಆಸಕ್ತರಾದ ಅಜ್ಞಾನಿಗಳ ಬುದ್ಧಿಯಲ್ಲಿ ಗೊಂದಲ ಹುಟ್ಟಿಸಬಾರದು; ವಿದ್ವಾಂಸನು ತಾನೇ ಯೋಗಯುಕ್ತನಾಗಿ ಎಲ್ಲ ಕರ್ಮಗಳನ್ನು ಆಚರಿಸಿ ಅವರನ್ನೂ ಅದರಲ್ಲಿ ತೊಡಗಿಸಬೇಕು."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रकृतेः क्रियमाणानि",
+        "गुणैः कर्माणि सर्वशः",
+        "अहङ्कारविमूढात्मा",
+        "कर्ताऽहमिति मन्यते"
+      ],
+      "meaning": {
+        "en": "All actions are performed by the qualities of nature; one whose mind is deluded by ego thinks, “I am the doer.”",
+        "kn": "ಎಲ್ಲ ಕರ್ಮಗಳು ಪ್ರಕೃತಿಯ ಗುಣಗಳಿಂದ ನಡೆಯುತ್ತವೆ; ಅಹಂಕಾರದಿಂದ ಮೂಢನಾದವನು “ನಾನೇ ಮಾಡುವವನು” ಎಂದು ಭಾವಿಸುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तत्त्ववित्तु महाबाहो",
+        "गुणकर्मविभागयोः",
+        "गुणा गुणेषु वर्तन्त",
+        "इति मत्वा न सज्जते"
+      ],
+      "meaning": {
+        "en": "But the knower of truth, O mighty-armed, who understands the distinction between the qualities and actions, knowing that qualities act upon qualities, is not attached.",
+        "kn": "ಆದರೆ ಮಹಾಬಾಹುವೇ, ಗುಣ ಮತ್ತು ಕರ್ಮಗಳ ವಿಭಾಗವನ್ನು ತಿಳಿದ ತತ್ತ್ವಜ್ಞನು, ಗುಣಗಳೇ ಗುಣಗಳಲ್ಲಿ ವರ್ತಿಸುತ್ತಿವೆ ಎಂದು ತಿಳಿದು ಆಸಕ್ತನಾಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रकृतेर्गुणसम्मूढाः",
+        "सज्जन्ते गुणकर्मसु",
+        "तानकृत्स्नविदो मन्दा-",
+        "न्कृत्स्नविन्न विचालयेत्"
+      ],
+      "meaning": {
+        "en": "Those deluded by the qualities of nature are attached to the actions of the qualities. One who knows the whole should not disturb those dull people who do not.",
+        "kn": "ಪ್ರಕೃತಿಯ ಗುಣಗಳಿಂದ ಮೋಹಗೊಂಡವರು ಗುಣಕರ್ಮಗಳಲ್ಲಿ ಆಸಕ್ತರಾಗುತ್ತಾರೆ. ಪೂರ್ಣವನ್ನು ತಿಳಿದವನು, ಪೂರ್ಣವನ್ನು ತಿಳಿಯದ ಆ ಮಂದರನ್ನು ವಿಚಲಿತಗೊಳಿಸಬಾರದು."
+      }
+    },
+    {
+      "verse": 30,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मयि सर्वाणि कर्माणि",
+        "संन्यस्याध्यात्मचेतसा",
+        "निराशीर्निर्ममो भूत्वा",
+        "युध्यस्व विगतज्वरः"
+      ],
+      "meaning": {
+        "en": "Surrendering all actions to Me, with your mind fixed on the Self, free from hope and from the sense of “mine,” fight, free from anguish.",
+        "kn": "ಎಲ್ಲ ಕರ್ಮಗಳನ್ನು ನನ್ನಲ್ಲಿ ಅರ್ಪಿಸಿ, ಅಧ್ಯಾತ್ಮ ಚಿತ್ತದಿಂದ, ಆಸೆ ಮತ್ತು “ನನ್ನದು” ಎಂಬ ಭಾವವಿಲ್ಲದೆ, ಸಂತಾಪವಿಲ್ಲದೆ ಯುದ್ಧ ಮಾಡು."
+      }
+    },
+    {
+      "verse": 31,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये मे मतमिदं नित्य-",
+        "मनुतिष्ठन्ति मानवाः",
+        "श्रद्धावन्तोऽनसूयन्तो",
+        "मुच्यन्ते तेऽपि कर्मभिः"
+      ],
+      "meaning": {
+        "en": "Those who always follow this teaching of Mine with faith and without envy are also freed from the bonds of action.",
+        "kn": "ನನ್ನ ಈ ಮತವನ್ನು ಶ್ರದ್ಧೆಯಿಂದ, ಅಸೂಯೆಯಿಲ್ಲದೆ ಸದಾ ಅನುಸರಿಸುವ ಜನರು ಕರ್ಮಬಂಧಗಳಿಂದ ಮುಕ್ತರಾಗುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 32,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये त्वेतदभ्यसूयन्तो",
+        "नानुतिष्ठन्ति मे मतम्",
+        "सर्वज्ञानविमूढांस्ता-",
+        "न्विद्धि नष्टानचेतसः"
+      ],
+      "meaning": {
+        "en": "But those who, out of envy, do not follow My teaching, know them to be deluded in all knowledge, lost and without discernment.",
+        "kn": "ಆದರೆ ಅಸೂಯೆಯಿಂದ ನನ್ನ ಮತವನ್ನು ಅನುಸರಿಸದವರನ್ನು, ಎಲ್ಲ ಜ್ಞಾನದಲ್ಲಿ ಮೂಢರೆಂದೂ, ನಾಶವಾದವರೆಂದೂ, ವಿವೇಕವಿಲ್ಲದವರೆಂದೂ ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 33,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सदृशं चेष्टते स्वस्याः",
+        "प्रकृतेर्ज्ञानवानपि",
+        "प्रकृतिं यान्ति भूतानि",
+        "निग्रहः किं करिष्यति"
+      ],
+      "meaning": {
+        "en": "Even the wise act in accord with their own nature; beings follow their nature. What can suppression do?",
+        "kn": "ಜ್ಞಾನಿಯೂ ತನ್ನ ಪ್ರಕೃತಿಗೆ ಅನುಗುಣವಾಗಿಯೇ ವರ್ತಿಸುತ್ತಾನೆ; ಜೀವಿಗಳು ಪ್ರಕೃತಿಯನ್ನೇ ಅನುಸರಿಸುತ್ತವೆ. ನಿಗ್ರಹದಿಂದ ಏನು ಮಾಡಲಾಗುವುದು?"
+      }
+    },
+    {
+      "verse": 34,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "इन्द्रियस्येन्द्रियस्यार्थे",
+        "रागद्वेषौ व्यवस्थितौ",
+        "तयोर्न वशमागच्छे-",
+        "त्तौ ह्यस्य परिपन्थिनौ"
+      ],
+      "meaning": {
+        "en": "Attraction and aversion for the objects of each sense are fixed; one should not come under their sway, for they are one's two enemies on the path.",
+        "kn": "ಪ್ರತಿ ಇಂದ್ರಿಯದ ವಿಷಯದಲ್ಲಿ ರಾಗ ಮತ್ತು ದ್ವೇಷ ನೆಲೆಸಿವೆ; ಅವುಗಳ ವಶವಾಗಬಾರದು, ಏಕೆಂದರೆ ಅವೆರಡು ಇವನ ದಾರಿಯ ವೈರಿಗಳು."
+      }
+    },
+    {
+      "verse": 35,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्रेयान्स्वधर्मो विगुणः",
+        "परधर्मात्स्वनुष्ठितात्",
+        "स्वधर्मे निधनं श्रेयः",
+        "परधर्मो भयावहः"
+      ],
+      "meaning": {
+        "en": "Better is one's own duty, though imperfect, than another's duty well performed. Death in one's own duty is better; another's duty is fraught with fear.",
+        "kn": "ಚೆನ್ನಾಗಿ ಆಚರಿಸಿದ ಪರಧರ್ಮಕ್ಕಿಂತ ಕೊರತೆಯಿದ್ದರೂ ಸ್ವಧರ್ಮವೇ ಶ್ರೇಷ್ಠ. ಸ್ವಧರ್ಮದಲ್ಲಿ ಸಾವು ಶ್ರೇಯಸ್ಕರ; ಪರಧರ್ಮ ಭಯಾವಹ."
+      }
+    },
+    {
+      "verse": 36,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "अथ केन प्रयुक्तोऽयं",
+        "पापं चरति पूरुषः",
+        "अनिच्छन्नपि वार्ष्णेय",
+        "बलादिव नियोजितः"
+      ],
+      "meaning": {
+        "en": "Arjuna said: By what is a person impelled to commit sin, O Varshneya, even unwillingly, as if driven by force?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ವಾರ್ಷ್ಣೇಯಾ, ಹಾಗಾದರೆ ಯಾರ ಪ್ರೇರಣೆಯಿಂದ ಈ ಮನುಷ್ಯನು ಇಷ್ಟವಿಲ್ಲದಿದ್ದರೂ ಬಲವಂತವಾಗಿ ತೊಡಗಿಸಲ್ಪಟ್ಟವನಂತೆ ಪಾಪ ಮಾಡುತ್ತಾನೆ?"
+      }
+    },
+    {
+      "verse": 37,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "काम एष क्रोध एष",
+        "रजोगुणसमुद्भवः",
+        "महाशनो महापाप्मा",
+        "विद्ध्येनमिह वैरिणम्"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: It is desire, it is anger, born of the quality of rajas; all-devouring and greatly sinful. Know this to be the enemy here.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಇದು ಕಾಮ, ಇದು ಕ್ರೋಧ; ರಜೋಗುಣದಿಂದ ಹುಟ್ಟಿದ, ಎಲ್ಲವನ್ನೂ ನುಂಗುವ, ಮಹಾಪಾಪಿಯಾದ ಇದನ್ನು ಇಲ್ಲಿ ವೈರಿಯೆಂದು ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 38,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "धूमेनाव्रियते वह्नि-",
+        "र्यथाऽऽदर्शो मलेन च",
+        "यथोल्बेनावृतो गर्भ-",
+        "स्तथा तेनेदमावृतम्"
+      ],
+      "meaning": {
+        "en": "As fire is covered by smoke, a mirror by dust, and an embryo by the womb, so this knowledge is covered by that desire.",
+        "kn": "ಹೊಗೆಯಿಂದ ಬೆಂಕಿ, ಧೂಳಿನಿಂದ ಕನ್ನಡಿ, ಗರ್ಭಕೋಶದಿಂದ ಭ್ರೂಣ ಮುಚ್ಚಲ್ಪಡುವಂತೆ, ಅದರಿಂದ ಇದು (ಜ್ಞಾನ) ಮುಚ್ಚಲ್ಪಟ್ಟಿದೆ."
+      }
+    },
+    {
+      "verse": 39,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आवृतं ज्ञानमेतेन",
+        "ज्ञानिनो नित्यवैरिणा",
+        "कामरूपेण कौन्तेय",
+        "दुष्पूरेणानलेन च"
+      ],
+      "meaning": {
+        "en": "Knowledge is covered, O son of Kunti, by this insatiable fire of desire, the constant enemy of the wise.",
+        "kn": "ಕೌಂತೇಯಾ, ಜ್ಞಾನಿಯ ನಿತ್ಯವೈರಿಯಾದ, ತೃಪ್ತಿಯಿಲ್ಲದ ಕಾಮರೂಪೀ ಬೆಂಕಿಯಿಂದ ಜ್ಞಾನ ಮುಚ್ಚಲ್ಪಟ್ಟಿದೆ."
+      }
+    },
+    {
+      "verse": 40,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "इन्द्रियाणि मनो बुद्धि-",
+        "रस्याधिष्ठानमुच्यते",
+        "एतैर्विमोहयत्येष",
+        "ज्ञानमावृत्य देहिनम्"
+      ],
+      "meaning": {
+        "en": "The senses, mind and intellect are said to be its seat. Through them it deludes the embodied one by veiling knowledge.",
+        "kn": "ಇಂದ್ರಿಯಗಳು, ಮನಸ್ಸು ಮತ್ತು ಬುದ್ಧಿ ಇದರ ನೆಲೆ ಎನ್ನಲಾಗಿದೆ. ಇವುಗಳ ಮೂಲಕ ಜ್ಞಾನವನ್ನು ಮುಚ್ಚಿ ಇದು ದೇಹಿಯನ್ನು ಮೋಹಗೊಳಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 41,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्मात्त्वमिन्द्रियाण्यादौ",
+        "नियम्य भरतर्षभ",
+        "पाप्मानं प्रजहि ह्येनं",
+        "ज्ञानविज्ञाननाशनम्"
+      ],
+      "meaning": {
+        "en": "Therefore, O best of the Bharatas, first restrain the senses, and then destroy this sinful destroyer of knowledge and realization.",
+        "kn": "ಆದ್ದರಿಂದ ಭರತಶ್ರೇಷ್ಠಾ, ನೀನು ಮೊದಲು ಇಂದ್ರಿಯಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ, ಜ್ಞಾನ ಮತ್ತು ವಿಜ್ಞಾನವನ್ನು ನಾಶಮಾಡುವ ಈ ಪಾಪರೂಪಿಯನ್ನು ಕೊಂದುಹಾಕು."
+      }
+    },
+    {
+      "verse": 42,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "इन्द्रियाणि पराण्याहु-",
+        "रिन्द्रियेभ्यः परं मनः",
+        "मनसस्तु परा बुद्धि-",
+        "र्यो बुद्धेः परतस्तु सः"
+      ],
+      "meaning": {
+        "en": "The senses are said to be superior; superior to the senses is the mind; superior to the mind is the intellect; and what is beyond the intellect is That, the Self.",
+        "kn": "ಇಂದ್ರಿಯಗಳು ಶ್ರೇಷ್ಠ ಎನ್ನುತ್ತಾರೆ; ಇಂದ್ರಿಯಗಳಿಗಿಂತ ಮನಸ್ಸು ಶ್ರೇಷ್ಠ; ಮನಸ್ಸಿಗಿಂತ ಬುದ್ಧಿ ಶ್ರೇಷ್ಠ; ಬುದ್ಧಿಗಿಂತಲೂ ಶ್ರೇಷ್ಠನಾದವನು ಆತ್ಮ."
+      }
+    },
+    {
+      "verse": 43,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एवं बुद्धेः परं बुद्ध्वा",
+        "संस्तभ्यात्मानमात्मना",
+        "जहि शत्रुं महाबाहो",
+        "कामरूपं दुरासदम्"
+      ],
+      "meaning": {
+        "en": "Thus knowing the one who is beyond the intellect, steadying yourself by yourself, slay, O mighty-armed, the enemy in the form of desire, so hard to grasp.",
+        "kn": "ಹೀಗೆ ಬುದ್ಧಿಗಿಂತ ಶ್ರೇಷ್ಠನನ್ನು ತಿಳಿದು, ನಿನ್ನನ್ನು ನೀನೇ ಸ್ಥಿರಗೊಳಿಸಿ, ಮಹಾಬಾಹುವೇ, ಹಿಡಿಯಲು ಕಷ್ಟವಾದ ಕಾಮರೂಪೀ ಶತ್ರುವನ್ನು ಕೊಂದುಹಾಕು."
+      }
+    }
+  ]
+}

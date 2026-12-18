@@ -1,0 +1,432 @@
+{
+  "chapter": 8,
+  "name": {
+    "sa": "अक्षरब्रह्मयोगः",
+    "en": "Akshara Brahma Yoga",
+    "kn": "ಅಕ್ಷರಬ್ರಹ್ಮಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "किं तद्ब्रह्म किमध्यात्मं",
+        "किं कर्म पुरुषोत्तम",
+        "अधिभूतं च किं प्रोक्त-",
+        "मधिदैवं किमुच्यते"
+      ],
+      "meaning": {
+        "en": "Arjuna said: What is that Brahman, what is the Self (adhyatma), what is action, O Supreme Person? What is called adhibhuta, and what is said to be adhidaiva?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಪುರುಷೋತ್ತಮಾ, ಆ ಬ್ರಹ್ಮ ಯಾವುದು, ಅಧ್ಯಾತ್ಮ ಯಾವುದು, ಕರ್ಮ ಯಾವುದು? ಅಧಿಭೂತ ಎಂದರೆ ಏನು, ಅಧಿದೈವ ಎಂದು ಯಾವುದನ್ನು ಕರೆಯುತ್ತಾರೆ?"
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अधियज्ञः कथं कोऽत्र",
+        "देहेऽस्मिन्मधुसूदन",
+        "प्रयाणकाले च कथं",
+        "ज्ञेयोऽसि नियतात्मभिः"
+      ],
+      "meaning": {
+        "en": "Who is adhiyajna here in this body, and how, O Madhusudana? And how are You to be known at the time of death by those of controlled minds?",
+        "kn": "ಮಧುಸೂದನಾ, ಈ ದೇಹದಲ್ಲಿ ಅಧಿಯಜ್ಞ ಯಾರು, ಹೇಗೆ? ಮರಣಕಾಲದಲ್ಲಿ ಇಂದ್ರಿಯ ನಿಗ್ರಹಿಗಳು ನಿನ್ನನ್ನು ಹೇಗೆ ತಿಳಿಯಬಹುದು?"
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "अक्षरं ब्रह्म परमं",
+        "स्वभावोऽध्यात्ममुच्यते",
+        "भूतभावोद्भवकरो",
+        "विसर्गः कर्मसंज्ञितः"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Brahman is the Imperishable, the Supreme; its own nature is called adhyatma; the creative offering that brings forth the existence of beings is called action.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಅಕ್ಷರವೇ ಪರಮ ಬ್ರಹ್ಮ; ಅದರ ಸ್ವಭಾವವನ್ನು ಅಧ್ಯಾತ್ಮ ಎನ್ನುತ್ತಾರೆ; ಜೀವಿಗಳ ಉತ್ಪತ್ತಿಗೆ ಕಾರಣವಾದ ಸೃಷ್ಟಿಯ ಯಜ್ಞಕ್ರಿಯೆಗೆ ಕರ್ಮ ಎಂದು ಹೆಸರು."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अधिभूतं क्षरो भावः",
+        "पुरुषश्चाधिदैवतम्",
+        "अधियज्ञोऽहमेवात्र",
+        "देहे देहभृतां वर"
+      ],
+      "meaning": {
+        "en": "Adhibhuta is the perishable nature; the Person is adhidaivata; and I alone am adhiyajna here in the body, O best of the embodied.",
+        "kn": "ಅಧಿಭೂತ ಎಂದರೆ ನಾಶವಾಗುವ ಭಾವ; ಪುರುಷನೇ ಅಧಿದೈವತ; ದೇಹಧಾರಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠನೇ, ಈ ದೇಹದಲ್ಲಿ ಅಧಿಯಜ್ಞ ನಾನೇ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अन्तकाले च मामेव",
+        "स्मरन्मुक्त्वा कलेवरम्",
+        "यः प्रयाति स मद्भावं",
+        "याति नास्त्यत्र संशयः"
+      ],
+      "meaning": {
+        "en": "At the time of death, one who departs leaving the body remembering Me alone attains My being; there is no doubt in this.",
+        "kn": "ಅಂತ್ಯಕಾಲದಲ್ಲಿ ನನ್ನನ್ನೇ ಸ್ಮರಿಸುತ್ತಾ ದೇಹ ಬಿಟ್ಟು ಹೋಗುವವನು ನನ್ನ ಭಾವವನ್ನು ಹೊಂದುತ್ತಾನೆ; ಇದರಲ್ಲಿ ಸಂಶಯವಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यं यं वापि स्मरन्भावं",
+        "त्यजत्यन्ते कलेवरम्",
+        "तं तमेवैति कौन्तेय",
+        "सदा तद्भावभावितः"
+      ],
+      "meaning": {
+        "en": "Whatever state one remembers when leaving the body at the end, O son of Kunti, that very state one attains, being always absorbed in it.",
+        "kn": "ಕೌಂತೇಯಾ, ಅಂತ್ಯದಲ್ಲಿ ದೇಹ ಬಿಡುವಾಗ ಯಾವ ಭಾವವನ್ನು ಸ್ಮರಿಸುತ್ತಾನೋ, ಸದಾ ಅದೇ ಭಾವದಲ್ಲಿ ತಲ್ಲೀನನಾದವನು ಅದನ್ನೇ ಹೊಂದುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्मात्सर्वेषु कालेषु",
+        "मामनुस्मर युध्य च",
+        "मय्यर्पितमनोबुद्धि-",
+        "र्मामेवैष्यस्यसंशयम्"
+      ],
+      "meaning": {
+        "en": "Therefore remember Me at all times and fight; with mind and intellect offered to Me, you will surely come to Me.",
+        "kn": "ಆದ್ದರಿಂದ ಎಲ್ಲ ಕಾಲದಲ್ಲೂ ನನ್ನನ್ನು ಸ್ಮರಿಸು ಮತ್ತು ಯುದ್ಧ ಮಾಡು; ಮನಸ್ಸು ಬುದ್ಧಿಗಳನ್ನು ನನಗೆ ಅರ್ಪಿಸಿದರೆ ನೀನು ನಿಸ್ಸಂದೇಹವಾಗಿ ನನ್ನನ್ನೇ ಸೇರುವೆ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अभ्यासयोगयुक्तेन",
+        "चेतसा नान्यगामिना",
+        "परमं पुरुषं दिव्यं",
+        "याति पार्थानुचिन्तयन्"
+      ],
+      "meaning": {
+        "en": "With a mind trained by the discipline of practice and not wandering elsewhere, constantly meditating, one goes to the supreme divine Person, O Partha.",
+        "kn": "ಪಾರ್ಥಾ, ಅಭ್ಯಾಸಯೋಗದಿಂದ ಕೂಡಿದ, ಬೇರೆಡೆ ಹೋಗದ ಮನಸ್ಸಿನಿಂದ ನಿರಂತರ ಧ್ಯಾನಿಸುವವನು ಪರಮ ದಿವ್ಯ ಪುರುಷನನ್ನು ಸೇರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "other",
+      "padas": [
+        "कविं पुराणमनुशासितार",
+        "मणोरणीयांसमनुस्मरेद्यः",
+        "सर्वस्य धातारमचिन्त्यरूप",
+        "मादित्यवर्णं तमसः परस्तात्"
+      ],
+      "meaning": {
+        "en": "One who remembers the omniscient, the ancient, the ruler, subtler than the subtle, the supporter of all, of inconceivable form, radiant like the sun and beyond darkness,",
+        "kn": "ಸರ್ವಜ್ಞನನ್ನು, ಪುರಾತನನನ್ನು, ನಿಯಾಮಕನನ್ನು, ಅಣುವಿಗಿಂತ ಸೂಕ್ಷ್ಮನನ್ನು, ಎಲ್ಲವನ್ನೂ ಧರಿಸಿದವನನ್ನು, ಚಿಂತನೆಗೆ ನಿಲುಕದ ರೂಪದವನನ್ನು, ಸೂರ್ಯನಂತೆ ಪ್ರಕಾಶಿಸುವ, ಅಂಧಕಾರಕ್ಕೆ ಆಚೆ ಇರುವವನನ್ನು ಸ್ಮರಿಸುವವನು,"
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "other",
+      "padas": [
+        "प्रयाणकाले मनसाऽचलेन",
+        "भक्त्या युक्तो योगबलेन चैव",
+        "भ्रुवोर्मध्ये प्राणमावेश्य सम्यक्",
+        "स तं परं पुरुषमुपैति दिव्यम्"
+      ],
+      "meaning": {
+        "en": "at the time of death, with unmoving mind, united by devotion and the power of yoga, having fixed the life-breath well between the eyebrows, reaches that supreme divine Person.",
+        "kn": "ಮರಣಕಾಲದಲ್ಲಿ ಅಚಲ ಮನಸ್ಸಿನಿಂದ, ಭಕ್ತಿ ಮತ್ತು ಯೋಗಬಲದಿಂದ ಕೂಡಿ, ಪ್ರಾಣವನ್ನು ಹುಬ್ಬುಗಳ ನಡುವೆ ಚೆನ್ನಾಗಿ ನಿಲ್ಲಿಸಿ, ಆ ಪರಮ ದಿವ್ಯ ಪುರುಷನನ್ನು ಸೇರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "other",
+      "padas": [
+        "यदक्षरं वेदविदो वदन्ति",
+        "विशन्ति यद्यतयो वीतरागाः",
+        "यदिच्छन्तो ब्रह्मचर्यं चरन्ति",
+        "तत्ते पदं संग्रहेण प्रवक्ष्ये"
+      ],
+      "meaning": {
+        "en": "That which the knowers of the Veda call the Imperishable, which the self-controlled and passion-free enter, desiring which they live a life of celibacy: I shall tell you that state briefly.",
+        "kn": "ವೇದಜ್ಞರು ಯಾವುದನ್ನು ಅಕ್ಷರ ಎನ್ನುತ್ತಾರೋ, ರಾಗರಹಿತ ಯತಿಗಳು ಯಾವುದನ್ನು ಪ್ರವೇಶಿಸುತ್ತಾರೋ, ಯಾವುದನ್ನು ಬಯಸಿ ಬ್ರಹ್ಮಚರ್ಯವನ್ನು ಆಚರಿಸುತ್ತಾರೋ, ಆ ಪದವನ್ನು ನಿನಗೆ ಸಂಕ್ಷೇಪವಾಗಿ ಹೇಳುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्वद्वाराणि संयम्य",
+        "मनो हृदि निरुध्य च",
+        "मूर्ध्न्याधायात्मनः प्राण-",
+        "मास्थितो योगधारणाम्"
+      ],
+      "meaning": {
+        "en": "Closing all the gates of the body, confining the mind in the heart, fixing one's life-breath in the head, established in yogic concentration,",
+        "kn": "ಎಲ್ಲ ದ್ವಾರಗಳನ್ನು ನಿಗ್ರಹಿಸಿ, ಮನಸ್ಸನ್ನು ಹೃದಯದಲ್ಲಿ ನಿರೋಧಿಸಿ, ತನ್ನ ಪ್ರಾಣವನ್ನು ನೆತ್ತಿಯಲ್ಲಿ ನಿಲ್ಲಿಸಿ, ಯೋಗಧಾರಣೆಯಲ್ಲಿ ನೆಲೆಸಿ,"
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ओमित्येकाक्षरं ब्रह्म",
+        "व्याहरन्मामनुस्मरन्",
+        "यः प्रयाति त्यजन्देहं",
+        "स याति परमां गतिम्"
+      ],
+      "meaning": {
+        "en": "uttering the one-syllable Om, Brahman, remembering Me, one who departs thus, leaving the body, attains the supreme goal.",
+        "kn": "“ಓಂ” ಎಂಬ ಏಕಾಕ್ಷರ ಬ್ರಹ್ಮವನ್ನು ಉಚ್ಚರಿಸುತ್ತಾ ನನ್ನನ್ನು ಸ್ಮರಿಸುತ್ತಾ ದೇಹ ಬಿಟ್ಟು ಹೋಗುವವನು ಪರಮ ಗತಿಯನ್ನು ಹೊಂದುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अनन्यचेताः सततं",
+        "यो मां स्मरति नित्यशः",
+        "तस्याहं सुलभः पार्थ",
+        "नित्ययुक्तस्य योगिनः"
+      ],
+      "meaning": {
+        "en": "For the yogi who remembers Me constantly and daily, with a mind that thinks of nothing else, I am easy to reach, O Partha.",
+        "kn": "ಪಾರ್ಥಾ, ಬೇರೆ ಯಾವುದನ್ನೂ ಯೋಚಿಸದ ಮನಸ್ಸಿನಿಂದ ನನ್ನನ್ನು ನಿತ್ಯವೂ ಸತತವಾಗಿ ಸ್ಮರಿಸುವ ನಿತ್ಯಯುಕ್ತ ಯೋಗಿಗೆ ನಾನು ಸುಲಭ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मामुपेत्य पुनर्जन्म",
+        "दुःखालयमशाश्वतम्",
+        "नाप्नुवन्ति महात्मानः",
+        "संसिद्धिं परमां गताः"
+      ],
+      "meaning": {
+        "en": "Having come to Me, the great souls who have reached supreme perfection do not take birth again, which is the abode of sorrow and impermanent.",
+        "kn": "ಪರಮ ಸಿದ್ಧಿಯನ್ನು ಪಡೆದ ಮಹಾತ್ಮರು ನನ್ನನ್ನು ಸೇರಿದ ಮೇಲೆ, ದುಃಖದ ನೆಲೆಯೂ ಅಶಾಶ್ವತವೂ ಆದ ಪುನರ್ಜನ್ಮವನ್ನು ಹೊಂದುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आब्रह्मभुवनाल्लोकाः",
+        "पुनरावर्तिनोऽर्जुन",
+        "मामुपेत्य तु कौन्तेय",
+        "पुनर्जन्म न विद्यते"
+      ],
+      "meaning": {
+        "en": "All the worlds up to the world of Brahma are subject to return, O Arjuna; but having reached Me, O son of Kunti, there is no rebirth.",
+        "kn": "ಅರ್ಜುನಾ, ಬ್ರಹ್ಮಲೋಕದವರೆಗಿನ ಎಲ್ಲ ಲೋಕಗಳಿಗೂ ಮರಳಿ ಬರುವುದಿದೆ; ಆದರೆ ಕೌಂತೇಯಾ, ನನ್ನನ್ನು ಸೇರಿದವನಿಗೆ ಪುನರ್ಜನ್ಮವಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सहस्रयुगपर्यन्त-",
+        "महर्यद्ब्रह्मणो विदुः",
+        "रात्रिं युगसहस्रान्तां",
+        "तेऽहोरात्रविदो जनाः"
+      ],
+      "meaning": {
+        "en": "Those who know that Brahma's day lasts a thousand ages and his night a thousand ages know day and night.",
+        "kn": "ಬ್ರಹ್ಮನ ಒಂದು ಹಗಲು ಸಾವಿರ ಯುಗಗಳು, ಅವನ ರಾತ್ರಿ ಸಾವಿರ ಯುಗಗಳು ಎಂದು ತಿಳಿದ ಜನರೇ ಹಗಲು-ರಾತ್ರಿಗಳನ್ನು ತಿಳಿದವರು."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अव्यक्ताद्व्यक्तयः सर्वाः",
+        "प्रभवन्त्यहरागमे",
+        "रात्र्यागमे प्रलीयन्ते",
+        "तत्रैवाव्यक्तसंज्ञके"
+      ],
+      "meaning": {
+        "en": "From the unmanifest all manifestations come forth at the coming of day; at the coming of night they dissolve into that same unmanifest.",
+        "kn": "ಅವ್ಯಕ್ತದಿಂದ ಹಗಲು ಬಂದಾಗ ಎಲ್ಲ ವ್ಯಕ್ತ ರೂಪಗಳು ಉದಯಿಸುತ್ತವೆ; ರಾತ್ರಿ ಬಂದಾಗ ಅವು ಅವ್ಯಕ್ತ ಎಂಬ ಅದೇ ತತ್ತ್ವದಲ್ಲಿ ಲೀನವಾಗುತ್ತವೆ."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "भूतग्रामः स एवायं",
+        "भूत्वा भूत्वा प्रलीयते",
+        "रात्र्यागमेऽवशः पार्थ",
+        "प्रभवत्यहरागमे"
+      ],
+      "meaning": {
+        "en": "This same multitude of beings, coming into being again and again, dissolves helplessly at the coming of night, O Partha, and comes forth at the coming of day.",
+        "kn": "ಪಾರ್ಥಾ, ಇದೇ ಜೀವಿಗಳ ಸಮೂಹ ಮತ್ತೆ ಮತ್ತೆ ಹುಟ್ಟಿ, ರಾತ್ರಿ ಬಂದಾಗ ಅವಶವಾಗಿ ಲೀನವಾಗುತ್ತದೆ, ಹಗಲು ಬಂದಾಗ ಮತ್ತೆ ಉದಯಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "परस्तस्मात्तु भावोऽन्यो-",
+        "ऽव्यक्तोऽव्यक्तात्सनातनः",
+        "यः स सर्वेषु भूतेषु",
+        "नश्यत्सु न विनश्यति"
+      ],
+      "meaning": {
+        "en": "But beyond that unmanifest there is another, eternal unmanifest existence, which does not perish when all beings perish.",
+        "kn": "ಆದರೆ ಆ ಅವ್ಯಕ್ತಕ್ಕಿಂತಲೂ ಆಚೆ, ಸನಾತನವಾದ ಇನ್ನೊಂದು ಅವ್ಯಕ್ತ ಭಾವವಿದೆ; ಎಲ್ಲ ಜೀವಿಗಳು ನಾಶವಾದರೂ ಅದು ನಾಶವಾಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अव्यक्तोऽक्षर इत्युक्त-",
+        "स्तमाहुः परमां गतिम्",
+        "यं प्राप्य न निवर्तन्ते",
+        "तद्धाम परमं मम"
+      ],
+      "meaning": {
+        "en": "That unmanifest is called the Imperishable; they call it the supreme goal, reaching which none return. That is My supreme abode.",
+        "kn": "ಆ ಅವ್ಯಕ್ತವನ್ನು ಅಕ್ಷರ ಎನ್ನಲಾಗಿದೆ; ಅದನ್ನೇ ಪರಮ ಗತಿ ಎನ್ನುತ್ತಾರೆ; ಅದನ್ನು ಪಡೆದವರು ಮರಳಿ ಬರುವುದಿಲ್ಲ. ಅದೇ ನನ್ನ ಪರಮ ಧಾಮ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "पुरुषः स परः पार्थ",
+        "भक्त्या लभ्यस्त्वनन्यया",
+        "यस्यान्तःस्थानि भूतानि",
+        "येन सर्वमिदं ततम्"
+      ],
+      "meaning": {
+        "en": "That supreme Person, O Partha, is attainable by unwavering devotion; within Him all beings abide, and by Him all this is pervaded.",
+        "kn": "ಪಾರ್ಥಾ, ಆ ಪರಮ ಪುರುಷನು ಅನನ್ಯ ಭಕ್ತಿಯಿಂದ ಪಡೆಯಲು ಸಾಧ್ಯ; ಅವನೊಳಗೆ ಎಲ್ಲ ಜೀವಿಗಳು ನೆಲೆಸಿವೆ, ಅವನಿಂದ ಈ ಎಲ್ಲವೂ ವ್ಯಾಪಿಸಲ್ಪಟ್ಟಿದೆ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यत्र काले त्वनावृत्ति-",
+        "मावृत्तिं चैव योगिनः",
+        "प्रयाता यान्ति तं कालं",
+        "वक्ष्यामि भरतर्षभ"
+      ],
+      "meaning": {
+        "en": "Now I shall tell you, O best of the Bharatas, the time at which yogis, departing, go to no return, and the time at which they return.",
+        "kn": "ಭರತಶ್ರೇಷ್ಠಾ, ಯಾವ ಕಾಲದಲ್ಲಿ ಹೊರಟ ಯೋಗಿಗಳು ಮರಳಿ ಬರುವುದಿಲ್ಲವೋ, ಯಾವ ಕಾಲದಲ್ಲಿ ಮರಳಿ ಬರುತ್ತಾರೋ, ಆ ಕಾಲವನ್ನು ನಿನಗೆ ಹೇಳುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अग्निर्ज्योतिरहः शुक्लः",
+        "षण्मासा उत्तरायणम्",
+        "तत्र प्रयाता गच्छन्ति",
+        "ब्रह्म ब्रह्मविदो जनाः"
+      ],
+      "meaning": {
+        "en": "Fire, light, day, the bright fortnight, the six months of the northern course: departing then, those who know Brahman go to Brahman.",
+        "kn": "ಅಗ್ನಿ, ಜ್ಯೋತಿ, ಹಗಲು, ಶುಕ್ಲ ಪಕ್ಷ, ಉತ್ತರಾಯಣದ ಆರು ತಿಂಗಳು: ಆಗ ಹೊರಟ ಬ್ರಹ್ಮವಿದರು ಬ್ರಹ್ಮವನ್ನು ಸೇರುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "धूमो रात्रिस्तथा कृष्णः",
+        "षण्मासा दक्षिणायनम्",
+        "तत्र चान्द्रमसं ज्योति-",
+        "र्योगी प्राप्य निवर्तते"
+      ],
+      "meaning": {
+        "en": "Smoke, night, the dark fortnight, the six months of the southern course: the yogi who departs then reaches the lunar light and returns.",
+        "kn": "ಹೊಗೆ, ರಾತ್ರಿ, ಕೃಷ್ಣ ಪಕ್ಷ, ದಕ್ಷಿಣಾಯನದ ಆರು ತಿಂಗಳು: ಆಗ ಹೊರಟ ಯೋಗಿ ಚಂದ್ರಜ್ಯೋತಿಯನ್ನು ಪಡೆದು ಮರಳಿ ಬರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "शुक्लकृष्णे गती ह्येते",
+        "जगतः शाश्वते मते",
+        "एकया यात्यनावृत्ति-",
+        "मन्ययाऽऽवर्तते पुनः"
+      ],
+      "meaning": {
+        "en": "These two paths, bright and dark, are considered eternal for the world; by one a person goes to no return, by the other returns again.",
+        "kn": "ಶುಕ್ಲ ಮತ್ತು ಕೃಷ್ಣ ಎಂಬ ಈ ಎರಡು ಮಾರ್ಗಗಳು ಜಗತ್ತಿಗೆ ಶಾಶ್ವತ ಎಂದು ಭಾವಿಸಲಾಗಿದೆ; ಒಂದರಿಂದ ಮರಳಿ ಬರದ ಸ್ಥಿತಿಗೆ ಹೋಗುತ್ತಾನೆ, ಇನ್ನೊಂದರಿಂದ ಮತ್ತೆ ಬರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नैते सृती पार्थ जान-",
+        "न्योगी मुह्यति कश्चन",
+        "तस्मात्सर्वेषु कालेषु",
+        "योगयुक्तो भवार्जुन"
+      ],
+      "meaning": {
+        "en": "Knowing these two paths, O Partha, no yogi is deluded. Therefore at all times be steadfast in yoga, O Arjuna.",
+        "kn": "ಪಾರ್ಥಾ, ಈ ಎರಡು ಮಾರ್ಗಗಳನ್ನು ತಿಳಿದ ಯಾವ ಯೋಗಿಯೂ ಮೋಹಗೊಳ್ಳುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಅರ್ಜುನಾ, ಎಲ್ಲ ಕಾಲದಲ್ಲೂ ಯೋಗಯುಕ್ತನಾಗು."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "other",
+      "padas": [
+        "वेदेषु यज्ञेषु तपःसु चैव",
+        "दानेषु यत्पुण्यफलं प्रदिष्टम्",
+        "अत्येति तत्सर्वमिदं विदित्वा",
+        "योगी परं स्थानमुपैति चाद्यम्"
+      ],
+      "meaning": {
+        "en": "Whatever fruit of merit is declared in the Vedas, sacrifices, austerities and gifts, the yogi who knows this goes beyond all of it and reaches the supreme primal abode.",
+        "kn": "ವೇದಗಳು, ಯಜ್ಞಗಳು, ತಪಸ್ಸುಗಳು ಮತ್ತು ದಾನಗಳಲ್ಲಿ ಹೇಳಲಾದ ಪುಣ್ಯಫಲವನ್ನೆಲ್ಲಾ ಇದನ್ನು ತಿಳಿದ ಯೋಗಿಯು ಮೀರಿ, ಪರಮ ಆದಿ ಸ್ಥಾನವನ್ನು ಸೇರುತ್ತಾನೆ."
+      }
+    }
+  ]
+}

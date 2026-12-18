@@ -3,3 +3,4 @@ dist-preview/
 samples/
 __pycache__/
 audio.zip
+data/

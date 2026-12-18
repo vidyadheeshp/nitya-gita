@@ -45,3 +45,49 @@ footer { margin-top: 3rem; padding-bottom: 2rem; }
 audio { max-width: 100%; }
 .listen { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: .75rem 1rem; }
 .listen p { margin: 0; }
+
+/* Wide pages: the chapter grid and the shloka tiles */
+body.wide header, body.wide main, body.wide footer { max-width: 64rem; }
+.button.gold { background: var(--gold); border-color: var(--gold); color: #1b1f3b; font-weight: 600; }
+.button.ghost { background: transparent; color: var(--accent); }
+.hero { background: linear-gradient(135deg, #2f3c8f, #1b1f3b); color: #f4f5ff; border-radius: 1.25rem; padding: 1.75rem 1.5rem 1.5rem; margin: .5rem 0 2rem; position: relative; overflow: hidden; }
+.hero::after { content: ''; position: absolute; inset: auto -2rem -3rem auto; width: 12rem; height: 12rem; border-radius: 50%; border: 2px solid rgba(212, 160, 44, .45); }
+.hero h1 { color: #fff; font-size: clamp(1.6rem, 4vw, 2.2rem); margin: .25rem 0 .5rem; }
+.hero p { max-width: 38rem; margin: .5rem 0; color: #dfe2fb; }
+.herologo { display: block; margin-bottom: .5rem; }
+.soonnote { color: #f3d98e; font-size: .95rem; }
+.sectionhead { margin: 0 0 1rem; font-size: 1.05rem; letter-spacing: .04em; text-transform: uppercase; color: var(--soft); }
+.chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+.ch { display: flex; flex-direction: column; gap: .3rem; background: var(--card); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 1rem; padding: 1rem 1.1rem 1.1rem; box-shadow: 0 1px 2px rgba(27, 31, 59, .06); transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.ch:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(27, 31, 59, .14); border-color: var(--accent); border-top-color: var(--gold); }
+.ch:focus-visible, .tile:focus-visible, .button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.badge { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--accent); color: var(--bg); font-weight: 700; font-size: 1rem; margin-bottom: .35rem; }
+.badge.big { width: 4rem; height: 4rem; font-size: 1.7rem; flex: none; }
+.chname { font-size: 1.2rem; font-weight: 600; line-height: 1.35; }
+.chen { color: var(--soft); font-size: .92rem; line-height: 1.4; }
+.chmeta { display: flex; flex-wrap: wrap; gap: .25rem .9rem; margin: .45rem 0 0; font-size: .8rem; color: var(--soft); }
+.chmeta .openn { color: var(--accent); font-weight: 600; }
+.bar { display: block; height: 5px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: .65rem; }
+.bar i { display: block; height: 100%; width: var(--pct, 0%); background: linear-gradient(90deg, var(--accent), var(--gold)); border-radius: 3px; }
+.ch.soon { opacity: .62; }
+.ch.soon:hover { transform: none; box-shadow: none; }
+.crumbs { margin: .25rem 0 1rem; font-size: .95rem; }
+.crumbs a { text-decoration: none; }
+.chhead { display: flex; align-items: center; gap: 1.1rem; margin-bottom: 1.5rem; }
+.chhead h1 { margin: 0; font-size: 1.6rem; }
+.chhead .chen { margin: .1rem 0; font-size: 1rem; }
+.chhead .chmeta { margin: .2rem 0 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.6rem, 1fr)); gap: .6rem; }
+.tile { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: .75rem; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 1.05rem; transition: transform .12s ease, border-color .12s ease; }
+a.tile:hover { transform: translateY(-2px); border-color: var(--accent); }
+.tile.soon { background: transparent; color: var(--soft); border-style: dashed; opacity: .55; cursor: default; }
+.tile.approved { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.tile.pending { border-color: var(--gold); border-width: 2px; }
+.tile.empty { border-style: dashed; color: var(--soft); }
+.tile.today { box-shadow: 0 0 0 3px var(--gold); }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; font-size: .9rem; margin: 0 0 1rem; }
+.legend .tile { width: 1.7rem; aspect-ratio: 1; font-size: .85rem; border-radius: .45rem; }
+.hero .legend { color: #dfe2fb; }
+.chnav { display: flex; justify-content: space-between; margin-top: 2rem; }
+@media (max-width: 30rem) { .chapters { grid-template-columns: 1fr; } .tiles { grid-template-columns: repeat(auto-fill, minmax(3.1rem, 1fr)); gap: .5rem; } }
+@media (prefers-reduced-motion: reduce) { .ch, .tile { transition: none; } }

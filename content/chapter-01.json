@@ -2,7 +2,7 @@
   "chapter": 1,
   "name": {
     "sa": "अर्जुनविषादयोगः",
-    "en": "Arjuna Vishada Yoga: Arjuna's despondency",
+    "en": "Arjuna Vishada Yoga",
     "kn": "ಅರ್ಜುನವಿಷಾದಯೋಗ"
   },
   "verses": [
@@ -111,6 +111,610 @@
       "meaning": {
         "en": "But now know, O best of the twice-born, those who are the most distinguished on our side, the leaders of my army. I name them to you for your information.",
         "kn": "ಆದರೆ ಎಲೈ ದ್ವಿಜೋತ್ತಮರೇ, ನಮ್ಮ ಕಡೆಯಲ್ಲಿ ವಿಶಿಷ್ಟರಾದವರನ್ನು, ನನ್ನ ಸೇನೆಯ ನಾಯಕರನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ. ನಿಮ್ಮ ತಿಳಿವಳಿಕೆಗಾಗಿ ಅವರನ್ನು ಹೇಳುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "भवान्भीष्मश्च कर्णश्च",
+        "कृपश्च समितिञ्जयः",
+        "अश्वत्थामा विकर्णश्च",
+        "सौमदत्तिस्तथैव च"
+      ],
+      "meaning": {
+        "en": "There are you yourself, Bhishma and Karna, and Kripa, who always wins in battle; Ashvatthama, Vikarna, and the son of Somadatta as well.",
+        "kn": "ತಾವು, ಭೀಷ್ಮರು, ಕರ್ಣ, ಯುದ್ಧದಲ್ಲಿ ಸದಾ ಗೆಲ್ಲುವ ಕೃಪ, ಅಶ್ವತ್ಥಾಮ, ವಿಕರ್ಣ ಮತ್ತು ಸೋಮದತ್ತನ ಮಗನೂ ಇದ್ದಾರೆ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अन्ये च बहवः शूरा",
+        "मदर्थे त्यक्तजीविताः",
+        "नानाशस्त्रप्रहरणाः",
+        "सर्वे युद्धविशारदाः"
+      ],
+      "meaning": {
+        "en": "And there are many other heroes who are ready to give up their lives for my sake, armed with many kinds of weapons and all skilled in war.",
+        "kn": "ನನಗಾಗಿ ಪ್ರಾಣವನ್ನೇ ಬಿಡಲು ಸಿದ್ಧರಾದ, ನಾನಾ ಬಗೆಯ ಆಯುಧಗಳನ್ನು ಹೊಂದಿದ, ಯುದ್ಧದಲ್ಲಿ ನಿಪುಣರಾದ ಇನ್ನೂ ಅನೇಕ ಶೂರರಿದ್ದಾರೆ."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अपर्याप्तं तदस्माकं",
+        "बलं भीष्माभिरक्षितम्",
+        "पर्याप्तं त्विदमेतेषां",
+        "बलं भीमाभिरक्षितम्"
+      ],
+      "meaning": {
+        "en": "Our army, guarded by Bhishma, seems inadequate; their army, guarded by Bhima, seems adequate. (Commentators read the two words aparyaptam and paryaptam in different ways.)",
+        "kn": "ಭೀಷ್ಮರಿಂದ ರಕ್ಷಿತವಾದ ನಮ್ಮ ಸೇನೆ ಸಾಲದು ಎನಿಸುತ್ತದೆ; ಭೀಮನಿಂದ ರಕ್ಷಿತವಾದ ಅವರ ಸೇನೆ ಸಾಕಾಗುವಂತಿದೆ. (ಈ ಎರಡು ಪದಗಳನ್ನು ವ್ಯಾಖ್ಯಾನಕಾರರು ಬೇರೆ ಬೇರೆ ರೀತಿ ಅರ್ಥೈಸಿದ್ದಾರೆ.)"
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अयनेषु च सर्वेषु",
+        "यथाभागमवस्थिताः",
+        "भीष्ममेवाभिरक्षन्तु",
+        "भवन्तः सर्व एव हि"
+      ],
+      "meaning": {
+        "en": "So all of you, standing firm in your proper places at every entrance, must protect Bhishma above all.",
+        "kn": "ಆದ್ದರಿಂದ ನೀವೆಲ್ಲರೂ ಎಲ್ಲಾ ಪ್ರವೇಶ ಮಾರ್ಗಗಳಲ್ಲಿ ನಿಮ್ಮ ನಿಮ್ಮ ಸ್ಥಾನಗಳಲ್ಲಿ ದೃಢವಾಗಿ ನಿಂತು ಭೀಷ್ಮರನ್ನೇ ರಕ್ಷಿಸಬೇಕು."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्य संजनयन्हर्षं",
+        "कुरुवृद्धः पितामहः",
+        "सिंहनादं विनद्योच्चैः",
+        "शङ्खं दध्मौ प्रतापवान्"
+      ],
+      "meaning": {
+        "en": "To cheer Duryodhana, the mighty grandsire Bhishma, the eldest of the Kurus, roared loudly like a lion and blew his conch.",
+        "kn": "ದುರ್ಯೋಧನನಿಗೆ ಹರ್ಷ ತರಲು, ಕುರುವೃದ್ಧರೂ ಪ್ರತಾಪಶಾಲಿಗಳೂ ಆದ ಪಿತಾಮಹ ಭೀಷ್ಮರು ಸಿಂಹನಾದದಂತೆ ಗರ್ಜಿಸಿ ಶಂಖವನ್ನು ಊದಿದರು."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ततः शङ्खाश्च भेर्यश्च",
+        "पणवानकगोमुखाः",
+        "सहसैवाभ्यहन्यन्त",
+        "स शब्दस्तुमुलोऽभवत्"
+      ],
+      "meaning": {
+        "en": "Then conches, kettledrums, tabors, drums and horns suddenly sounded together, and the noise was tremendous.",
+        "kn": "ಆಗ ಶಂಖಗಳು, ಭೇರಿಗಳು, ಪಣವ, ಆನಕ ಮತ್ತು ಗೋಮುಖ ವಾದ್ಯಗಳು ಒಮ್ಮೆಲೇ ಮೊಳಗಿದವು; ಆ ಶಬ್ದ ಭಯಂಕರವಾಯಿತು."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ततः श्वेतैर्हयैर्युक्ते",
+        "महति स्यन्दने स्थितौ",
+        "माधवः पाण्डवश्चैव",
+        "दिव्यौ शङ्खौ प्रदध्मतुः"
+      ],
+      "meaning": {
+        "en": "Then Madhava (Krishna) and the son of Pandu (Arjuna), seated in their great chariot yoked to white horses, blew their divine conches.",
+        "kn": "ಆಗ ಬಿಳಿಯ ಕುದುರೆಗಳನ್ನು ಕಟ್ಟಿದ ದೊಡ್ಡ ರಥದಲ್ಲಿ ಕುಳಿತಿದ್ದ ಮಾಧವ (ಕೃಷ್ಣ) ಮತ್ತು ಪಾಂಡವ (ಅರ್ಜುನ) ತಮ್ಮ ದಿವ್ಯ ಶಂಖಗಳನ್ನು ಊದಿದರು."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "पाञ्चजन्यं हृषीकेशो",
+        "देवदत्तं धनंजयः",
+        "पौण्ड्रं दध्मौ महाशङ्खं",
+        "भीमकर्मा वृकोदरः"
+      ],
+      "meaning": {
+        "en": "Hrishikesha blew the Panchajanya and Dhananjaya the Devadatta; Vrikodara (Bhima) of fearsome deeds blew the great conch Paundra.",
+        "kn": "ಹೃಷೀಕೇಶನು ಪಾಂಚಜನ್ಯವನ್ನು, ಧನಂಜಯನು ದೇವದತ್ತವನ್ನು ಊದಿದರು; ಭಯಂಕರ ಕರ್ಮಗಳ ವೃಕೋದರ (ಭೀಮ) ಪೌಂಡ್ರವೆಂಬ ಮಹಾಶಂಖವನ್ನು ಊದಿದನು."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अनन्तविजयं राजा",
+        "कुन्तीपुत्रो युधिष्ठिरः",
+        "नकुलः सहदेवश्च",
+        "सुघोषमणिपुष्पकौ"
+      ],
+      "meaning": {
+        "en": "King Yudhishthira, the son of Kunti, blew the Anantavijaya; Nakula and Sahadeva blew the Sughosha and the Manipushpaka.",
+        "kn": "ಕುಂತಿಯ ಮಗನಾದ ರಾಜ ಯುಧಿಷ್ಠಿರನು ಅನಂತವಿಜಯವನ್ನು ಊದಿದನು; ನಕುಲ ಮತ್ತು ಸಹದೇವರು ಸುಘೋಷ ಮತ್ತು ಮಣಿಪುಷ್ಪಕವನ್ನು ಊದಿದರು."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "काश्यश्च परमेष्वासः",
+        "शिखण्डी च महारथः",
+        "धृष्टद्युम्नो विराटश्च",
+        "सात्यकिश्चापराजितः"
+      ],
+      "meaning": {
+        "en": "The king of Kashi, a great archer; Shikhandi, a great chariot-warrior; Dhrishtadyumna and Virata; and Satyaki, the unconquered,",
+        "kn": "ಮಹಾ ಬಿಲ್ಲುಗಾರನಾದ ಕಾಶಿರಾಜ, ಮಹಾರಥನಾದ ಶಿಖಂಡಿ, ಧೃಷ್ಟದ್ಯುಮ್ನ, ವಿರಾಟ ಮತ್ತು ಅಜೇಯನಾದ ಸಾತ್ಯಕಿ,"
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "द्रुपदो द्रौपदेयाश्च",
+        "सर्वशः पृथिवीपते",
+        "सौभद्रश्च महाबाहुः",
+        "शङ्खान्दध्मुः पृथक्पृथक्"
+      ],
+      "meaning": {
+        "en": "Drupada, the sons of Draupadi, and the mighty-armed son of Subhadra: all of them, O lord of the earth, blew their own conches from every side.",
+        "kn": "ದ್ರುಪದ, ದ್ರೌಪದಿಯ ಮಕ್ಕಳು ಮತ್ತು ಮಹಾಬಾಹುವಾದ ಸುಭದ್ರೆಯ ಮಗ: ಎಲೈ ಭೂಪತಿಯೇ, ಇವರೆಲ್ಲರೂ ಎಲ್ಲ ಕಡೆಗಳಿಂದ ತಮ್ಮ ತಮ್ಮ ಶಂಖಗಳನ್ನು ಬೇರೆ ಬೇರೆಯಾಗಿ ಊದಿದರು."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "स घोषो धार्तराष्ट्राणां",
+        "हृदयानि व्यदारयत्",
+        "नभश्च पृथिवीं चैव",
+        "तुमुलो व्यनुनादयन्"
+      ],
+      "meaning": {
+        "en": "That roar, echoing through the sky and the earth, tore the hearts of Dhritarashtra's sons.",
+        "kn": "ಆಕಾಶ ಮತ್ತು ಭೂಮಿಯನ್ನು ಮೊಳಗಿಸುತ್ತಿದ್ದ ಆ ಘೋಷವು ಧೃತರಾಷ್ಟ್ರನ ಮಕ್ಕಳ ಹೃದಯಗಳನ್ನು ಸೀಳಿತು."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अथ व्यवस्थितान् दृष्ट्वा",
+        "धार्तराष्ट्रान्कपिध्वजः",
+        "प्रवृत्ते शस्त्रसंपाते",
+        "धनुरुद्यम्य पाण्डवः"
+      ],
+      "meaning": {
+        "en": "Then, seeing Dhritarashtra's sons drawn up, as the clash of weapons was about to begin, the Pandava with the monkey banner (Arjuna) raised his bow.",
+        "kn": "ಆಗ ಧೃತರಾಷ್ಟ್ರನ ಮಕ್ಕಳು ಸಿದ್ಧರಾಗಿ ನಿಂತಿರುವುದನ್ನು ನೋಡಿ, ಆಯುಧಗಳ ಪ್ರಯೋಗ ಆರಂಭವಾಗುವ ಹೊತ್ತಿನಲ್ಲಿ, ಕಪಿಧ್ವಜನಾದ ಪಾಂಡವ (ಅರ್ಜುನ) ಬಿಲ್ಲನ್ನು ಎತ್ತಿ ಹಿಡಿದನು."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "हृषीकेशं तदा वाक्य-",
+        "मिदमाह महीपते",
+        "सेनयोरुभयोर्मध्ये",
+        "रथं स्थापय मेऽच्युत"
+      ],
+      "meaning": {
+        "en": "Then, O king, Arjuna spoke these words to Hrishikesha: \"O Achyuta, place my chariot between the two armies,",
+        "kn": "ಎಲೈ ರಾಜನೇ, ಆಗ ಅರ್ಜುನನು ಹೃಷೀಕೇಶನಿಗೆ ಈ ಮಾತನ್ನು ಹೇಳಿದನು: \"ಅಚ್ಯುತನೇ, ನನ್ನ ರಥವನ್ನು ಎರಡೂ ಸೇನೆಗಳ ನಡುವೆ ನಿಲ್ಲಿಸು,"
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यावदेतान्निरीक्षेऽहं",
+        "योद्धुकामानवस्थितान्",
+        "कैर्मया सह योद्धव्य-",
+        "मस्मिन्रणसमुद्यमे"
+      ],
+      "meaning": {
+        "en": "so that I may look at these men standing ready and eager to fight, and see with whom I must fight in this battle.",
+        "kn": "ಯುದ್ಧ ಮಾಡಲು ಬಯಸಿ ನಿಂತಿರುವ ಇವರನ್ನು ನಾನು ನೋಡುವಂತೆ, ಈ ಯುದ್ಧಪ್ರಯತ್ನದಲ್ಲಿ ನಾನು ಯಾರೊಂದಿಗೆ ಹೋರಾಡಬೇಕೆಂದು ತಿಳಿಯುವಂತೆ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "योत्स्यमानानवेक्षेऽहं",
+        "य एतेऽत्र समागताः",
+        "धार्तराष्ट्रस्य दुर्बुद्धे-",
+        "र्युद्धे प्रियचिकीर्षवः"
+      ],
+      "meaning": {
+        "en": "I wish to see those who have gathered here ready to fight, wanting to please the evil-minded son of Dhritarashtra in battle.\"",
+        "kn": "ದುರ್ಬುದ್ಧಿಯಾದ ಧೃತರಾಷ್ಟ್ರಪುತ್ರನಿಗೆ (ದುರ್ಯೋಧನನಿಗೆ) ಯುದ್ಧದಲ್ಲಿ ಪ್ರಿಯ ಮಾಡಲು ಬಯಸಿ ಇಲ್ಲಿ ಸೇರಿರುವ ಯೋಧರನ್ನು ನಾನು ನೋಡಬೇಕು.\""
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "speaker": "सञ्जय उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "एवमुक्तो हृषीकेशो",
+        "गुडाकेशेन भारत",
+        "सेनयोरुभयोर्मध्ये",
+        "स्थापयित्वा रथोत्तमम्"
+      ],
+      "meaning": {
+        "en": "Sanjaya said: O descendant of Bharata, when Gudakesha (Arjuna) had spoken thus, Hrishikesha drew up the finest of chariots between the two armies,",
+        "kn": "ಸಂಜಯನು ಹೇಳಿದನು: ಎಲೈ ಭರತವಂಶಜನೇ, ಗುಡಾಕೇಶನು (ಅರ್ಜುನ) ಹೀಗೆ ಹೇಳಿದಾಗ, ಹೃಷೀಕೇಶನು ಶ್ರೇಷ್ಠ ರಥವನ್ನು ಎರಡೂ ಸೇನೆಗಳ ನಡುವೆ ತಂದು ನಿಲ್ಲಿಸಿದನು,"
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "भीष्मद्रोणप्रमुखतः",
+        "सर्वेषां च महीक्षिताम्",
+        "उवाच पार्थ पश्यैता-",
+        "न्समवेतान्कुरूनिति"
+      ],
+      "meaning": {
+        "en": "in front of Bhishma, Drona and all the kings, and said: \"O Partha, behold these Kurus assembled here.\"",
+        "kn": "ಭೀಷ್ಮ, ದ್ರೋಣ ಮತ್ತು ಎಲ್ಲಾ ರಾಜರ ಎದುರಿನಲ್ಲಿ ನಿಲ್ಲಿಸಿ, \"ಪಾರ್ಥನೇ, ಇಲ್ಲಿ ಸೇರಿರುವ ಕೌರವರನ್ನು ನೋಡು\" ಎಂದು ಹೇಳಿದನು."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तत्रापश्यत्स्थितान्पार्थः",
+        "पितॄनथ पितामहान्",
+        "आचार्यान्मातुलान्भ्रातॄ-",
+        "न्पुत्रान्पौत्रान्सखींस्तथा"
+      ],
+      "meaning": {
+        "en": "There Partha saw standing his elders, his grandfathers, teachers, maternal uncles, brothers, sons, grandsons and friends,",
+        "kn": "ಅಲ್ಲಿ ಪಾರ್ಥನು ನಿಂತಿದ್ದ ತಂದೆಯ ಸಮಾನರನ್ನು, ಅಜ್ಜಂದಿರನ್ನು, ಗುರುಗಳನ್ನು, ಸೋದರಮಾವಂದಿರನ್ನು, ಸಹೋದರರನ್ನು, ಮಕ್ಕಳನ್ನು, ಮೊಮ್ಮಕ್ಕಳನ್ನು ಮತ್ತು ಸ್ನೇಹಿತರನ್ನು ಕಂಡನು,"
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्वशुरान्सुहृदश्चैव",
+        "सेनयोरुभयोरपि",
+        "तान्समीक्ष्य स कौन्तेयः",
+        "सर्वान्बन्धूनवस्थितान्"
+      ],
+      "meaning": {
+        "en": "and fathers-in-law and well-wishers, in both armies. Seeing all those relatives standing there, the son of Kunti",
+        "kn": "ಮಾವಂದಿರನ್ನೂ ಹಿತೈಷಿಗಳನ್ನೂ ಕೂಡ, ಎರಡೂ ಸೇನೆಗಳಲ್ಲಿ. ನಿಂತಿದ್ದ ಆ ಎಲ್ಲ ಬಂಧುಗಳನ್ನು ನೋಡಿ ಕುಂತಿಯ ಮಗನು"
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "कृपया परयाऽऽविष्टो",
+        "विषीदन्निदमब्रवीत्",
+        "दृष्ट्वेमं स्वजनं कृष्ण",
+        "युयुत्सुं समुपस्थितम्"
+      ],
+      "meaning": {
+        "en": "was filled with deep compassion and, grieving, said: \"O Krishna, seeing these kinsmen of mine standing before me, eager to fight,",
+        "kn": "ಅತೀವ ಕರುಣೆಯಿಂದ ತುಂಬಿ, ದುಃಖಿಸುತ್ತಾ ಹೀಗೆ ಹೇಳಿದನು: \"ಕೃಷ್ಣಾ, ಯುದ್ಧ ಮಾಡಲು ಬಯಸಿ ಎದುರು ನಿಂತಿರುವ ನನ್ನ ಈ ಬಂಧುಗಳನ್ನು ನೋಡಿ,"
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सीदन्ति मम गात्राणि",
+        "मुखं च परिशुष्यति",
+        "वेपथुश्च शरीरे मे",
+        "रोमहर्षश्च जायते"
+      ],
+      "meaning": {
+        "en": "my limbs fail and my mouth goes dry; my body trembles and my hair stands on end.",
+        "kn": "ನನ್ನ ಅಂಗಗಳು ಕುಸಿಯುತ್ತಿವೆ, ಬಾಯಿ ಒಣಗುತ್ತಿದೆ; ದೇಹ ನಡುಗುತ್ತಿದೆ, ರೋಮಗಳು ನಿಮಿರುತ್ತಿವೆ."
+      }
+    },
+    {
+      "verse": 30,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "गाण्डीवं स्रंसते हस्ता-",
+        "त्त्वक्चैव परिदह्यते",
+        "न च शक्नोम्यवस्थातुं",
+        "भ्रमतीव च मे मनः"
+      ],
+      "meaning": {
+        "en": "The Gandiva bow slips from my hand and my skin burns. I cannot stand steady, and my mind seems to whirl.",
+        "kn": "ಗಾಂಡೀವ ಧನುಸ್ಸು ಕೈಯಿಂದ ಜಾರುತ್ತಿದೆ, ಚರ್ಮ ಸುಡುತ್ತಿದೆ. ನನಗೆ ನಿಲ್ಲಲಾಗುತ್ತಿಲ್ಲ, ಮನಸ್ಸು ಗಿರಗಿರನೆ ತಿರುಗುತ್ತಿದೆ."
+      }
+    },
+    {
+      "verse": 31,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "निमित्तानि च पश्यामि",
+        "विपरीतानि केशव",
+        "न च श्रेयोऽनुपश्यामि",
+        "हत्वा स्वजनमाहवे"
+      ],
+      "meaning": {
+        "en": "I see bad omens, O Keshava, and I see no good in killing my own people in battle.",
+        "kn": "ಕೇಶವಾ, ನಾನು ಅಪಶಕುನಗಳನ್ನು ಕಾಣುತ್ತಿದ್ದೇನೆ; ಯುದ್ಧದಲ್ಲಿ ನನ್ನ ಬಂಧುಗಳನ್ನು ಕೊಂದರೆ ಯಾವ ಒಳಿತನ್ನೂ ಕಾಣುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 32,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न काङ्क्षे विजयं कृष्ण",
+        "न च राज्यं सुखानि च",
+        "किं नो राज्येन गोविन्द",
+        "किं भोगैर्जीवितेन वा"
+      ],
+      "meaning": {
+        "en": "I do not desire victory, O Krishna, nor a kingdom, nor pleasures. What use is a kingdom to us, O Govinda? What use are enjoyments, or even life?",
+        "kn": "ಕೃಷ್ಣಾ, ನಾನು ವಿಜಯವನ್ನು ಬಯಸುವುದಿಲ್ಲ, ರಾಜ್ಯವನ್ನೂ ಸುಖಗಳನ್ನೂ ಬಯಸುವುದಿಲ್ಲ. ಗೋವಿಂದಾ, ನಮಗೆ ರಾಜ್ಯದಿಂದ ಏನು ಪ್ರಯೋಜನ? ಭೋಗಗಳಿಂದ ಅಥವಾ ಬದುಕಿನಿಂದಲೇ ಏನು ಪ್ರಯೋಜನ?"
+      }
+    },
+    {
+      "verse": 33,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "येषामर्थे काङ्क्षितं नो",
+        "राज्यं भोगाः सुखानि च",
+        "त इमेऽवस्थिता युद्धे",
+        "प्राणांस्त्यक्त्वा धनानि च"
+      ],
+      "meaning": {
+        "en": "Those for whose sake we want a kingdom, enjoyments and pleasures stand here in battle, ready to give up their lives and riches.",
+        "kn": "ಯಾರಿಗಾಗಿ ನಾವು ರಾಜ್ಯ, ಭೋಗ ಮತ್ತು ಸುಖಗಳನ್ನು ಬಯಸಿದೆವೋ, ಅವರೇ ಪ್ರಾಣ ಮತ್ತು ಸಂಪತ್ತನ್ನು ತ್ಯಜಿಸಲು ಸಿದ್ಧರಾಗಿ ಯುದ್ಧದಲ್ಲಿ ನಿಂತಿದ್ದಾರೆ."
+      }
+    },
+    {
+      "verse": 34,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आचार्याः पितरः पुत्रा-",
+        "स्तथैव च पितामहाः",
+        "मातुलाः श्चशुराः पौत्राः",
+        "श्यालाः सम्बन्धिनस्तथा"
+      ],
+      "meaning": {
+        "en": "Teachers, fathers, sons, and likewise grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law and other relatives.",
+        "kn": "ಗುರುಗಳು, ತಂದೆಯಂದಿರು, ಮಕ್ಕಳು, ಹಾಗೆಯೇ ಅಜ್ಜಂದಿರು, ಸೋದರಮಾವಂದಿರು, ಮಾವಂದಿರು, ಮೊಮ್ಮಕ್ಕಳು, ಭಾವಮೈದುನರು ಮತ್ತು ಇತರ ಬಂಧುಗಳು."
+      }
+    },
+    {
+      "verse": 35,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एतान्न हन्तुमिच्छामि",
+        "घ्नतोऽपि मधुसूदन",
+        "अपि त्रैलोक्यराज्यस्य",
+        "हेतोः किं नु महीकृते"
+      ],
+      "meaning": {
+        "en": "I do not wish to kill them, O Madhusudana, even if they kill me; not even for the kingdom of the three worlds, let alone for the earth.",
+        "kn": "ಮಧುಸೂದನಾ, ಇವರು ನನ್ನನ್ನು ಕೊಂದರೂ ನಾನು ಇವರನ್ನು ಕೊಲ್ಲಲು ಬಯಸುವುದಿಲ್ಲ; ಮೂರು ಲೋಕಗಳ ರಾಜ್ಯಕ್ಕಾಗಿಯೂ ಅಲ್ಲ, ಇನ್ನು ಭೂಮಿಗಾಗಿ ಎಂದರೆ ಹೇಳುವುದೇನು?"
+      }
+    },
+    {
+      "verse": 36,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "निहत्य धार्तराष्ट्रान्नः",
+        "का प्रीतिः स्याज्जनार्दन",
+        "पापमेवाश्रयेदस्मा-",
+        "न्हत्वैतानाततायिनः"
+      ],
+      "meaning": {
+        "en": "What joy can we have, O Janardana, from killing Dhritarashtra's sons? Only sin will cling to us if we kill these attackers.",
+        "kn": "ಜನಾರ್ದನಾ, ಧೃತರಾಷ್ಟ್ರನ ಮಕ್ಕಳನ್ನು ಕೊಂದು ನಮಗೆ ಯಾವ ಸಂತೋಷ? ಈ ಆಕ್ರಮಣಕಾರರನ್ನು ಕೊಂದರೆ ಪಾಪವೇ ನಮ್ಮನ್ನು ಅಂಟಿಕೊಳ್ಳುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 37,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्मान्नार्हा वयं हन्तुं",
+        "धार्तराष्ट्रान्स्वबान्धवान्",
+        "स्वजनं हि कथं हत्वा",
+        "सुखिनः स्याम माधव"
+      ],
+      "meaning": {
+        "en": "Therefore we should not kill our own kinsmen, Dhritarashtra's sons. How could we be happy, O Madhava, after killing our own people?",
+        "kn": "ಆದ್ದರಿಂದ ನಮ್ಮ ಬಂಧುಗಳಾದ ಧೃತರಾಷ್ಟ್ರನ ಮಕ್ಕಳನ್ನು ಕೊಲ್ಲುವುದು ನಮಗೆ ಯೋಗ್ಯವಲ್ಲ. ಮಾಧವಾ, ನಮ್ಮ ಜನರನ್ನೇ ಕೊಂದು ನಾವು ಹೇಗೆ ಸುಖಿಗಳಾಗುವೆವು?"
+      }
+    },
+    {
+      "verse": 38,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यद्यप्येते न पश्यन्ति",
+        "लोभोपहतचेतसः",
+        "कुलक्षयकृतं दोषं",
+        "मित्रद्रोहे च पातकम्"
+      ],
+      "meaning": {
+        "en": "Even if these men, whose minds are overpowered by greed, do not see the sin of destroying a family or the wrong of betraying friends,",
+        "kn": "ಲೋಭದಿಂದ ಬುದ್ಧಿ ಕೆಟ್ಟ ಇವರು ಕುಲನಾಶದ ದೋಷವನ್ನೂ ಮಿತ್ರದ್ರೋಹದ ಪಾಪವನ್ನೂ ಕಾಣದಿದ್ದರೂ,"
+      }
+    },
+    {
+      "verse": 39,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कथं न ज्ञेयमस्माभिः",
+        "पापादस्मान्निवर्तितुम्",
+        "कुलक्षयकृतं दोषं",
+        "प्रपश्यद्भिर्जनार्दन"
+      ],
+      "meaning": {
+        "en": "why should we, who clearly see the evil of destroying a family, not know enough to turn away from this sin, O Janardana?",
+        "kn": "ಜನಾರ್ದನಾ, ಕುಲನಾಶದ ದೋಷವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವ ನಾವು ಈ ಪಾಪದಿಂದ ಹಿಂದೆ ಸರಿಯಬೇಕೆಂದು ತಿಳಿಯದಿರುವುದು ಹೇಗೆ?"
+      }
+    },
+    {
+      "verse": 40,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कुलक्षये प्रणश्यन्ति",
+        "कुलधर्माः सनातनाः",
+        "धर्मे नष्टे कुलं कृत्स्न-",
+        "मधर्मोऽभिभवत्युत"
+      ],
+      "meaning": {
+        "en": "When a family is destroyed, its ancient family duties perish. When duty is lost, lawlessness overcomes the whole family.",
+        "kn": "ಕುಲ ನಾಶವಾದರೆ ಸನಾತನ ಕುಲಧರ್ಮಗಳು ನಶಿಸುತ್ತವೆ; ಧರ್ಮ ನಶಿಸಿದಾಗ ಅಧರ್ಮವು ಇಡೀ ಕುಲವನ್ನು ಆವರಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 41,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अधर्माभिभवात्कृष्ण",
+        "प्रदुष्यन्ति कुलस्त्रियः",
+        "स्त्रीषु दुष्टासु वार्ष्णेय",
+        "जायते वर्णसङ्करः"
+      ],
+      "meaning": {
+        "en": "When lawlessness spreads, O Krishna, the women of the family become corrupted; and when women are corrupted, O Varshneya, confusion of the social orders (varna-sankara) arises.",
+        "kn": "ಕೃಷ್ಣಾ, ಅಧರ್ಮ ಹೆಚ್ಚಾದಾಗ ಕುಲದ ಸ್ತ್ರೀಯರು ಕೆಡುತ್ತಾರೆ; ವಾರ್ಷ್ಣೇಯಾ, ಸ್ತ್ರೀಯರು ಕೆಟ್ಟಾಗ ವರ್ಣಸಂಕರ (ವರ್ಣಗಳ ಗೊಂದಲ) ಉಂಟಾಗುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 42,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सङ्करो नरकायैव",
+        "कुलघ्नानां कुलस्य च",
+        "पतन्ति पितरो ह्येषां",
+        "लुप्तपिण्डोदकक्रियाः"
+      ],
+      "meaning": {
+        "en": "That confusion leads the family and its destroyers to hell, for their ancestors fall when the offerings of rice-balls and water cease.",
+        "kn": "ಆ ಸಂಕರವು ಕುಲವನ್ನು ನಾಶಮಾಡಿದವರನ್ನೂ ಕುಲವನ್ನೂ ನರಕಕ್ಕೇ ಒಯ್ಯುತ್ತದೆ; ಪಿಂಡ ಮತ್ತು ಜಲದ ಕ್ರಿಯೆಗಳು ನಿಂತುಹೋಗುವುದರಿಂದ ಅವರ ಪಿತೃಗಳು ಬೀಳುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 43,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "दोषैरेतैः कुलघ्नानां",
+        "वर्णसङ्करकारकैः",
+        "उत्साद्यन्ते जातिधर्माः",
+        "कुलधर्माश्च शाश्वताः"
+      ],
+      "meaning": {
+        "en": "By these faults of the destroyers of the family, which cause confusion of the orders, the age-old duties of community and family are wiped out.",
+        "kn": "ವರ್ಣಸಂಕರಕ್ಕೆ ಕಾರಣವಾಗುವ ಕುಲನಾಶಕರ ಈ ದೋಷಗಳಿಂದ ಜಾತಿಧರ್ಮಗಳೂ ಶಾಶ್ವತವಾದ ಕುಲಧರ್ಮಗಳೂ ನಾಶವಾಗುತ್ತವೆ."
+      }
+    },
+    {
+      "verse": 44,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "उत्सन्नकुलधर्माणां",
+        "मनुष्याणां जनार्दन",
+        "नरकेऽनियतं वासो",
+        "भवतीत्यनुशुश्रुम"
+      ],
+      "meaning": {
+        "en": "We have heard, O Janardana, that people whose family duties are destroyed must dwell in hell for an indefinite time.",
+        "kn": "ಜನಾರ್ದನಾ, ಕುಲಧರ್ಮಗಳು ನಾಶವಾದ ಮನುಷ್ಯರು ಅನಿರ್ದಿಷ್ಟ ಕಾಲ ನರಕದಲ್ಲಿ ವಾಸಿಸಬೇಕಾಗುತ್ತದೆ ಎಂದು ನಾವು ಕೇಳಿದ್ದೇವೆ."
+      }
+    },
+    {
+      "verse": 45,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अहो बत महत्पापं",
+        "कर्तुं व्यवसिता वयम्",
+        "यद्राज्यसुखलोभेन",
+        "हन्तुं स्वजनमुद्यताः"
+      ],
+      "meaning": {
+        "en": "Alas, we have set ourselves to commit a great sin, for out of greed for the pleasures of a kingdom we are ready to kill our own people.",
+        "kn": "ಅಯ್ಯೋ, ರಾಜ್ಯಸುಖದ ಆಸೆಯಿಂದ ನಮ್ಮ ಜನರನ್ನೇ ಕೊಲ್ಲಲು ಸಿದ್ಧರಾಗಿ ನಾವು ಮಹಾಪಾಪ ಮಾಡಲು ಹೊರಟಿದ್ದೇವೆ."
+      }
+    },
+    {
+      "verse": 46,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यदि मामप्रतीकार-",
+        "मशस्त्रं शस्त्रपाणयः",
+        "धार्तराष्ट्रा रणे हन्यु-",
+        "स्तन्मे क्षेमतरं भवेत्"
+      ],
+      "meaning": {
+        "en": "If Dhritarashtra's sons, weapons in hand, were to kill me unresisting and unarmed in battle, that would be better for me.",
+        "kn": "ಆಯುಧ ಹಿಡಿದ ಧೃತರಾಷ್ಟ್ರನ ಮಕ್ಕಳು, ಪ್ರತಿರೋಧ ಮಾಡದ, ನಿಶ್ಶಸ್ತ್ರನಾದ ನನ್ನನ್ನು ಯುದ್ಧದಲ್ಲಿ ಕೊಂದರೆ, ಅದು ನನಗೆ ಹೆಚ್ಚು ಕ್ಷೇಮ.\""
+      }
+    },
+    {
+      "verse": 47,
+      "reviewed": false,
+      "speaker": "सञ्जय उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "एवमुक्त्वाऽर्जुनः संख्ये",
+        "रथोपस्थ उपाविशत्",
+        "विसृज्य सशरं चापं",
+        "शोकसंविग्नमानसः"
+      ],
+      "meaning": {
+        "en": "Sanjaya said: Having spoken thus on the battlefield, Arjuna cast aside his bow and arrows and sat down on the seat of his chariot, his mind overwhelmed with grief.",
+        "kn": "ಸಂಜಯನು ಹೇಳಿದನು: ಯುದ್ಧಭೂಮಿಯಲ್ಲಿ ಹೀಗೆ ಹೇಳಿ, ಅರ್ಜುನನು ಬಿಲ್ಲು ಬಾಣಗಳನ್ನು ಬಿಸಾಡಿ, ಶೋಕದಿಂದ ಕಳವಳಗೊಂಡ ಮನಸ್ಸಿನಿಂದ ರಥದ ಆಸನದ ಮೇಲೆ ಕುಳಿತನು."
       }
     }
   ]

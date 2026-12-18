@@ -21,7 +21,8 @@ export function loadVerses() {
       const prev = verses.at(-1);
       const expected = prev && prev.chapter === ch.chapter ? prev.verse + 1 : 1;
       if (v.verse !== expected) throw new Error(`${f}: expected verse ${expected}, found ${v.verse}`);
-      if (v.padas?.length !== 4 && v.chandas === 'anushtubh') throw new Error(`${f} verse ${v.verse}: need 4 padas`);
+      if (v.padas?.length !== 4) throw new Error(`${f} verse ${v.verse}: need 4 padas`);
+      if (v.reviewed && !(v.meaning?.en && v.meaning?.kn)) throw new Error(`${f} verse ${v.verse}: marked reviewed but a meaning is missing`);
       const date = new Date(Date.parse(config.launchDate) + (day - 1) * DAY).toISOString().slice(0, 10);
       const unlockAt = Date.parse(date) + config.unlockHourIST * 3_600_000 - IST;
       const id = `${ch.chapter}-${v.verse}`;

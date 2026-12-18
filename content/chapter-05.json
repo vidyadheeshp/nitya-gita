@@ -1,0 +1,447 @@
+{
+  "chapter": 5,
+  "name": {
+    "sa": "कर्मसंन्यासयोगः",
+    "en": "Karma Sannyasa Yoga",
+    "kn": "ಕರ್ಮಸಂನ್ಯಾಸಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "संन्यासं कर्मणां कृष्ण",
+        "पुनर्योगं च शंससि",
+        "यच्छ्रेय एतयोरेकं",
+        "तन्मे ब्रूहि सुनिश्चितम्"
+      ],
+      "meaning": {
+        "en": "Arjuna said: You praise the renunciation of actions, O Krishna, and then again the yoga of action. Tell me for certain which one of these two is better.",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಕೃಷ್ಣಾ, ಕರ್ಮಗಳ ಸಂನ್ಯಾಸವನ್ನೂ ಮತ್ತೆ ಕರ್ಮಯೋಗವನ್ನೂ ಹೊಗಳುತ್ತಿರುವೆ. ಇವೆರಡರಲ್ಲಿ ಯಾವುದು ಶ್ರೇಷ್ಠವೋ ಆ ಒಂದನ್ನು ನನಗೆ ನಿಶ್ಚಯವಾಗಿ ಹೇಳು."
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "संन्यासः कर्मयोगश्च",
+        "निःश्रेयसकरावुभौ",
+        "तयोस्तु कर्मसंन्यासा-",
+        "त्कर्मयोगो विशिष्यते"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Renunciation and the yoga of action both lead to the highest good; but of the two, the yoga of action is better than the renunciation of action.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಸಂನ್ಯಾಸ ಮತ್ತು ಕರ್ಮಯೋಗ ಎರಡೂ ಪರಮ ಶ್ರೇಯಸ್ಸನ್ನು ನೀಡುತ್ತವೆ; ಆದರೆ ಅವೆರಡರಲ್ಲಿ ಕರ್ಮಸಂನ್ಯಾಸಕ್ಕಿಂತ ಕರ್ಮಯೋಗ ಶ್ರೇಷ್ಠ."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ज्ञेयः स नित्यसंन्यासी",
+        "यो न द्वेष्टि न काङ्क्षति",
+        "निर्द्वन्द्वो हि महाबाहो",
+        "सुखं बन्धात्प्रमुच्यते"
+      ],
+      "meaning": {
+        "en": "Know that person to be a constant renouncer who neither hates nor desires; for, free from the pairs of opposites, O mighty-armed, one is easily freed from bondage.",
+        "kn": "ಯಾರು ದ್ವೇಷಿಸುವುದಿಲ್ಲವೋ, ಬಯಸುವುದಿಲ್ಲವೋ ಅವನನ್ನು ನಿತ್ಯ ಸಂನ್ಯಾಸಿ ಎಂದು ತಿಳಿ; ಮಹಾಬಾಹುವೇ, ದ್ವಂದ್ವಗಳಿಂದ ಮುಕ್ತನಾದವನು ಸುಲಭವಾಗಿ ಬಂಧನದಿಂದ ಬಿಡುಗಡೆ ಹೊಂದುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सांख्ययोगौ पृथग्बालाः",
+        "प्रवदन्ति न पण्डिताः",
+        "एकमप्यास्थितः सम्य-",
+        "गुभयोर्विन्दते फलम्"
+      ],
+      "meaning": {
+        "en": "The childish, not the wise, speak of Sankhya and yoga as separate. One who is truly established in either gains the fruit of both.",
+        "kn": "ಸಾಂಖ್ಯ ಮತ್ತು ಯೋಗ ಬೇರೆ ಬೇರೆ ಎಂದು ಮಕ್ಕಳಂಥ ಅಜ್ಞರು ಹೇಳುತ್ತಾರೆ, ಪಂಡಿತರಲ್ಲ. ಒಂದರಲ್ಲಿ ಚೆನ್ನಾಗಿ ನೆಲೆಸಿದವನು ಎರಡರ ಫಲವನ್ನೂ ಪಡೆಯುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यत्सांख्यैः प्राप्यते स्थानं",
+        "तद्योगैरपि गम्यते",
+        "एकं सांख्यं च योगं च",
+        "यः पश्यति स पश्यति"
+      ],
+      "meaning": {
+        "en": "The state reached by the Sankhyas is also reached by the yogis. One who sees Sankhya and yoga as one truly sees.",
+        "kn": "ಸಾಂಖ್ಯರು ಪಡೆಯುವ ಸ್ಥಾನವನ್ನು ಯೋಗಿಗಳೂ ಪಡೆಯುತ್ತಾರೆ. ಸಾಂಖ್ಯ ಮತ್ತು ಯೋಗವನ್ನು ಒಂದೇ ಎಂದು ಕಾಣುವವನೇ ನಿಜವಾಗಿ ಕಾಣುವವನು."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "संन्यासस्तु महाबाहो",
+        "दुःखमाप्तुमयोगतः",
+        "योगयुक्तो मुनिर्ब्रह्म",
+        "नचिरेणाधिगच्छति"
+      ],
+      "meaning": {
+        "en": "But renunciation, O mighty-armed, is hard to attain without yoga; the sage who is steady in yoga reaches Brahman before long.",
+        "kn": "ಮಹಾಬಾಹುವೇ, ಯೋಗವಿಲ್ಲದೆ ಸಂನ್ಯಾಸವನ್ನು ಪಡೆಯುವುದು ಕಷ್ಟ; ಯೋಗಯುಕ್ತನಾದ ಮುನಿಯು ಬೇಗನೆ ಬ್ರಹ್ಮವನ್ನು ಸೇರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "योगयुक्तो विशुद्धात्मा",
+        "विजितात्मा जितेन्द्रियः",
+        "सर्वभूतात्मभूतात्मा",
+        "कुर्वन्नपि न लिप्यते"
+      ],
+      "meaning": {
+        "en": "One who is steady in yoga, pure in mind, with self and senses conquered, whose self has become the self of all beings, is not tainted even while acting.",
+        "kn": "ಯೋಗಯುಕ್ತ, ಶುದ್ಧಾತ್ಮ, ಆತ್ಮವನ್ನು ಗೆದ್ದವನು, ಇಂದ್ರಿಯಗಳನ್ನು ಗೆದ್ದವನು, ಸರ್ವಭೂತಗಳ ಆತ್ಮವೇ ತನ್ನ ಆತ್ಮವಾದವನು ಕರ್ಮ ಮಾಡಿದರೂ ಅಂಟಿಕೊಳ್ಳುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "other",
+      "padas": [
+        "नैव किंचित्करोमीति",
+        "युक्तो मन्येत तत्त्ववित्",
+        "पश्यन् शृणवन्स्पृशञ्जिघ्र-",
+        "न्नश्नन्गच्छन्स्वपन् श्वसन्"
+      ],
+      "meaning": {
+        "en": "The one steady in yoga, who knows the truth, thinks, “I do nothing at all,” even while seeing, hearing, touching, smelling, eating, walking, sleeping and breathing,",
+        "kn": "ನೋಡುವಾಗ, ಕೇಳುವಾಗ, ಸ್ಪರ್ಶಿಸುವಾಗ, ವಾಸನೆ ಗ್ರಹಿಸುವಾಗ, ಉಣ್ಣುವಾಗ, ನಡೆಯುವಾಗ, ಮಲಗುವಾಗ, ಉಸಿರಾಡುವಾಗ ಕೂಡ, ತತ್ತ್ವವನ್ನು ಅರಿತ ಯೋಗಿಯು “ನಾನು ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ” ಎಂದು ಭಾವಿಸುತ್ತಾನೆ,"
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "प्रलपन्विसृजन्गृह्ण-",
+        "न्नुन्मिषन्निमिषन्नपि",
+        "इन्द्रियाणीन्द्रियार्थेषु",
+        "वर्तन्त इति धारयन्"
+      ],
+      "meaning": {
+        "en": "while speaking, letting go, grasping, opening and closing the eyes, holding the conviction that only the senses are moving among the objects of the senses.",
+        "kn": "ಮಾತನಾಡುವಾಗ, ಬಿಡುವಾಗ, ಹಿಡಿಯುವಾಗ, ಕಣ್ಣು ತೆರೆಯುವಾಗ, ಮುಚ್ಚುವಾಗ ಕೂಡ, ಇಂದ್ರಿಯಗಳೇ ಇಂದ್ರಿಯ ವಿಷಯಗಳಲ್ಲಿ ವರ್ತಿಸುತ್ತಿವೆ ಎಂದು ಧರಿಸುತ್ತಾ."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ब्रह्मण्याधाय कर्माणि",
+        "सङ्गं त्यक्त्वा करोति यः",
+        "लिप्यते न स पापेन",
+        "पद्मपत्रमिवाम्भसा"
+      ],
+      "meaning": {
+        "en": "One who acts, offering actions to Brahman and giving up attachment, is not touched by sin, as a lotus leaf is not touched by water.",
+        "kn": "ಕರ್ಮಗಳನ್ನು ಬ್ರಹ್ಮನಿಗೆ ಅರ್ಪಿಸಿ, ಆಸಕ್ತಿಯನ್ನು ಬಿಟ್ಟು ಮಾಡುವವನು, ನೀರು ತಾವರೆ ಎಲೆಯನ್ನು ಅಂಟದಂತೆ, ಪಾಪದಿಂದ ಅಂಟಿಕೊಳ್ಳುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कायेन मनसा बुद्ध्या",
+        "केवलैरिन्द्रियैरपि",
+        "योगिनः कर्म कुर्वन्ति",
+        "सङ्गं त्यक्त्वाऽऽत्मशुद्धये"
+      ],
+      "meaning": {
+        "en": "Yogis perform action with body, mind, intellect and even the senses alone, giving up attachment, for the purification of the self.",
+        "kn": "ಯೋಗಿಗಳು ಆಸಕ್ತಿಯನ್ನು ಬಿಟ್ಟು, ಆತ್ಮಶುದ್ಧಿಗಾಗಿ ದೇಹ, ಮನಸ್ಸು, ಬುದ್ಧಿ ಮತ್ತು ಕೇವಲ ಇಂದ್ರಿಯಗಳಿಂದಲೂ ಕರ್ಮ ಮಾಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "युक्तः कर्मफलं त्यक्त्वा",
+        "शान्तिमाप्नोति नैष्ठिकीम्",
+        "अयुक्तः कामकारेण",
+        "फले सक्तो निबध्यते"
+      ],
+      "meaning": {
+        "en": "The one who is steady, having given up the fruit of action, attains lasting peace; the unsteady one, attached to the fruit through desire, is bound.",
+        "kn": "ಯೋಗಯುಕ್ತನು ಕರ್ಮಫಲವನ್ನು ತ್ಯಜಿಸಿ ನೈಷ್ಠಿಕ ಶಾಂತಿಯನ್ನು ಪಡೆಯುತ್ತಾನೆ; ಅಯುಕ್ತನು ಆಸೆಯಿಂದ ಫಲದಲ್ಲಿ ಆಸಕ್ತನಾಗಿ ಬಂಧಿತನಾಗುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्वकर्माणि मनसा",
+        "संन्यस्यास्ते सुखं वशी",
+        "नवद्वारे पुरे देही",
+        "नैव कुर्वन्न कारयन्"
+      ],
+      "meaning": {
+        "en": "Mentally renouncing all actions, the self-controlled embodied one rests happily in the city of nine gates, neither acting nor causing action.",
+        "kn": "ಎಲ್ಲ ಕರ್ಮಗಳನ್ನು ಮನಸ್ಸಿನಿಂದ ತ್ಯಜಿಸಿ, ವಶೇಂದ್ರಿಯನಾದ ದೇಹಿಯು ಒಂಬತ್ತು ಬಾಗಿಲುಗಳ ನಗರದಲ್ಲಿ ತಾನು ಮಾಡದೆ, ಮಾಡಿಸದೆ ಸುಖವಾಗಿರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न कर्तृत्वं न कर्माणि",
+        "लोकस्य सृजति प्रभुः",
+        "न कर्मफलसंयोगं",
+        "स्वभावस्तु प्रवर्तते"
+      ],
+      "meaning": {
+        "en": "The Lord does not create agency or actions for the world, nor the connection of action with its fruit; it is nature that works.",
+        "kn": "ಪ್ರಭುವು ಲೋಕಕ್ಕೆ ಕರ್ತೃತ್ವವನ್ನಾಗಲಿ ಕರ್ಮಗಳನ್ನಾಗಲಿ, ಕರ್ಮ ಮತ್ತು ಫಲದ ಸಂಯೋಗವನ್ನಾಗಲಿ ಸೃಷ್ಟಿಸುವುದಿಲ್ಲ; ಸ್ವಭಾವವೇ ಪ್ರವರ್ತಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "नादत्ते कस्यचित्पापं",
+        "न चैव सुकृतं विभुः",
+        "अज्ञानेनावृतं ज्ञानं",
+        "तेन मुह्यन्ति जन्तवः"
+      ],
+      "meaning": {
+        "en": "The all-pervading Lord takes on no one's sin or merit. Knowledge is covered by ignorance, and thereby creatures are deluded.",
+        "kn": "ವಿಭುವು ಯಾರ ಪಾಪವನ್ನೂ ಪುಣ್ಯವನ್ನೂ ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ. ಜ್ಞಾನವು ಅಜ್ಞಾನದಿಂದ ಮುಚ್ಚಲ್ಪಟ್ಟಿದೆ; ಅದರಿಂದ ಜೀವಿಗಳು ಮೋಹಗೊಳ್ಳುತ್ತವೆ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ज्ञानेन तु तदज्ञानं",
+        "येषां नाशितमात्मनः",
+        "तेषामादित्यवज्ज्ञानं",
+        "प्रकाशयति तत्परम्"
+      ],
+      "meaning": {
+        "en": "But for those whose ignorance is destroyed by knowledge of the Self, that knowledge reveals the Supreme like the sun.",
+        "kn": "ಆದರೆ ಆತ್ಮಜ್ಞಾನದಿಂದ ಯಾರ ಅಜ್ಞಾನ ನಾಶವಾಗಿದೆಯೋ ಅವರಿಗೆ ಆ ಜ್ಞಾನವು ಸೂರ್ಯನಂತೆ ಪರಮಾತ್ಮನನ್ನು ಪ್ರಕಾಶಗೊಳಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तद्बुद्धयस्तदात्मान-",
+        "स्तन्निष्ठास्तत्परायणाः",
+        "गच्छन्त्यपुनरावृत्तिं",
+        "ज्ञाननिर्धूतकल्मषाः"
+      ],
+      "meaning": {
+        "en": "With intellect fixed on That, self absorbed in That, devoted to That, with That as their goal, they go to a state from which there is no return, their sins washed away by knowledge.",
+        "kn": "ಆತನಲ್ಲೇ ಬುದ್ಧಿ, ಆತನಲ್ಲೇ ಆತ್ಮ, ಆತನಲ್ಲೇ ನಿಷ್ಠೆ, ಆತನೇ ಗುರಿಯಾದವರು, ಜ್ಞಾನದಿಂದ ಪಾಪಗಳನ್ನು ತೊಳೆದುಕೊಂಡು ಮರಳಿ ಬರದ ಸ್ಥಿತಿಯನ್ನು ಹೊಂದುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "विद्याविनयसंपन्ने",
+        "ब्राह्मणे गवि हस्तिनि",
+        "शुनि चैव श्वपाके च",
+        "पण्डिताः समदर्शिनः"
+      ],
+      "meaning": {
+        "en": "The wise see with an equal eye a brahmana endowed with learning and humility, a cow, an elephant, a dog and an outcaste.",
+        "kn": "ವಿದ್ಯೆ-ವಿನಯ ಸಂಪನ್ನನಾದ ಬ್ರಾಹ್ಮಣನಲ್ಲಿ, ಹಸುವಿನಲ್ಲಿ, ಆನೆಯಲ್ಲಿ, ನಾಯಿಯಲ್ಲಿ ಮತ್ತು ಚಂಡಾಲನಲ್ಲಿ ಪಂಡಿತರು ಸಮದೃಷ್ಟಿಯುಳ್ಳವರು."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "इहैव तैर्जितः सर्गो",
+        "येषां साम्ये स्थितं मनः",
+        "निर्दोषं हि समं ब्रह्म",
+        "तस्माद्ब्रह्मणि ते स्थिताः"
+      ],
+      "meaning": {
+        "en": "Even here the world is conquered by those whose mind rests in equality; Brahman is flawless and equal, therefore they rest in Brahman.",
+        "kn": "ಯಾರ ಮನಸ್ಸು ಸಮತ್ವದಲ್ಲಿ ನೆಲೆಸಿದೆಯೋ ಅವರು ಇಲ್ಲಿಯೇ ಸೃಷ್ಟಿಯನ್ನು ಗೆದ್ದಿದ್ದಾರೆ; ಬ್ರಹ್ಮವು ದೋಷರಹಿತ ಮತ್ತು ಸಮ, ಆದ್ದರಿಂದ ಅವರು ಬ್ರಹ್ಮದಲ್ಲಿ ನೆಲೆಸಿದ್ದಾರೆ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न प्रहृष्येत्प्रियं प्राप्य",
+        "नोद्विजेत्प्राप्य चाप्रियम्",
+        "स्थिरबुद्धिरसम्मूढो",
+        "ब्रह्मविद्ब्रह्मणि स्थितः"
+      ],
+      "meaning": {
+        "en": "One should not rejoice on getting what is pleasant, nor be troubled on getting what is unpleasant; steady in mind and undeluded, the knower of Brahman rests in Brahman.",
+        "kn": "ಪ್ರಿಯವಾದುದನ್ನು ಪಡೆದು ಹಿಗ್ಗಬಾರದು, ಅಪ್ರಿಯವಾದುದನ್ನು ಪಡೆದು ಕಳವಳಿಸಬಾರದು; ಸ್ಥಿರಬುದ್ಧಿಯ, ಮೋಹವಿಲ್ಲದ ಬ್ರಹ್ಮವಿದನು ಬ್ರಹ್ಮದಲ್ಲಿ ನೆಲೆಸಿದ್ದಾನೆ."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "बाह्यस्पर्शेष्वसक्तात्मा",
+        "विन्दत्यात्मनि यत्सुखम्",
+        "स ब्रह्मयोगयुक्तात्मा",
+        "सुखमक्षयमश्नुते"
+      ],
+      "meaning": {
+        "en": "One whose self is unattached to outer contacts finds happiness in the Self; joined to Brahman by yoga, such a person enjoys imperishable happiness.",
+        "kn": "ಬಾಹ್ಯ ಸ್ಪರ್ಶಗಳಲ್ಲಿ ಆಸಕ್ತಿಯಿಲ್ಲದವನು ಆತ್ಮನಲ್ಲಿ ಸುಖವನ್ನು ಕಾಣುತ್ತಾನೆ; ಬ್ರಹ್ಮಯೋಗದಿಂದ ಕೂಡಿದ ಆತ್ಮವುಳ್ಳ ಅವನು ಅಕ್ಷಯ ಸುಖವನ್ನು ಅನುಭವಿಸುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये हि संस्पर्शजा भोगा",
+        "दुःखयोनय एव ते",
+        "आद्यन्तवन्तः कौन्तेय",
+        "न तेषु रमते बुधः"
+      ],
+      "meaning": {
+        "en": "The pleasures born of contact are indeed sources of pain; they have a beginning and an end, O son of Kunti. The wise do not delight in them.",
+        "kn": "ಸ್ಪರ್ಶದಿಂದ ಹುಟ್ಟುವ ಭೋಗಗಳು ದುಃಖಕ್ಕೆ ಮೂಲವೇ; ಕೌಂತೇಯಾ, ಅವಕ್ಕೆ ಆದಿ-ಅಂತ್ಯಗಳಿವೆ. ಜ್ಞಾನಿಯು ಅವುಗಳಲ್ಲಿ ರಮಿಸುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "शक्नोतीहैव यः सोढुं",
+        "प्राक्शरीरविमोक्षणात्",
+        "कामक्रोधोद्भवं वेगं",
+        "स युक्तः स सुखी नरः"
+      ],
+      "meaning": {
+        "en": "One who is able, even here and before leaving the body, to withstand the surge born of desire and anger is a yogi and a happy person.",
+        "kn": "ದೇಹ ಬಿಡುವ ಮೊದಲೇ ಇಲ್ಲಿಯೇ ಕಾಮ-ಕ್ರೋಧಗಳಿಂದ ಹುಟ್ಟುವ ವೇಗವನ್ನು ಸಹಿಸಲು ಶಕ್ತನಾದವನು ಯೋಗಿ, ಅವನೇ ಸುಖಿ."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "योऽन्तःसुखोऽन्तराराम-",
+        "स्तथान्तर्ज्योतिरेव यः",
+        "स योगी ब्रह्मनिर्वाणं",
+        "ब्रह्मभूतोऽधिगच्छति"
+      ],
+      "meaning": {
+        "en": "One who finds happiness within, delight within and light within is a yogi, who, having become Brahman, attains the peace of Brahman.",
+        "kn": "ಒಳಗೇ ಸುಖ, ಒಳಗೇ ಆನಂದ, ಒಳಗೇ ಬೆಳಕನ್ನು ಕಂಡವನು ಯೋಗಿ; ಬ್ರಹ್ಮಭೂತನಾದ ಅವನು ಬ್ರಹ್ಮನಿರ್ವಾಣವನ್ನು ಪಡೆಯುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "लभन्ते ब्रह्मनिर्वाण-",
+        "मृषयः क्षीणकल्मषाः",
+        "छिन्नद्वैधा यतात्मानः",
+        "सर्वभूतहिते रताः"
+      ],
+      "meaning": {
+        "en": "Seers whose sins are destroyed, whose doubts are cut, who are self-controlled and devoted to the welfare of all beings, attain the peace of Brahman.",
+        "kn": "ಪಾಪಗಳು ನಾಶವಾದ, ಸಂಶಯಗಳು ಕತ್ತರಿಸಲ್ಪಟ್ಟ, ಆತ್ಮಸಂಯಮಿಗಳಾದ, ಸರ್ವಭೂತಗಳ ಹಿತದಲ್ಲಿ ತೊಡಗಿದ ಋಷಿಗಳು ಬ್ರಹ್ಮನಿರ್ವಾಣವನ್ನು ಪಡೆಯುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कामक्रोधवियुक्तानां",
+        "यतीनां यतचेतसाम्",
+        "अभितो ब्रह्मनिर्वाणं",
+        "वर्तते विदितात्मनाम्"
+      ],
+      "meaning": {
+        "en": "For ascetics free from desire and anger, with controlled minds, who know the Self, the peace of Brahman is near on every side.",
+        "kn": "ಕಾಮ-ಕ್ರೋಧಗಳಿಂದ ಮುಕ್ತರಾದ, ಮನಸ್ಸನ್ನು ನಿಗ್ರಹಿಸಿದ, ಆತ್ಮವನ್ನು ಅರಿತ ಯತಿಗಳಿಗೆ ಬ್ರಹ್ಮನಿರ್ವಾಣ ಎಲ್ಲ ಕಡೆಗಳಲ್ಲೂ ಹತ್ತಿರವಿದೆ."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "स्पर्शान्कृत्वा बहिर्बाह्यां-",
+        "श्चक्षुश्चैवान्तरे भ्रुवोः",
+        "प्राणापानौ समौ कृत्वा",
+        "नासाभ्यन्तरचारिणौ"
+      ],
+      "meaning": {
+        "en": "Shutting out external contacts, fixing the gaze between the eyebrows, and making the in-breath and out-breath even as they move through the nostrils,",
+        "kn": "ಹೊರಗಿನ ಸ್ಪರ್ಶಗಳನ್ನು ಹೊರಗಿಟ್ಟು, ದೃಷ್ಟಿಯನ್ನು ಹುಬ್ಬುಗಳ ನಡುವೆ ನಿಲ್ಲಿಸಿ, ಮೂಗಿನೊಳಗೆ ಸಂಚರಿಸುವ ಪ್ರಾಣ-ಅಪಾನಗಳನ್ನು ಸಮ ಮಾಡಿ,"
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यतेन्द्रियमनोबुद्धि-",
+        "र्मुनिर्मोक्षपरायणः",
+        "विगतेच्छाभयक्रोधो",
+        "यः सदा मुक्त एव सः"
+      ],
+      "meaning": {
+        "en": "the sage who has controlled senses, mind and intellect, is devoted to liberation, and is free from desire, fear and anger, is ever liberated.",
+        "kn": "ಇಂದ್ರಿಯ, ಮನಸ್ಸು, ಬುದ್ಧಿಗಳನ್ನು ನಿಗ್ರಹಿಸಿ, ಮೋಕ್ಷಪರಾಯಣನಾಗಿ, ಇಚ್ಛೆ-ಭಯ-ಕ್ರೋಧಗಳಿಂದ ಮುಕ್ತನಾದ ಮುನಿ ಸದಾ ಮುಕ್ತನೇ."
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "भोक्तारं यज्ञतपसां",
+        "सर्वलोकमहेश्वरम्",
+        "सुहृदं सर्वभूतानां",
+        "ज्ञात्वा मां शान्तिमृच्छति"
+      ],
+      "meaning": {
+        "en": "Knowing Me as the enjoyer of sacrifices and austerities, the great Lord of all worlds, and the friend of all beings, one attains peace.",
+        "kn": "ನನ್ನನ್ನು ಯಜ್ಞ-ತಪಸ್ಸುಗಳ ಭೋಕ್ತಾರನೆಂದೂ, ಸರ್ವಲೋಕಗಳ ಮಹೇಶ್ವರನೆಂದೂ, ಸರ್ವಭೂತಗಳ ಸುಹೃದನೆಂದೂ ತಿಳಿದು ಶಾಂತಿಯನ್ನು ಪಡೆಯುತ್ತಾನೆ."
+      }
+    }
+  ]
+}

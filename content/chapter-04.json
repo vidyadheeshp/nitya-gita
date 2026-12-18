@@ -1,0 +1,643 @@
+{
+  "chapter": 4,
+  "name": {
+    "sa": "ज्ञानकर्मसंन्यासयोगः",
+    "en": "Jnana Karma Sannyasa Yoga",
+    "kn": "ಜ್ಞಾನಕರ್ಮಸಂನ್ಯಾಸಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "इमं विवस्वते योगं",
+        "प्रोक्तवानहमव्ययम्",
+        "विवस्वान् मनवे प्राह",
+        "मनुरिक्ष्वाकवेऽब्रवीत्"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: I taught this imperishable yoga to Vivasvan; Vivasvan told it to Manu, and Manu told it to Ikshvaku.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಅವ್ಯಯವಾದ ಈ ಯೋಗವನ್ನು ನಾನು ವಿವಸ್ವಂತನಿಗೆ ಹೇಳಿದೆನು; ವಿವಸ್ವಂತನು ಮನುವಿಗೆ ಹೇಳಿದನು; ಮನುವು ಇಕ್ಷ್ವಾಕುವಿಗೆ ಹೇಳಿದನು."
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एवं परम्पराप्राप्त-",
+        "मिमं राजर्षयो विदुः",
+        "स कालेनेह महता",
+        "योगो नष्टः परन्तप"
+      ],
+      "meaning": {
+        "en": "Thus handed down in succession, the royal sages knew it. But in the long course of time, O scorcher of foes, this yoga was lost here.",
+        "kn": "ಹೀಗೆ ಪರಂಪರೆಯಿಂದ ಬಂದ ಇದನ್ನು ರಾಜರ್ಷಿಗಳು ತಿಳಿದಿದ್ದರು. ಪರಂತಪಾ, ಬಹುಕಾಲದ ನಂತರ ಈ ಯೋಗವು ಇಲ್ಲಿ ನಷ್ಟವಾಯಿತು."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "स एवायं मया तेऽद्य",
+        "योगः प्रोक्तः पुरातनः",
+        "भक्तोऽसि मे सखा चेति",
+        "रहस्यं ह्येतदुत्तमम्"
+      ],
+      "meaning": {
+        "en": "That same ancient yoga has been taught to you by Me today, for you are My devotee and friend; and this is a supreme secret.",
+        "kn": "ಅದೇ ಪುರಾತನ ಯೋಗವನ್ನು ಇಂದು ನಾನು ನಿನಗೆ ಹೇಳಿದ್ದೇನೆ; ನೀನು ನನ್ನ ಭಕ್ತ ಮತ್ತು ಸಖ, ಹಾಗೂ ಇದು ಉತ್ತಮ ರಹಸ್ಯ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "अपरं भवतो जन्म",
+        "परं जन्म विवस्वतः",
+        "कथमेतद्विजानीयां",
+        "त्वमादौ प्रोक्तवानिति"
+      ],
+      "meaning": {
+        "en": "Arjuna said: Your birth was later, Vivasvan's birth was earlier. How am I to understand that You taught this in the beginning?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ನಿನ್ನ ಜನ್ಮ ಈಚಿನದು, ವಿವಸ್ವಂತನ ಜನ್ಮ ಹಿಂದಿನದು. ನೀನು ಇದನ್ನು ಆರಂಭದಲ್ಲಿ ಹೇಳಿದೆ ಎಂದು ನಾನು ಹೇಗೆ ತಿಳಿಯಲಿ?"
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "बहूनि मे व्यतीतानि",
+        "जन्मानि तव चार्जुन",
+        "तान्यहं वेद सर्वाणि",
+        "न त्वं वेत्थ परन्तप"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: Many births of Mine have passed, and yours too, Arjuna. I know them all; you do not, O scorcher of foes.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ಅರ್ಜುನಾ, ನನ್ನ ಮತ್ತು ನಿನ್ನ ಅನೇಕ ಜನ್ಮಗಳು ಕಳೆದಿವೆ. ನಾನು ಅವೆಲ್ಲವನ್ನೂ ಬಲ್ಲೆ; ಪರಂತಪಾ, ನೀನು ಅರಿಯೆ."
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अजोऽपि सन्नव्ययात्मा",
+        "भूतानामीश्वरोऽपि सन्",
+        "प्रकृतिं स्वामधिष्ठाय",
+        "संभवाम्यात्ममायया"
+      ],
+      "meaning": {
+        "en": "Though unborn and imperishable in nature, and though the Lord of beings, I take charge of My own nature and come into being through My own maya.",
+        "kn": "ನಾನು ಜನ್ಮರಹಿತನೂ ಅವ್ಯಯಸ್ವರೂಪನೂ ಜೀವಿಗಳ ಈಶ್ವರನೂ ಆಗಿದ್ದರೂ, ನನ್ನ ಪ್ರಕೃತಿಯನ್ನು ಆಶ್ರಯಿಸಿ ನನ್ನ ಮಾಯೆಯಿಂದ ಅವತರಿಸುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यदा यदा हि धर्मस्य",
+        "ग्लानिर्भवति भारत",
+        "अभ्युत्थानमधर्मस्य",
+        "तदाऽऽत्मानं सृजाम्यहम्"
+      ],
+      "meaning": {
+        "en": "Whenever there is a decline of dharma, O Bharata, and a rise of adharma, then I send forth Myself.",
+        "kn": "ಭಾರತಾ, ಯಾವಾಗ ಯಾವಾಗ ಧರ್ಮಕ್ಕೆ ಹಾನಿಯಾಗಿ ಅಧರ್ಮ ಮೇಲೇರುತ್ತದೆಯೋ, ಆಗ ನಾನು ನನ್ನನ್ನು ಸೃಷ್ಟಿಸಿಕೊಳ್ಳುತ್ತೇನೆ (ಅವತರಿಸುತ್ತೇನೆ)."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "परित्राणाय साधूनां",
+        "विनाशाय च दुष्कृताम्",
+        "धर्मसंस्थापनार्थाय",
+        "संभवामि युगे युगे"
+      ],
+      "meaning": {
+        "en": "To protect the good, to destroy the wicked, and to establish dharma, I come into being in every age.",
+        "kn": "ಸಜ್ಜನರ ರಕ್ಷಣೆಗಾಗಿ, ದುಷ್ಟರ ವಿನಾಶಕ್ಕಾಗಿ ಮತ್ತು ಧರ್ಮದ ಸ್ಥಾಪನೆಗಾಗಿ ನಾನು ಯುಗ ಯುಗದಲ್ಲಿ ಅವತರಿಸುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "जन्म कर्म च मे दिव्य-",
+        "मेवं यो वेत्ति तत्त्वतः",
+        "त्यक्त्वा देहं पुनर्जन्म",
+        "नैति मामेति सोऽर्जुन"
+      ],
+      "meaning": {
+        "en": "One who thus truly knows My divine birth and action is not born again on leaving the body; he comes to Me, O Arjuna.",
+        "kn": "ಅರ್ಜುನಾ, ನನ್ನ ದಿವ್ಯ ಜನ್ಮ ಮತ್ತು ಕರ್ಮವನ್ನು ಹೀಗೆ ತತ್ತ್ವತಃ ತಿಳಿದವನು ದೇಹ ಬಿಟ್ಟ ಮೇಲೆ ಮತ್ತೆ ಹುಟ್ಟುವುದಿಲ್ಲ; ಅವನು ನನ್ನನ್ನೇ ಸೇರುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "वीतरागभयक्रोधा",
+        "मन्मया मामुपाश्रिताः",
+        "बहवो ज्ञानतपसा",
+        "पूता मद्भावमागताः"
+      ],
+      "meaning": {
+        "en": "Freed from attachment, fear and anger, absorbed in Me and taking refuge in Me, purified by the fire of knowledge, many have attained My being.",
+        "kn": "ರಾಗ, ಭಯ, ಕ್ರೋಧಗಳನ್ನು ಕಳೆದುಕೊಂಡು, ನನ್ನಲ್ಲೇ ತಲ್ಲೀನರಾಗಿ, ನನ್ನನ್ನು ಆಶ್ರಯಿಸಿದ, ಜ್ಞಾನ-ತಪಸ್ಸಿನಿಂದ ಪವಿತ್ರರಾದ ಅನೇಕರು ನನ್ನ ಭಾವವನ್ನು ಪಡೆದಿದ್ದಾರೆ."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ये यथा मां प्रपद्यन्ते",
+        "तांस्तथैव भजाम्यहम्",
+        "मम वर्त्मानुवर्तन्ते",
+        "मनुष्याः पार्थ सर्वशः"
+      ],
+      "meaning": {
+        "en": "In whatever way people approach Me, in that same way I accept them. People follow My path in every way, O Partha.",
+        "kn": "ಯಾರು ಹೇಗೆ ನನ್ನನ್ನು ಆಶ್ರಯಿಸುತ್ತಾರೋ, ಅವರನ್ನು ನಾನು ಹಾಗೆಯೇ ಸ್ವೀಕರಿಸುತ್ತೇನೆ. ಪಾರ್ಥಾ, ಮನುಷ್ಯರು ಎಲ್ಲ ವಿಧದಲ್ಲೂ ನನ್ನ ದಾರಿಯನ್ನೇ ಅನುಸರಿಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "काङ्क्षन्तः कर्मणां सिद्धिं",
+        "यजन्त इह देवताः",
+        "क्षिप्रं हि मानुषे लोके",
+        "सिद्धिर्भवति कर्मजा"
+      ],
+      "meaning": {
+        "en": "Those who desire success in action worship the gods here; for success born of action comes quickly in the human world.",
+        "kn": "ಕರ್ಮಗಳ ಸಿದ್ಧಿಯನ್ನು ಬಯಸುವವರು ಇಲ್ಲಿ ದೇವತೆಗಳನ್ನು ಪೂಜಿಸುತ್ತಾರೆ; ಮನುಷ್ಯಲೋಕದಲ್ಲಿ ಕರ್ಮದಿಂದ ಹುಟ್ಟುವ ಸಿದ್ಧಿ ಬೇಗನೆ ದೊರೆಯುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "चातुर्वर्ण्यं मया सृष्टं",
+        "गुणकर्मविभागशः",
+        "तस्य कर्तारमपि मां",
+        "विद्ध्यकर्तारमव्ययम्"
+      ],
+      "meaning": {
+        "en": "The fourfold order was created by Me according to the division of qualities and actions. Though I am its maker, know Me as the non-doer, the changeless.",
+        "kn": "ಗುಣ ಮತ್ತು ಕರ್ಮಗಳ ವಿಭಾಗದಂತೆ ನಾಲ್ಕು ವರ್ಣಗಳನ್ನು ನಾನು ಸೃಷ್ಟಿಸಿದೆ. ಅದನ್ನು ಮಾಡಿದವನು ನಾನೇ ಆದರೂ, ನನ್ನನ್ನು ಕರ್ತೃವಲ್ಲದವನೆಂದೂ ಅವ್ಯಯನೆಂದೂ ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न मां कर्माणि लिम्पन्ति",
+        "न मे कर्मफले स्पृहा",
+        "इति मां योऽभिजानाति",
+        "कर्मभिर्न स बध्यते"
+      ],
+      "meaning": {
+        "en": "Actions do not taint Me, nor do I desire the fruit of action. One who knows Me thus is not bound by actions.",
+        "kn": "ಕರ್ಮಗಳು ನನ್ನನ್ನು ಅಂಟಿಕೊಳ್ಳುವುದಿಲ್ಲ, ಕರ್ಮಫಲದಲ್ಲಿ ನನಗೆ ಆಸೆಯೂ ಇಲ್ಲ. ನನ್ನನ್ನು ಹೀಗೆ ತಿಳಿದವನು ಕರ್ಮಗಳಿಂದ ಬಂಧಿತನಾಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एवं ज्ञात्वा कृतं कर्म",
+        "पूर्वैरपि मुमुक्षुभिः",
+        "कुरु कर्मैव तस्मात्त्वं",
+        "पूर्वैः पूर्वतरं कृतम्"
+      ],
+      "meaning": {
+        "en": "Knowing this, even the ancient seekers of liberation performed action. So you too perform action, as the ancients did in earlier times.",
+        "kn": "ಇದನ್ನು ತಿಳಿದು ಹಿಂದಿನ ಮುಮುಕ್ಷುಗಳೂ ಕರ್ಮ ಮಾಡಿದರು. ಆದ್ದರಿಂದ ಹಿಂದಿನವರು ಪೂರ್ವದಲ್ಲಿ ಮಾಡಿದಂತೆ ನೀನೂ ಕರ್ಮವನ್ನೇ ಮಾಡು."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "किं कर्म किमकर्मेति",
+        "कवयोऽप्यत्र मोहिताः",
+        "तत्ते कर्म प्रवक्ष्यामि",
+        "यज्ज्ञात्वा मोक्ष्यसेऽशुभात्"
+      ],
+      "meaning": {
+        "en": "What is action and what is inaction? Even the wise are confused here. I shall explain that action to you, knowing which you will be freed from evil.",
+        "kn": "ಕರ್ಮ ಯಾವುದು, ಅಕರ್ಮ ಯಾವುದು ಎಂಬುದರಲ್ಲಿ ಜ್ಞಾನಿಗಳೂ ಗೊಂದಲಗೊಂಡಿದ್ದಾರೆ. ಯಾವುದನ್ನು ತಿಳಿದರೆ ನೀನು ಅಶುಭದಿಂದ ಮುಕ್ತನಾಗುವೆಯೋ ಆ ಕರ್ಮವನ್ನು ನಿನಗೆ ಹೇಳುತ್ತೇನೆ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कर्मणो ह्यपि बोद्धव्यं",
+        "बोद्धव्यं च विकर्मणः",
+        "अकर्मणश्च बोद्धव्यं",
+        "गहना कर्मणो गतिः"
+      ],
+      "meaning": {
+        "en": "One must understand action, one must understand wrong action, and one must understand inaction too; the way of action is hard to grasp.",
+        "kn": "ಕರ್ಮವನ್ನೂ ತಿಳಿಯಬೇಕು, ವಿಕರ್ಮವನ್ನೂ ತಿಳಿಯಬೇಕು, ಅಕರ್ಮವನ್ನೂ ತಿಳಿಯಬೇಕು; ಕರ್ಮದ ಗತಿ ಗಹನವಾದದ್ದು."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कर्मण्यकर्म यः पश्ये-",
+        "दकर्मणि च कर्म यः",
+        "स बुद्धिमान् मनुष्येषु",
+        "स युक्तः कृत्स्नकर्मकृत्"
+      ],
+      "meaning": {
+        "en": "One who sees inaction in action and action in inaction is wise among people, is a yogi, and has accomplished all action.",
+        "kn": "ಕರ್ಮದಲ್ಲಿ ಅಕರ್ಮವನ್ನೂ ಅಕರ್ಮದಲ್ಲಿ ಕರ್ಮವನ್ನೂ ಕಾಣುವವನು ಮನುಷ್ಯರಲ್ಲಿ ಬುದ್ಧಿವಂತ; ಅವನು ಯೋಗಿ ಮತ್ತು ಎಲ್ಲ ಕರ್ಮಗಳನ್ನು ಮಾಡಿ ಮುಗಿಸಿದವನು."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यस्य सर्वे समारम्भाः",
+        "कामसङ्कल्पवर्जिताः",
+        "ज्ञानाग्निदग्धकर्माणं",
+        "तमाहुः पण्डितं बुधाः"
+      ],
+      "meaning": {
+        "en": "One whose undertakings are all free from desire and willful intention, whose actions are burned up in the fire of knowledge, is called a pandit by the wise.",
+        "kn": "ಯಾರ ಎಲ್ಲ ಕಾರ್ಯಾರಂಭಗಳು ಆಸೆ ಮತ್ತು ಸಂಕಲ್ಪಗಳಿಂದ ಮುಕ್ತವಾಗಿವೆಯೋ, ಜ್ಞಾನಾಗ್ನಿಯಲ್ಲಿ ಕರ್ಮಗಳನ್ನು ಸುಟ್ಟವನನ್ನು ಜ್ಞಾನಿಗಳು ಪಂಡಿತನೆನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "त्यक्त्वा कर्मफलासङ्गं",
+        "नित्यतृप्तो निराश्रयः",
+        "कर्मण्यभिप्रवृत्तोऽपि",
+        "नैव किञ्चित्करोति सः"
+      ],
+      "meaning": {
+        "en": "Having given up attachment to the fruit of action, ever content and dependent on nothing, one does nothing at all even though engaged in action.",
+        "kn": "ಕರ್ಮಫಲದ ಆಸಕ್ತಿಯನ್ನು ಬಿಟ್ಟು, ಸದಾ ತೃಪ್ತನಾಗಿ, ಯಾವುದನ್ನೂ ಆಶ್ರಯಿಸದವನು ಕರ್ಮದಲ್ಲಿ ತೊಡಗಿದ್ದರೂ ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "निराशीर्यतचित्तात्मा",
+        "त्यक्तसर्वपरिग्रहः",
+        "शारीरं केवलं कर्म",
+        "कुर्वन्नाप्नोति किल्बिषम्"
+      ],
+      "meaning": {
+        "en": "Free from expectation, with mind and body controlled, having given up all possessions, doing action by the body alone, one incurs no sin.",
+        "kn": "ನಿರೀಕ್ಷೆಯಿಲ್ಲದ, ಮನಸ್ಸು-ದೇಹವನ್ನು ನಿಯಂತ್ರಿಸಿದ, ಎಲ್ಲ ಪರಿಗ್ರಹಗಳನ್ನು ತ್ಯಜಿಸಿದವನು ಕೇವಲ ದೇಹದಿಂದ ಕರ್ಮ ಮಾಡುತ್ತಾ ಪಾಪವನ್ನು ಹೊಂದುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यदृच्छालाभसन्तुष्टो",
+        "द्वन्द्वातीतो विमत्सरः",
+        "समः सिद्धावसिद्धौ च",
+        "कृत्वापि न निबध्यते"
+      ],
+      "meaning": {
+        "en": "Content with whatever comes by chance, beyond the pairs of opposites, free from envy, the same in success and failure: even when acting, one is not bound.",
+        "kn": "ತಾನಾಗಿ ಬಂದದ್ದರಲ್ಲಿ ತೃಪ್ತನಾಗಿ, ದ್ವಂದ್ವಗಳನ್ನು ಮೀರಿ, ಮತ್ಸರವಿಲ್ಲದೆ, ಸಿದ್ಧಿ-ಅಸಿದ್ಧಿಗಳಲ್ಲಿ ಸಮನಾಗಿರುವವನು ಕರ್ಮ ಮಾಡಿದರೂ ಬಂಧಿತನಾಗುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "गतसङ्गस्य मुक्तस्य",
+        "ज्ञानावस्थितचेतसः",
+        "यज्ञायाचरतः कर्म",
+        "समग्रं प्रविलीयते"
+      ],
+      "meaning": {
+        "en": "For one who is free from attachment, liberated, with mind established in knowledge, who acts as sacrifice, all action dissolves completely.",
+        "kn": "ಆಸಕ್ತಿಯಿಲ್ಲದ, ಮುಕ್ತನಾದ, ಜ್ಞಾನದಲ್ಲಿ ಮನಸ್ಸು ನೆಲೆಗೊಂಡ, ಯಜ್ಞಕ್ಕಾಗಿ ಆಚರಿಸುವವನ ಕರ್ಮವೆಲ್ಲವೂ ಸಂಪೂರ್ಣವಾಗಿ ಲೀನವಾಗುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "ब्रह्मार्पणं ब्रह्महवि-",
+        "र्ब्रह्माग्नौ ब्रह्मणा हुतम्",
+        "ब्रह्मैव तेन गन्तव्यं",
+        "ब्रह्मकर्मसमाधिना"
+      ],
+      "meaning": {
+        "en": "Brahman is the offering, Brahman is the oblation, poured by Brahman into the fire of Brahman. Brahman alone is reached by one who sees Brahman in every action.",
+        "kn": "ಅರ್ಪಣೆ ಬ್ರಹ್ಮ, ಹವಿಸ್ಸು ಬ್ರಹ್ಮ, ಬ್ರಹ್ಮಾಗ್ನಿಯಲ್ಲಿ ಬ್ರಹ್ಮನಿಂದ ಹೋಮ ಮಾಡಲ್ಪಟ್ಟಿದೆ. ಕರ್ಮದಲ್ಲೇ ಬ್ರಹ್ಮವನ್ನು ಕಾಣುವ ಸಮಾಧಿಯುಳ್ಳವನು ಬ್ರಹ್ಮವನ್ನೇ ಪಡೆಯುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "दैवमेवापरे यज्ञं",
+        "योगिनः पर्युपासते",
+        "ब्रह्माग्नावपरे यज्ञं",
+        "यज्ञेनैवोपजुह्वति"
+      ],
+      "meaning": {
+        "en": "Some yogis perform sacrifice to the gods; others offer sacrifice by sacrifice itself into the fire of Brahman.",
+        "kn": "ಕೆಲವು ಯೋಗಿಗಳು ದೇವತೆಗಳಿಗೆ ಯಜ್ಞ ಮಾಡುತ್ತಾರೆ; ಇನ್ನು ಕೆಲವರು ಬ್ರಹ್ಮಾಗ್ನಿಯಲ್ಲಿ ಯಜ್ಞದಿಂದಲೇ ಯಜ್ಞವನ್ನು ಅರ್ಪಿಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्रोत्रादीनीन्द्रियाण्यन्ये",
+        "संयमाग्निषु जुह्वति",
+        "शब्दादीन्विषयानन्य",
+        "इन्द्रियाग्निषु जुह्वति"
+      ],
+      "meaning": {
+        "en": "Some offer hearing and the other senses into the fires of restraint; others offer sound and the other objects into the fires of the senses.",
+        "kn": "ಕೆಲವರು ಶ್ರೋತ್ರ ಮೊದಲಾದ ಇಂದ್ರಿಯಗಳನ್ನು ಸಂಯಮದ ಅಗ್ನಿಗಳಲ್ಲಿ ಹೋಮ ಮಾಡುತ್ತಾರೆ; ಇನ್ನು ಕೆಲವರು ಶಬ್ದ ಮೊದಲಾದ ವಿಷಯಗಳನ್ನು ಇಂದ್ರಿಯಾಗ್ನಿಗಳಲ್ಲಿ ಹೋಮ ಮಾಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सर्वाणीन्द्रियकर्माणि",
+        "प्राणकर्माणि चापरे",
+        "आत्मसंयमयोगाग्नौ",
+        "जुह्वति ज्ञानदीपिते"
+      ],
+      "meaning": {
+        "en": "Others offer all the actions of the senses and of the vital breath into the fire of the yoga of self-control, kindled by knowledge.",
+        "kn": "ಇನ್ನು ಕೆಲವರು ಇಂದ್ರಿಯಗಳ ಎಲ್ಲ ಕರ್ಮಗಳನ್ನೂ ಪ್ರಾಣದ ಕರ್ಮಗಳನ್ನೂ ಜ್ಞಾನದಿಂದ ಬೆಳಗಿದ ಆತ್ಮಸಂಯಮ-ಯೋಗಾಗ್ನಿಯಲ್ಲಿ ಹೋಮ ಮಾಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "द्रव्ययज्ञास्तपोयज्ञा",
+        "योगयज्ञास्तथापरे",
+        "स्वाध्यायज्ञानयज्ञाश्च",
+        "यतयः संशितव्रताः"
+      ],
+      "meaning": {
+        "en": "Some perform sacrifice with material things, some with austerity, others with yoga; and ascetics of firm vows with study and knowledge.",
+        "kn": "ಕೆಲವರು ದ್ರವ್ಯಯಜ್ಞ, ತಪೋಯಜ್ಞ, ಯೋಗಯಜ್ಞ ಮಾಡುತ್ತಾರೆ; ಕಠಿಣ ವ್ರತಗಳ ಯತಿಗಳು ಸ್ವಾಧ್ಯಾಯ ಮತ್ತು ಜ್ಞಾನಯಜ್ಞ ಮಾಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 29,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अपाने जुह्वति प्राण",
+        "प्राणेऽपानं तथाऽपरे",
+        "प्राणापानगती रुद्ध्वा",
+        "प्राणायामपरायणाः"
+      ],
+      "meaning": {
+        "en": "Some offer the outgoing breath into the incoming breath, and the incoming into the outgoing, stopping the course of both, intent on breath control.",
+        "kn": "ಕೆಲವರು ಪ್ರಾಣಾಯಾಮ ನಿರತರಾಗಿ, ಪ್ರಾಣ ಮತ್ತು ಅಪಾನಗಳ ಗತಿಯನ್ನು ತಡೆದು, ಅಪಾನದಲ್ಲಿ ಪ್ರಾಣವನ್ನೂ ಪ್ರಾಣದಲ್ಲಿ ಅಪಾನವನ್ನೂ ಹೋಮ ಮಾಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 30,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अपरे नियताहाराः",
+        "प्राणान्प्राणेषु जुह्वति",
+        "सर्वेऽप्येते यज्ञविदो",
+        "यज्ञक्षपितकल्मषाः"
+      ],
+      "meaning": {
+        "en": "Others, regulating their food, offer breaths into breaths. All of these know sacrifice, and their sins are destroyed by sacrifice.",
+        "kn": "ಇನ್ನು ಕೆಲವರು ಆಹಾರವನ್ನು ನಿಯಂತ್ರಿಸಿ ಪ್ರಾಣಗಳನ್ನು ಪ್ರಾಣಗಳಲ್ಲೇ ಹೋಮ ಮಾಡುತ್ತಾರೆ. ಇವರೆಲ್ಲರೂ ಯಜ್ಞವನ್ನು ಅರಿತವರು; ಯಜ್ಞದಿಂದ ಅವರ ಪಾಪಗಳು ನಾಶವಾಗಿವೆ."
+      }
+    },
+    {
+      "verse": 31,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यज्ञशिष्टामृतभुजो",
+        "यान्ति ब्रह्म सनातनम्",
+        "नायं लोकोऽस्त्ययज्ञस्य",
+        "कुतोऽन्यः कुरुसत्तम"
+      ],
+      "meaning": {
+        "en": "Those who eat the nectar left from sacrifice go to the eternal Brahman. This world is not for one who does not sacrifice; how then the other, O best of the Kurus?",
+        "kn": "ಯಜ್ಞದ ಉಳಿಕೆಯಾದ ಅಮೃತವನ್ನು ಉಣ್ಣುವವರು ಸನಾತನ ಬ್ರಹ್ಮವನ್ನು ಸೇರುತ್ತಾರೆ. ಕುರುಸತ್ತಮಾ, ಯಜ್ಞ ಮಾಡದವನಿಗೆ ಈ ಲೋಕವೇ ಇಲ್ಲ; ಇನ್ನು ಬೇರೆ ಲೋಕ ಎಲ್ಲಿ?"
+      }
+    },
+    {
+      "verse": 32,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "एवं बहुविधा यज्ञा",
+        "वितता ब्रह्मणो मुखे",
+        "कर्मजान्विद्धि तान्सर्वा-",
+        "नेवं ज्ञात्वा विमोक्ष्यसे"
+      ],
+      "meaning": {
+        "en": "Thus many kinds of sacrifice are spread out in the mouth of Brahman (the Veda). Know them all as born of action; knowing this you will be freed.",
+        "kn": "ಹೀಗೆ ಅನೇಕ ವಿಧದ ಯಜ್ಞಗಳು ಬ್ರಹ್ಮನ (ವೇದದ) ಮುಖದಲ್ಲಿ ವಿಸ್ತಾರವಾಗಿವೆ. ಅವೆಲ್ಲವನ್ನೂ ಕರ್ಮದಿಂದ ಹುಟ್ಟಿದವು ಎಂದು ತಿಳಿ; ಹೀಗೆ ತಿಳಿದರೆ ನೀನು ಮುಕ್ತನಾಗುವೆ."
+      }
+    },
+    {
+      "verse": 33,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्रेयान्द्रव्यमयाद्यज्ञा-",
+        "ज्ज्ञानयज्ञः परन्तप",
+        "सर्वं कर्माखिलं पार्थ",
+        "ज्ञाने परिसमाप्यते"
+      ],
+      "meaning": {
+        "en": "The sacrifice of knowledge is better than sacrifice with material things, O scorcher of foes; for all action, without exception, culminates in knowledge, O Partha.",
+        "kn": "ಪರಂತಪಾ, ದ್ರವ್ಯಯಜ್ಞಕ್ಕಿಂತ ಜ್ಞಾನಯಜ್ಞ ಶ್ರೇಷ್ಠ; ಪಾರ್ಥಾ, ಎಲ್ಲ ಕರ್ಮಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಜ್ಞಾನದಲ್ಲಿ ಪರಿಸಮಾಪ್ತಿ ಹೊಂದುತ್ತವೆ."
+      }
+    },
+    {
+      "verse": 34,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तद्विद्धि प्रणिपातेन",
+        "परिप्रश्नेन सेवया",
+        "उपदेक्ष्यन्ति ते ज्ञानं",
+        "ज्ञानिनस्तत्त्वदर्शिनः"
+      ],
+      "meaning": {
+        "en": "Learn that by humble reverence, by questioning, and by service; the knowers who have seen the truth will teach you knowledge.",
+        "kn": "ಅದನ್ನು ನಮಸ್ಕಾರ, ಪ್ರಶ್ನೆ ಮತ್ತು ಸೇವೆಯಿಂದ ತಿಳಿದುಕೊ; ತತ್ತ್ವದರ್ಶಿಗಳಾದ ಜ್ಞಾನಿಗಳು ನಿನಗೆ ಜ್ಞಾನವನ್ನು ಉಪದೇಶಿಸುವರು."
+      }
+    },
+    {
+      "verse": 35,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यज्ज्ञात्वा न पुनर्मोह-",
+        "मेवं यास्यसि पाण्डव",
+        "येन भूतान्यशेषेण",
+        "द्रक्ष्यस्यात्मन्यथो मयि"
+      ],
+      "meaning": {
+        "en": "Knowing which you will not fall into such delusion again, O Pandava, and by which you will see all beings without exception in yourself and then in Me.",
+        "kn": "ಪಾಂಡವಾ, ಯಾವುದನ್ನು ತಿಳಿದರೆ ನೀನು ಮತ್ತೆ ಹೀಗೆ ಮೋಹಕ್ಕೆ ಒಳಗಾಗುವುದಿಲ್ಲವೋ, ಯಾವುದರಿಂದ ಎಲ್ಲ ಜೀವಿಗಳನ್ನು ನಿನ್ನಲ್ಲಿಯೂ ನಂತರ ನನ್ನಲ್ಲಿಯೂ ಸಂಪೂರ್ಣವಾಗಿ ಕಾಣುವೆಯೋ (ಅದನ್ನು ತಿಳಿ)."
+      }
+    },
+    {
+      "verse": 36,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अपि चेदसि पापेभ्यः",
+        "सर्वेभ्यः पापकृत्तमः",
+        "सर्वं ज्ञानप्लवेनैव",
+        "वृजिनं सन्तरिष्यसि"
+      ],
+      "meaning": {
+        "en": "Even if you are the worst sinner among all sinners, you will cross over all evil by the raft of knowledge alone.",
+        "kn": "ಎಲ್ಲ ಪಾಪಿಗಳಿಗಿಂತ ನೀನು ಹೆಚ್ಚು ಪಾಪ ಮಾಡಿದವನಾಗಿದ್ದರೂ, ಜ್ಞಾನದ ದೋಣಿಯಿಂದಲೇ ಎಲ್ಲ ಪಾಪವನ್ನೂ ದಾಟುವೆ."
+      }
+    },
+    {
+      "verse": 37,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यथैधांसि समिद्धोऽग्नि-",
+        "र्भस्मसात्कुरुतेऽर्जुन",
+        "ज्ञानाग्निः सर्वकर्माणि",
+        "भस्मसात्कुरुते तथा"
+      ],
+      "meaning": {
+        "en": "As a blazing fire reduces fuel to ashes, O Arjuna, so the fire of knowledge reduces all actions to ashes.",
+        "kn": "ಅರ್ಜುನಾ, ಉರಿಯುವ ಬೆಂಕಿ ಕಟ್ಟಿಗೆಯನ್ನು ಬೂದಿ ಮಾಡುವಂತೆ, ಜ್ಞಾನಾಗ್ನಿ ಎಲ್ಲ ಕರ್ಮಗಳನ್ನು ಬೂದಿ ಮಾಡುತ್ತದೆ."
+      }
+    },
+    {
+      "verse": 38,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "न हि ज्ञानेन सदृशं",
+        "पवित्रमिह विद्यते",
+        "तत्स्वयं योगसंसिद्धः",
+        "कालेनात्मनि विन्दति"
+      ],
+      "meaning": {
+        "en": "There is nothing in this world as purifying as knowledge. One perfected in yoga finds it in the Self in due time.",
+        "kn": "ಈ ಲೋಕದಲ್ಲಿ ಜ್ಞಾನಕ್ಕೆ ಸಮಾನವಾದ ಪವಿತ್ರವಾದದ್ದು ಬೇರೆ ಇಲ್ಲ. ಯೋಗದಲ್ಲಿ ಸಿದ್ಧಿ ಪಡೆದವನು ಕಾಲಕ್ರಮೇಣ ಅದನ್ನು ತನ್ನಲ್ಲೇ ಕಂಡುಕೊಳ್ಳುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 39,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्रद्धावाँल्लभते ज्ञानं",
+        "तत्परः संयतेन्द्रियः",
+        "ज्ञानं लब्ध्वा परां शान्ति-",
+        "मचिरेणाधिगच्छति"
+      ],
+      "meaning": {
+        "en": "The faithful, devoted and self-controlled person gains knowledge; having gained knowledge, one quickly attains supreme peace.",
+        "kn": "ಶ್ರದ್ಧಾವಂತನೂ, ತತ್ಪರನೂ, ಇಂದ್ರಿಯಗಳನ್ನು ನಿಗ್ರಹಿಸಿದವನೂ ಜ್ಞಾನವನ್ನು ಪಡೆಯುತ್ತಾನೆ; ಜ್ಞಾನವನ್ನು ಪಡೆದು ಬೇಗನೆ ಪರಮ ಶಾಂತಿಯನ್ನು ಹೊಂದುತ್ತಾನೆ."
+      }
+    },
+    {
+      "verse": 40,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अज्ञश्चाश्रद्दधानश्च",
+        "संशयात्मा विनश्यति",
+        "नायं लोकोऽस्ति न परो",
+        "न सुखं संशयात्मनः"
+      ],
+      "meaning": {
+        "en": "The ignorant, the faithless and the doubting person perishes. For the doubter there is neither this world nor the next, nor happiness.",
+        "kn": "ಅಜ್ಞಾನಿ, ಶ್ರದ್ಧೆಯಿಲ್ಲದವನು ಮತ್ತು ಸಂಶಯಾತ್ಮನು ನಾಶವಾಗುತ್ತಾನೆ. ಸಂಶಯಾತ್ಮನಿಗೆ ಈ ಲೋಕವೂ ಇಲ್ಲ, ಪರಲೋಕವೂ ಇಲ್ಲ, ಸುಖವೂ ಇಲ್ಲ."
+      }
+    },
+    {
+      "verse": 41,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "योगसंन्यस्तकर्माणं",
+        "ज्ञानसंछिन्नसंशयम्",
+        "आत्मवन्तं न कर्माणि",
+        "निबध्नन्ति धनञ्जय"
+      ],
+      "meaning": {
+        "en": "Actions do not bind one who has renounced action through yoga, whose doubts are cut by knowledge, and who is self-possessed, O Dhananjaya.",
+        "kn": "ಧನಂಜಯಾ, ಯೋಗದಿಂದ ಕರ್ಮಗಳನ್ನು ತ್ಯಜಿಸಿದ, ಜ್ಞಾನದಿಂದ ಸಂಶಯಗಳನ್ನು ಕತ್ತರಿಸಿದ, ಆತ್ಮವಂತನನ್ನು ಕರ್ಮಗಳು ಬಂಧಿಸುವುದಿಲ್ಲ."
+      }
+    },
+    {
+      "verse": 42,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्मादज्ञानसंभूतं",
+        "हृत्स्थं ज्ञानासिनाऽऽत्मनः",
+        "छित्त्वैनं संशयं योग-",
+        "मातिष्ठोत्तिष्ठ भारत"
+      ],
+      "meaning": {
+        "en": "Therefore, cutting with the sword of knowledge this doubt in your heart born of ignorance, take refuge in yoga and rise, O Bharata.",
+        "kn": "ಆದ್ದರಿಂದ ಭಾರತಾ, ಅಜ್ಞಾನದಿಂದ ಹುಟ್ಟಿ ಹೃದಯದಲ್ಲಿರುವ ಈ ಸಂಶಯವನ್ನು ಜ್ಞಾನವೆಂಬ ಖಡ್ಗದಿಂದ ಕತ್ತರಿಸಿ, ಯೋಗವನ್ನು ಆಶ್ರಯಿಸಿ ಎದ್ದು ನಿಲ್ಲು."
+      }
+    }
+  ]
+}

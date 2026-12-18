@@ -1,0 +1,432 @@
+{
+  "chapter": 17,
+  "name": {
+    "sa": "श्रद्धात्रयविभागयोगः",
+    "en": "Shraddhatraya Vibhaga Yoga",
+    "kn": "ಶ್ರದ್ಧಾತ್ರಯವಿಭಾಗಯೋಗ"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "reviewed": false,
+      "speaker": "अर्जुन उवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "ये शास्त्रविधिमुत्सृज्य",
+        "यजन्ते श्रद्धयाऽन्विताः",
+        "तेषां निष्ठा तु का कृष्ण",
+        "सत्त्वमाहो रजस्तमः"
+      ],
+      "meaning": {
+        "en": "Arjuna said: Those who discard the injunctions of scripture and worship with faith, what is their standing, O Krishna: sattva, rajas or tamas?",
+        "kn": "ಅರ್ಜುನನು ಹೇಳಿದನು: ಕೃಷ್ಣಾ, ಶಾಸ್ತ್ರವಿಧಿಯನ್ನು ತೊರೆದು ಶ್ರದ್ಧೆಯಿಂದ ಯಜಿಸುವವರ ನಿಷ್ಠೆ ಯಾವುದು: ಸತ್ತ್ವವೋ, ರಜಸ್ಸೋ, ತಮಸ್ಸೋ?"
+      }
+    },
+    {
+      "verse": 2,
+      "reviewed": false,
+      "speaker": "श्रीभगवानुवाच",
+      "chandas": "anushtubh",
+      "padas": [
+        "त्रिविधा भवति श्रद्धा",
+        "देहिनां सा स्वभावजा",
+        "सात्त्विकी राजसी चैव",
+        "तामसी चेति तां शृणु"
+      ],
+      "meaning": {
+        "en": "The Blessed Lord said: The faith of embodied beings is threefold, born of their own nature: sattvic, rajasic and tamasic. Hear about it.",
+        "kn": "ಶ್ರೀಭಗವಂತನು ಹೇಳಿದನು: ದೇಹಧಾರಿಗಳ ಶ್ರದ್ಧೆ ಮೂರು ವಿಧ; ಅದು ಸ್ವಭಾವದಿಂದ ಹುಟ್ಟಿದ್ದು: ಸಾತ್ತ್ವಿಕ, ರಾಜಸ ಮತ್ತು ತಾಮಸ. ಅದನ್ನು ಕೇಳು."
+      }
+    },
+    {
+      "verse": 3,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सत्त्वानुरूपा सर्वस्य",
+        "श्रद्धा भवति भारत",
+        "श्रद्धामयोऽयं पुरुषो",
+        "यो यच्छ्रद्धः स एव सः"
+      ],
+      "meaning": {
+        "en": "The faith of each person, O Bharata, accords with their inner nature. A person is made of faith: whatever one's faith is, that one is.",
+        "kn": "ಭಾರತಾ, ಎಲ್ಲರ ಶ್ರದ್ಧೆ ಅವರ ಅಂತಃಕರಣಕ್ಕೆ ಅನುಗುಣವಾಗಿರುತ್ತದೆ. ಈ ಮನುಷ್ಯನು ಶ್ರದ್ಧಾಮಯ; ಯಾರ ಶ್ರದ್ಧೆ ಯಾವುದೋ ಅವನು ಅದೇ."
+      }
+    },
+    {
+      "verse": 4,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यजन्ते सात्त्विका देवा-",
+        "न्यक्षरक्षांसि राजसाः",
+        "प्रेतान्भूतगणांश्चान्ये",
+        "यजन्ते तामसा जनाः"
+      ],
+      "meaning": {
+        "en": "The sattvic worship the gods; the rajasic worship Yakshas and Rakshasas; and others, the tamasic people, worship the departed spirits and hosts of ghosts.",
+        "kn": "ಸಾತ್ತ್ವಿಕರು ದೇವತೆಗಳನ್ನು ಪೂಜಿಸುತ್ತಾರೆ; ರಾಜಸರು ಯಕ್ಷ-ರಾಕ್ಷಸರನ್ನು; ಇತರ ತಾಮಸ ಜನರು ಪ್ರೇತಗಳನ್ನು ಮತ್ತು ಭೂತಗಣಗಳನ್ನು ಪೂಜಿಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 5,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अशास्त्रविहितं घोरं",
+        "तप्यन्ते ये तपो जनाः",
+        "दम्भाहङ्कारसंयुक्ताः",
+        "कामरागबलान्विताः"
+      ],
+      "meaning": {
+        "en": "Those people who practise terrible austerities not prescribed by scripture, given to hypocrisy and egoism, and driven by desire and attachment,",
+        "kn": "ಶಾಸ್ತ್ರ ವಿಧಿಸದ ಘೋರ ತಪಸ್ಸನ್ನು ಮಾಡುವ, ದಂಭ-ಅಹಂಕಾರಗಳಿಂದ ಕೂಡಿದ, ಕಾಮ-ರಾಗ-ಬಲದಿಂದ ಯುಕ್ತರಾದ ಜನರು,"
+      }
+    },
+    {
+      "verse": 6,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कर्षयन्तः शरीरस्थं",
+        "भूतग्राममचेतसः",
+        "मां चैवान्तःशरीरस्थं",
+        "तान्विद्ध्यासुरनिश्चयान्"
+      ],
+      "meaning": {
+        "en": "torturing the elements in the body, senseless, and Me too who dwells within the body: know them to be of demonic resolve.",
+        "kn": "ದೇಹದಲ್ಲಿರುವ ಭೂತಸಮೂಹವನ್ನೂ, ದೇಹದೊಳಗಿರುವ ನನ್ನನ್ನೂ ಪೀಡಿಸುವ ವಿವೇಕಹೀನರು: ಅವರನ್ನು ಆಸುರ ನಿಶ್ಚಯದವರೆಂದು ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 7,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आहारस्त्वपि सर्वस्य",
+        "त्रिविधो भवति प्रियः",
+        "यज्ञस्तपस्तथा दानं",
+        "तेषां भेदमिमं शृणु"
+      ],
+      "meaning": {
+        "en": "Even the food that is dear to each is threefold; so too are sacrifice, austerity and charity. Hear their distinction.",
+        "kn": "ಎಲ್ಲರಿಗೂ ಇಷ್ಟವಾದ ಆಹಾರವೂ ಮೂರು ವಿಧ; ಹಾಗೆಯೇ ಯಜ್ಞ, ತಪಸ್ಸು ಮತ್ತು ದಾನ. ಇವುಗಳ ಈ ಭೇದವನ್ನು ಕೇಳು."
+      }
+    },
+    {
+      "verse": 8,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "आयुःसत्त्वबलारोग्य-",
+        "सुखप्रीतिविवर्धनाः",
+        "रस्याः स्निग्धाः स्थिरा हृद्या",
+        "आहाराः सात्त्विकप्रियाः"
+      ],
+      "meaning": {
+        "en": "Foods that increase life, vitality, strength, health, happiness and cheerfulness, that are juicy, smooth, substantial and agreeable, are dear to the sattvic.",
+        "kn": "ಆಯುಸ್ಸು, ಸತ್ತ್ವ, ಬಲ, ಆರೋಗ್ಯ, ಸುಖ, ಪ್ರೀತಿಯನ್ನು ಹೆಚ್ಚಿಸುವ, ರಸಯುಕ್ತ, ಸ್ನಿಗ್ಧ, ಸ್ಥಿರ, ಮನೋಹರ ಆಹಾರಗಳು ಸಾತ್ತ್ವಿಕರಿಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 9,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "कट्वम्ललवणात्युष्ण-",
+        "तीक्ष्णरूक्षविदाहिनः",
+        "आहारा राजसस्येष्टा",
+        "दुःखशोकामयप्रदाः"
+      ],
+      "meaning": {
+        "en": "Foods that are bitter, sour, salty, very hot, pungent, dry and burning, producing pain, grief and disease, are liked by the rajasic.",
+        "kn": "ಕಹಿ, ಹುಳಿ, ಉಪ್ಪು, ಅತಿ ಬಿಸಿ, ಖಾರ, ಒಣ, ಉರಿಯುವ, ದುಃಖ-ಶೋಕ-ರೋಗಗಳನ್ನು ಉಂಟುಮಾಡುವ ಆಹಾರಗಳು ರಾಜಸರಿಗೆ ಇಷ್ಟ."
+      }
+    },
+    {
+      "verse": 10,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यातयामं गतरसं",
+        "पूति पर्युषितं च यत्",
+        "उच्छिष्टमपि चामेध्यं",
+        "भोजनं तामसप्रियम्"
+      ],
+      "meaning": {
+        "en": "Food that is stale, tasteless, putrid, left overnight, left over from others and impure is dear to the tamasic.",
+        "kn": "ಹಳಸಿದ, ರುಚಿಹೀನ, ಕೊಳೆತ, ಹಳೆಯದಾದ, ಎಂಜಲಾದ, ಅಶುದ್ಧ ಆಹಾರ ತಾಮಸರಿಗೆ ಪ್ರಿಯ."
+      }
+    },
+    {
+      "verse": 11,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अफलाकाङ्क्षिभिर्यज्ञो",
+        "विधिदृष्टो य इज्यते",
+        "यष्टव्यमेवेति मनः",
+        "समाधाय स सात्त्विकः"
+      ],
+      "meaning": {
+        "en": "The sacrifice offered according to the rule by those who desire no fruit, with the mind fixed on the thought “it must be performed,” is sattvic.",
+        "kn": "ಫಲವನ್ನು ಬಯಸದವರು, “ಇದನ್ನು ಮಾಡಬೇಕಾದದ್ದೇ” ಎಂದು ಮನಸ್ಸನ್ನು ನೆಲೆಗೊಳಿಸಿ, ವಿಧಿಪೂರ್ವಕವಾಗಿ ಮಾಡುವ ಯಜ್ಞ ಸಾತ್ತ್ವಿಕ."
+      }
+    },
+    {
+      "verse": 12,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अभिसंधाय तु फलं",
+        "दम्भार्थमपि चैव यत्",
+        "इज्यते भरतश्रेष्ठ",
+        "तं यज्ञं विद्धि राजसम्"
+      ],
+      "meaning": {
+        "en": "But the sacrifice offered with the fruit in view, or merely for show, know that to be rajasic, O best of the Bharatas.",
+        "kn": "ಭರತಶ್ರೇಷ್ಠಾ, ಫಲವನ್ನು ಗುರಿಯಾಗಿಟ್ಟು ಅಥವಾ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ ಮಾಡುವ ಯಜ್ಞವನ್ನು ರಾಜಸ ಎಂದು ತಿಳಿ."
+      }
+    },
+    {
+      "verse": 13,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "विधिहीनमसृष्टान्नं",
+        "मन्त्रहीनमदक्षिणम्",
+        "श्रद्धाविरहितं यज्ञं",
+        "तामसं परिचक्षते"
+      ],
+      "meaning": {
+        "en": "A sacrifice without rule, without distribution of food, without mantras, without gifts to the priests and without faith is called tamasic.",
+        "kn": "ವಿಧಿಯಿಲ್ಲದ, ಅನ್ನದಾನವಿಲ್ಲದ, ಮಂತ್ರವಿಲ್ಲದ, ದಕ್ಷಿಣೆಯಿಲ್ಲದ, ಶ್ರದ್ಧೆಯಿಲ್ಲದ ಯಜ್ಞವನ್ನು ತಾಮಸ ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 14,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "देवद्विजगुरुप्राज्ञ-",
+        "पूजनं शौचमार्जवम्",
+        "ब्रह्मचर्यमहिंसा च",
+        "शारीरं तप उच्यते"
+      ],
+      "meaning": {
+        "en": "Worship of the gods, the twice-born, teachers and the wise, purity, uprightness, celibacy and non-violence are called austerity of the body.",
+        "kn": "ದೇವತೆಗಳ, ದ್ವಿಜರ, ಗುರುಗಳ ಮತ್ತು ಜ್ಞಾನಿಗಳ ಪೂಜೆ, ಶುದ್ಧಿ, ಸರಳತೆ, ಬ್ರಹ್ಮಚರ್ಯ ಮತ್ತು ಅಹಿಂಸೆಯನ್ನು ಶಾರೀರಿಕ ತಪಸ್ಸು ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 15,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अनुद्वेगकरं वाक्यं",
+        "सत्यं प्रियहितं च यत्",
+        "स्वाध्यायाभ्यसनं चैव",
+        "वाङ्मयं तप उच्यते"
+      ],
+      "meaning": {
+        "en": "Speech that causes no distress, that is truthful, pleasant and beneficial, and the regular study of scripture are called austerity of speech.",
+        "kn": "ಉದ್ವೇಗ ಉಂಟುಮಾಡದ, ಸತ್ಯವಾದ, ಪ್ರಿಯ ಮತ್ತು ಹಿತವಾದ ಮಾತು, ಮತ್ತು ಸ್ವಾಧ್ಯಾಯ-ಅಭ್ಯಾಸವನ್ನು ವಾಚಿಕ ತಪಸ್ಸು ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 16,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मनःप्रसादः सौम्यत्वं",
+        "मौनमात्मविनिग्रहः",
+        "भावसंशुद्धिरित्येत-",
+        "त्तपो मानसमुच्यते"
+      ],
+      "meaning": {
+        "en": "Serenity of mind, gentleness, silence, self-restraint and purity of feeling: this is called austerity of the mind.",
+        "kn": "ಮನಸ್ಸಿನ ಪ್ರಸನ್ನತೆ, ಸೌಮ್ಯತೆ, ಮೌನ, ಆತ್ಮನಿಗ್ರಹ, ಭಾವಶುದ್ಧಿ: ಇದನ್ನು ಮಾನಸಿಕ ತಪಸ್ಸು ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 17,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "श्रद्धया परया तप्तं",
+        "तपस्तत्त्रिविधं नरैः",
+        "अफलाकाङ्क्षिभिर्युक्तैः",
+        "सात्त्विकं परिचक्षते"
+      ],
+      "meaning": {
+        "en": "This threefold austerity, practised with supreme faith by steady people who desire no fruit, is called sattvic.",
+        "kn": "ಫಲವನ್ನು ಬಯಸದ, ಯುಕ್ತರಾದ ಜನರು ಪರಮ ಶ್ರದ್ಧೆಯಿಂದ ಆಚರಿಸಿದ ಈ ಮೂರು ವಿಧದ ತಪಸ್ಸನ್ನು ಸಾತ್ತ್ವಿಕ ಎನ್ನುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 18,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सत्कारमानपूजार्थं",
+        "तपो दम्भेन चैव यत्",
+        "क्रियते तदिह प्रोक्तं",
+        "राजसं चलमध्रुवम्"
+      ],
+      "meaning": {
+        "en": "The austerity performed to gain respect, honour and reverence, and with hypocrisy, is said here to be rajasic, unstable and impermanent.",
+        "kn": "ಸತ್ಕಾರ, ಮಾನ, ಪೂಜೆಗಳಿಗಾಗಿ ಮತ್ತು ದಂಭದಿಂದ ಮಾಡುವ ತಪಸ್ಸನ್ನು ಇಲ್ಲಿ ರಾಜಸ, ಚಂಚಲ ಮತ್ತು ಅಸ್ಥಿರ ಎಂದು ಹೇಳಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 19,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "मूढग्राहेणात्मनो य-",
+        "त्पीडया क्रियते तपः",
+        "परस्योत्सादनार्थं वा",
+        "तत्तामसमुदाहृतम्"
+      ],
+      "meaning": {
+        "en": "The austerity performed with foolish obstinacy, by torturing oneself, or to harm another, is declared tamasic.",
+        "kn": "ಮೂಢ ಹಠದಿಂದ ತನ್ನನ್ನು ಪೀಡಿಸಿಕೊಂಡು ಅಥವಾ ಇನ್ನೊಬ್ಬನ ನಾಶಕ್ಕಾಗಿ ಮಾಡುವ ತಪಸ್ಸನ್ನು ತಾಮಸ ಎಂದು ಹೇಳಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 20,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "दातव्यमिति यद्दानं",
+        "दीयतेऽनुपकारिणे",
+        "देशे काले च पात्रे च",
+        "तद्दानं सात्त्विकं स्मृतम्"
+      ],
+      "meaning": {
+        "en": "The gift that is given with the thought “it ought to be given,” to one who can do nothing in return, at the right place and time and to a worthy person, is held to be sattvic.",
+        "kn": "“ಕೊಡಬೇಕಾದದ್ದೇ” ಎಂದು, ಪ್ರತ್ಯುಪಕಾರ ಮಾಡಲಾಗದವನಿಗೆ, ಸರಿಯಾದ ಸ್ಥಳ-ಕಾಲದಲ್ಲಿ, ಯೋಗ್ಯ ವ್ಯಕ್ತಿಗೆ ಕೊಡುವ ದಾನವನ್ನು ಸಾತ್ತ್ವಿಕ ಎಂದು ಸ್ಮರಿಸಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 21,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यत्तु प्रत्युपकारार्थं",
+        "फलमुद्दिश्य वा पुनः",
+        "दीयते च परिक्लिष्टं",
+        "तद्दानं राजसं स्मृतम्"
+      ],
+      "meaning": {
+        "en": "But the gift given in expectation of a return or with the fruit in view, or reluctantly, is held to be rajasic.",
+        "kn": "ಆದರೆ ಪ್ರತ್ಯುಪಕಾರಕ್ಕಾಗಿ ಅಥವಾ ಫಲವನ್ನು ಉದ್ದೇಶಿಸಿ, ಅಥವಾ ಕಷ್ಟದಿಂದ ಕೊಡುವ ದಾನವನ್ನು ರಾಜಸ ಎಂದು ಸ್ಮರಿಸಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 22,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अदेशकाले यद्दान-",
+        "मपात्रेभ्यश्च दीयते",
+        "असत्कृतमवज्ञातं",
+        "तत्तामसमुदाहृतम्"
+      ],
+      "meaning": {
+        "en": "The gift given at the wrong place and time, to unworthy persons, without respect and with contempt, is declared tamasic.",
+        "kn": "ಸರಿಯಲ್ಲದ ಸ್ಥಳ-ಕಾಲದಲ್ಲಿ, ಅಯೋಗ್ಯರಿಗೆ, ಸತ್ಕಾರವಿಲ್ಲದೆ, ತಿರಸ್ಕಾರದಿಂದ ಕೊಡುವ ದಾನವನ್ನು ತಾಮಸ ಎಂದು ಹೇಳಲಾಗಿದೆ."
+      }
+    },
+    {
+      "verse": 23,
+      "reviewed": false,
+      "chandas": "other",
+      "padas": [
+        "तत्सदिति निर्देशो ब्र-",
+        "ह्मणस्त्रिविधः स्मृतः",
+        "ब्राह्मणास्तेन वेदाश्च",
+        "यज्ञाश्च विहिताः पुरा"
+      ],
+      "meaning": {
+        "en": "“Om Tat Sat” is recalled as the threefold designation of Brahman; by it were ordained in ancient times the brahmanas, the Vedas and the sacrifices.",
+        "kn": "“ಓಂ ತತ್ ಸತ್” ಎಂಬುದು ಬ್ರಹ್ಮನ ಮೂರು ವಿಧದ ನಿರ್ದೇಶ ಎಂದು ಸ್ಮರಿಸಲಾಗಿದೆ; ಅದರಿಂದ ಪೂರ್ವದಲ್ಲಿ ಬ್ರಾಹ್ಮಣರು, ವೇದಗಳು ಮತ್ತು ಯಜ್ಞಗಳು ವಿಧಿಸಲ್ಪಟ್ಟವು."
+      }
+    },
+    {
+      "verse": 24,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तस्मादोमित्युदाहृत्य",
+        "यज्ञदानतपःक्रियाः",
+        "प्रवर्तन्ते विधानोक्ताः",
+        "सततं ब्रह्मवादिनाम्"
+      ],
+      "meaning": {
+        "en": "Therefore, uttering “Om,” the acts of sacrifice, giving and austerity prescribed by the rules are always begun by the expounders of Brahman.",
+        "kn": "ಆದ್ದರಿಂದ “ಓಂ” ಎಂದು ಉಚ್ಚರಿಸಿ, ಬ್ರಹ್ಮವಾದಿಗಳ ವಿಧಿ ಹೇಳಿದ ಯಜ್ಞ, ದಾನ, ತಪಸ್ಸಿನ ಕ್ರಿಯೆಗಳು ಸದಾ ಆರಂಭವಾಗುತ್ತವೆ."
+      }
+    },
+    {
+      "verse": 25,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "तदित्यनभिसन्धाय",
+        "फलं यज्ञतपःक्रियाः",
+        "दानक्रियाश्च विविधाः",
+        "क्रियन्ते मोक्षकाङ्क्षिभिः"
+      ],
+      "meaning": {
+        "en": "Without seeking the fruit, and saying “Tat,” the acts of sacrifice, austerity and the various acts of giving are performed by those who desire liberation.",
+        "kn": "“ತತ್” ಎಂದು ಹೇಳಿ, ಫಲವನ್ನು ಬಯಸದೆ, ಮೋಕ್ಷವನ್ನು ಬಯಸುವವರು ಯಜ್ಞ, ತಪಸ್ಸಿನ ಕ್ರಿಯೆಗಳನ್ನೂ ವಿವಿಧ ದಾನ ಕ್ರಿಯೆಗಳನ್ನೂ ಮಾಡುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 26,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "सद्भावे साधुभावे च",
+        "सदित्येतत्प्रयुज्यते",
+        "प्रशस्ते कर्मणि तथा",
+        "सच्छब्दः पार्थ युज्यते"
+      ],
+      "meaning": {
+        "en": "The word “Sat” is used in the sense of reality and goodness; and also, O Partha, the word “Sat” is used for a praiseworthy action.",
+        "kn": "“ಸತ್” ಎಂಬ ಶಬ್ದವನ್ನು ಸತ್ಯ ಭಾವ ಮತ್ತು ಸಾಧು ಭಾವದಲ್ಲಿ ಬಳಸುತ್ತಾರೆ; ಪಾರ್ಥಾ, ಹಾಗೆಯೇ ಪ್ರಶಂಸನೀಯ ಕರ್ಮದಲ್ಲೂ “ಸತ್” ಶಬ್ದವನ್ನು ಬಳಸುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 27,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "यज्ञे तपसि दाने च",
+        "स्थितिः सदिति चोच्यते",
+        "कर्म चैव तदर्थीयं",
+        "सदित्येवाभिधीयते"
+      ],
+      "meaning": {
+        "en": "Steadfastness in sacrifice, austerity and giving is also called “Sat”; and action for that purpose is likewise called “Sat.”",
+        "kn": "ಯಜ್ಞ, ತಪಸ್ಸು ಮತ್ತು ದಾನದಲ್ಲಿ ನೆಲೆ ನಿಲ್ಲುವುದನ್ನೂ “ಸತ್” ಎನ್ನುತ್ತಾರೆ; ಅದರ ಉದ್ದೇಶಕ್ಕಾಗಿ ಮಾಡುವ ಕರ್ಮವನ್ನೂ “ಸತ್” ಎಂದೇ ಕರೆಯುತ್ತಾರೆ."
+      }
+    },
+    {
+      "verse": 28,
+      "reviewed": false,
+      "chandas": "anushtubh",
+      "padas": [
+        "अश्रद्धया हुतं दत्तं",
+        "तपस्तप्तं कृतं च यत्",
+        "असदित्युच्यते पार्थ",
+        "न च तत्प्रेत्य नो इह"
+      ],
+      "meaning": {
+        "en": "Whatever is offered, given, practised or done without faith is called “asat,” O Partha; it counts for nothing here or hereafter.",
+        "kn": "ಪಾರ್ಥಾ, ಶ್ರದ್ಧೆಯಿಲ್ಲದೆ ಹೋಮ ಮಾಡಿದ್ದು, ದಾನ ಮಾಡಿದ್ದು, ತಪಸ್ಸು ಮಾಡಿದ್ದು, ಆಚರಿಸಿದ್ದು “ಅಸತ್” ಎನ್ನಲ್ಪಡುತ್ತದೆ; ಅದು ಇಲ್ಲಿಯೂ ಮುಂದೆಯೂ ಫಲಕಾರಿಯಲ್ಲ."
+      }
+    }
+  ]
+}

@@ -21,7 +21,7 @@ const both = (en, kn, tag = 'span') => `<${tag} lang="en">${esc(en)}</${tag}><${
 const sa = (s) => `<span lang="sa">${esc(s)}</span>`;
 const longDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-function page({ title, root, body, description, image, url, unlockAt }) {
+function page({ title, root, body, description, image, url, unlockAt, wide }) {
   const lock = !preview && unlockAt ? ` data-unlock="${unlockAt}"` : '';
   return `<!doctype html>
 <html lang="en" data-lang="en" data-script="sa"${lock}>
@@ -42,7 +42,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitt
 <link rel="stylesheet" href="${root}style.css">
 <script src="${root}app.js" defer></script>
 </head>
-<body>
+<body${wide ? ' class="wide"' : ''}>
 ${preview ? `<p class="draft">${review ? 'Review copy, not for sharing: drafts are visible.' : 'Preview build: drafts are visible and nothing is locked.'}</p>` : ''}
 <header>
   <a class="brand" href="${root}"><img class="logo" src="${root}logo.svg" alt="" width="36" height="36"><span lang="sa">${config.titleSa}</span></a>
@@ -135,7 +135,7 @@ function versePage(v) {
 ${shlokaBlock(v)}
 <section>
 <h2>${both('Meaning', 'ತಾತ್ಪರ್ಯ')}</h2>
-<p class="meaning">${both(v.meaning.en, v.meaning.kn)}</p>
+${v.meaning.en && v.meaning.kn ? `<p class="meaning">${both(v.meaning.en, v.meaning.kn)}</p>` : '<p class="draft">Meaning not written yet.</p>'}
 </section>
 ${practice(v)}
 ${preview ? feedback(v) : ''}
@@ -151,23 +151,82 @@ ${preview ? feedback(v) : ''}
   });
 }
 
+// Chapters and their shlokas, from every verse (not only the ones built), so the grids are always complete.
+const chapterInfo = [...new Set(all.map((v) => v.chapter))].map((c) => {
+  const vs = all.filter((v) => v.chapter === c);
+  return { c, vs, name: vs[0].chapterName, first: vs[0].date, last: vs.at(-1).date };
+});
+const shortDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const builtIds = new Set(verses.map((v) => v.id));
+const state = (v) => (review ? (v.reviewed ? 'approved' : v.meaning.en && v.meaning.kn ? 'pending' : 'empty') : 'open');
+
+function chapterCard({ c, vs, name, first, last }) {
+  const total = vs.length;
+  const ats = vs.filter((v) => builtIds.has(v.id)).map((v) => (preview ? 0 : v.unlockAt));
+  const approved = vs.filter((v) => v.reviewed).length;
+  const written = vs.filter((v) => v.meaning.en && v.meaning.kn).length;
+  const meta = review
+    ? `<span>${approved}/${total} approved</span><span>${written}/${total} written</span>`
+    : `<span>${both(`${total} shlokas`, `${total} ಶ್ಲೋಕಗಳು`)}</span><span>${shortDate(first)}</span>`;
+  const pct = review ? Math.round((approved / total) * 100) : 0;
+  return `<a class="ch" href="chapter/${c}/" data-ats="${ats.join(',')}" data-total="${total}" style="--pct:${pct}%">
+  <span class="badge">${c}</span>
+  <span class="chname" lang="sa">${esc(name.sa)}</span>
+  <span class="chen">${both(name.en, name.kn)}</span>
+  <span class="chmeta">${meta}</span>
+  <span class="bar"><i></i></span>
+</a>`;
+}
+
 function homePage() {
-  // Reviewers read in order; visitors see the newest first.
-  const items = (review ? verses : [...verses].reverse()).map((v) =>
-    `<li data-at="${preview ? 0 : v.unlockAt}"><a href="d/${v.id}/"><b>${v.chapter}.${v.verse}</b> <span lang="sa">${esc(v.lines[0])}</span></a><small>${longDate(v.date)}${review ? (v.reviewed ? ' · ✓ approved' : ' · to review') : ''}</small></li>`).join('\n');
+  const list = JSON.stringify(verses.map((v) => [v.id, preview ? 0 : v.unlockAt]));
+  const hero = review
+    ? `<section class="hero"><h1>Review copy</h1><p>Open a chapter, then each shloka marked <b>to review</b>. Check the Sanskrit text and both meanings, then use the buttons at the bottom of the page.</p>
+<p class="legend"><span class="tile approved">✓</span> approved <span class="tile pending">·</span> to review <span class="tile empty">·</span> meaning not written</p></section>`
+    : `<section class="hero">
+<img class="herologo" src="logo.svg" alt="" width="72" height="72">
+<h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
+<p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
+<p><a id="today" class="button gold" hidden href="#" data-list='${list}'>${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
+<p id="soon" class="soonnote">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p></section>`;
   return page({
     title: `${config.title}: one shloka a day`,
     description: 'One Bhagavad Gita shloka each day: listen, understand and practise. No login.',
     url: config.siteUrl,
     image: `${config.siteUrl}og-image.png`,
     root: '',
-    body: `<h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
-<p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
-${review ? '<p>Open each shloka marked "to review", check the Sanskrit text and both meanings, then use the buttons at the bottom of the page.</p>' : `<p><a id="today" class="button" hidden href="#">${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
-<p id="soon">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p>`}
-<ul class="archive">
-${items}
-</ul>`,
+    wide: true,
+    body: `${hero}
+<h2 class="sectionhead">${both('The 18 chapters', 'ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳು')}</h2>
+<div class="chapters">
+${chapterInfo.map(chapterCard).join('\n')}
+</div>`,
+  });
+}
+
+function chapterPage({ c, vs, name, first, last }, prev, next) {
+  const tiles = vs.map((v) => {
+    const label = `${v.chapter}.${v.verse} · ${shortDate(v.date)}`;
+    if (!builtIds.has(v.id)) return `<span class="tile soon" title="${label}">${v.verse}</span>`;
+    return `<a class="tile ${state(v)}" href="../../d/${v.id}/" data-at="${preview ? 0 : v.unlockAt}" title="${label}">${v.verse}</a>`;
+  }).join('\n');
+  const nav = (ch, dir) => (ch ? `<a class="button ghost" href="../${ch.c}/">${dir === 'prev' ? '← ' : ''}${both(`Chapter ${ch.c}`, `ಅಧ್ಯಾಯ ${ch.c}`)}${dir === 'next' ? ' →' : ''}</a>` : '<span></span>');
+  return page({
+    title: `Chapter ${c}, ${name.en} · ${config.title}`,
+    description: `Bhagavad Gita chapter ${c}: ${name.en}. ${vs.length} shlokas, one a day.`,
+    url: `${config.siteUrl}chapter/${c}/`,
+    root: '../../',
+    wide: true,
+    body: `<p class="crumbs"><a href="../../">← ${both('All chapters', 'ಎಲ್ಲ ಅಧ್ಯಾಯಗಳು')}</a></p>
+<div class="chhead"><span class="badge big">${c}</span><div>
+<h1 lang="sa">${esc(name.sa)}</h1>
+<p class="chen">${both(name.en, name.kn)}</p>
+<p class="chmeta">${both(`${vs.length} shlokas`, `${vs.length} ಶ್ಲೋಕಗಳು`)} · ${shortDate(first)} – ${shortDate(last)}</p></div></div>
+${review ? '<p class="legend"><span class="tile approved">✓</span> approved <span class="tile pending">·</span> to review <span class="tile empty">·</span> meaning not written</p>' : ''}
+<div class="tiles">
+${tiles}
+</div>
+<nav class="chnav">${nav(prev, 'prev')}${nav(next, 'next')}</nav>`,
   });
 }
 
@@ -185,6 +244,7 @@ cpSync(join(ROOT, 'src', 'app.js'), join(out, 'app.js'));
 const write = (path, text) => { mkdirSync(join(out, path, '..'), { recursive: true }); writeFileSync(join(out, path), text); };
 for (const v of verses) write(`d/${v.id}/index.html`, versePage(v));
 write('index.html', homePage());
+chapterInfo.forEach((ch, i) => write(`chapter/${ch.c}/index.html`, chapterPage(ch, chapterInfo[i - 1], chapterInfo[i + 1])));
 write('today/index.html', todayPage());
 write('daily-posts.json', JSON.stringify(verses.map((v) => ({ day: v.day, date: v.date, id: v.id, ...messages(v), card: `${config.siteUrl}cards/${v.id}-tall.png` })), null, 2));
 for (const v of verses) write(`posts/${v.id}.txt`, Object.entries(messages(v)).map(([k, t]) => `--- ${k} ---\n${t}`).join('\n\n') + '\n');

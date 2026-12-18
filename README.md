@@ -3,6 +3,21 @@
 One shloka of the Bhagavad Gita a day: the text, its meaning in English and Kannada, and the chant (audio).
 Static site on GitHub Pages. No login, no installation. Day 1 is shloka 1.1 on 20 December 2026.
 
+## The whole Gita is drafted
+
+All 701 verses (18 chapters) have their text, English meaning and Kannada meaning. **Nothing is public until you
+approve it.** Each verse has `"reviewed": false` until then, and a verse that is not approved is left out of the
+public site even on its day. Day 1 (20 Dec 2026) is 1.1; the last day, 701, is 18.78.
+
+Weekly routine:
+
+1. Send the reviewer the review link (`<siteUrl>review/`); he checks the next week of verses.
+2. `node tools/approve.mjs 1.8-1.14` marks what he approved (`--list` shows progress, `--undo` takes one back).
+3. Commit and push. Render audio for the approved verses (see `tools/colab_render.py`) and push that too.
+
+The Sanskrit text comes from the open dataset at github.com/gita/gita (Unlicense), corrected for typing glitches by
+`tools/import_text.mjs`. The meanings were drafted by Claude and are **not yet checked by a scholar**.
+
 ## Review a shloka
 
 1. `node src/build.mjs --preview`
