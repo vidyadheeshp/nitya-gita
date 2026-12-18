@@ -183,12 +183,12 @@ function homePage() {
   const hero = review
     ? `<section class="hero"><h1>Review copy</h1><p>Open a chapter, then each shloka marked <b>to review</b>. Check the Sanskrit text and both meanings, then use the buttons at the bottom of the page.</p>
 <p class="legend"><span class="tile approved">✓</span> approved <span class="tile pending">·</span> to review <span class="tile empty">·</span> meaning not written</p></section>`
-    : `<section class="hero">
-<img class="herologo" src="logo.svg" alt="" width="72" height="72">
+    : `<section class="hero withart"><div class="herotext">
 <h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
 <p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
 <p><a id="today" class="button gold" hidden href="#" data-list='${list}'>${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
-<p id="soon" class="soonnote">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p></section>`;
+<p id="soon" class="soonnote">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p></div>
+<figure class="heroart"><img src="krishna.jpg" alt="Sri Krishna playing the flute, an oleograph print" width="480" height="640" fetchpriority="high"></figure></section>`;
   return page({
     title: `${config.title}: one shloka a day`,
     description: 'One Bhagavad Gita shloka each day: listen, understand and practise. No login.',
@@ -200,7 +200,8 @@ function homePage() {
 <h2 class="sectionhead">${both('The 18 chapters', 'ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳು')}</h2>
 <div class="chapters">
 ${chapterInfo.map(chapterCard).join('\n')}
-</div>`,
+</div>
+${review ? '' : `<p class="credit">Image: Sri Venugopala Krishna, oleograph print by the Ravi Varma Press, c. 1930s. Listed as public domain on <a href="https://commons.wikimedia.org/wiki/File:VenugopalKrishna-CGRamanujam-RaviVarmaPressOleographPrint-IndianPainting_976d929e-9cb4-472a-94a2-9dfd59cff9b2_(1).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>`}`,
   });
 }
 
