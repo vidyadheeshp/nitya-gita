@@ -183,6 +183,21 @@ function chapterCard({ c, vs, name, first, last }) {
 </a>`;
 }
 
+// The one saying of Krishna in the banner. Its Sanskrit must occur in the verse it cites.
+const QUOTE = (() => {
+  const id = '2-47', sa = 'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन';
+  const en = 'You have the right to action alone, never to its fruits.';
+  const kn = 'ನಿನಗೆ ಕರ್ಮದಲ್ಲಿ ಮಾತ್ರ ಅಧಿಕಾರ, ಫಲಗಳಲ್ಲಿ ಎಂದಿಗೂ ಇಲ್ಲ.';
+  const v = all.find((x) => x.id === id);
+  if (!v || !`${v.lines[0]} ${v.lines[1]}`.includes(sa)) throw new Error(`Banner quote not found in verse ${id}`);
+  return { ref: `${v.chapter}.${v.verse}`, chapter: v.chapter, sa, en, kn };
+})();
+const quoteBlock = () => `<blockquote class="quote">
+<p class="qsa" lang="sa">${esc(QUOTE.sa)}</p>
+<p class="qtr">${both(QUOTE.en, QUOTE.kn)}</p>
+<cite><a href="chapter/${QUOTE.chapter}/">— Bhagavad Gita ${QUOTE.ref}</a></cite>
+</blockquote>`;
+
 function homePage() {
   const list = JSON.stringify(verses.map((v) => [v.id, preview ? 0 : v.unlockAt]));
   const hero = review
@@ -192,7 +207,8 @@ function homePage() {
 <h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
 <p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
 <p><a id="today" class="button gold" hidden href="#" data-list='${list}'>${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
-<p id="soon" class="soonnote">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p></div>
+<p id="soon" class="soonnote">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p>
+${quoteBlock()}</div>
 <figure class="heroart"><img src="krishna.jpg" alt="Sri Krishna playing the flute, an oleograph print" width="480" height="640" fetchpriority="high"></figure></section>`;
   return page({
     title: `${config.title}: one shloka a day`,

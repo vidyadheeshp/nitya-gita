@@ -115,3 +115,11 @@ ol.steps li::before { content: counter(step); position: absolute; left: 0; top: 
 h3 { color: var(--ink); }
 .copied { color: var(--accent); font-weight: 600; font-size: .9rem; }
 .listen .button { white-space: normal; text-align: center; }
+
+/* Krishna's saying in the banner */
+.quote { margin: 1.4rem 0 0; padding: .35rem 0 .35rem 1rem; border-left: 3px solid var(--gold); max-width: 36rem; }
+.quote .qsa { margin: 0 0 .2rem; font-size: 1.3rem; font-weight: 600; line-height: 1.7; color: #fff; }
+.quote .qtr { margin: 0 0 .25rem; font-style: italic; color: #dfe2fb; }
+.quote cite { font-style: normal; font-size: .85rem; }
+.quote cite a { color: #f3d98e; text-decoration: none; }
+.quote cite a:hover { text-decoration: underline; }
