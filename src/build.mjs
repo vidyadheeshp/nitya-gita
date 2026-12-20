@@ -207,6 +207,7 @@ function homePage() {
 <h1>${both('One shloka a day', 'ದಿನಕ್ಕೊಂದು ಶ್ಲೋಕ')}</h1>
 <p>${both('Listen, understand and practise one shloka of the Bhagavad Gita in 5 to 10 minutes. A new one opens at 6 AM IST.', 'ಭಗವದ್ಗೀತೆಯ ಒಂದು ಶ್ಲೋಕವನ್ನು 5 ರಿಂದ 10 ನಿಮಿಷಗಳಲ್ಲಿ ಕೇಳಿ, ಅರ್ಥಮಾಡಿಕೊಂಡು, ಅಭ್ಯಾಸ ಮಾಡಿ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ಹೊಸ ಶ್ಲೋಕ.')}</p>
 <p><a id="today" class="button gold" hidden href="#" data-list='${list}'>${both("Open today's shloka", 'ಇಂದಿನ ಶ್ಲೋಕ ತೆರೆಯಿರಿ')}</a></p>
+<p><a class="button ghost" href="nitya-gita-6am.ics" download>🔔 ${both('Add a daily 6 AM reminder', 'ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಯ ಜ್ಞಾಪನೆ ಸೇರಿಸಿ')}</a></p>
 <p id="soon" class="soonnote">${both(`The first shloka opens on ${longDate(config.launchDate)}, Gita Jayanti.`, `ಮೊದಲ ಶ್ಲೋಕ ${longDate(config.launchDate)}, ಗೀತಾ ಜಯಂತಿಯಂದು ತೆರೆಯುತ್ತದೆ.`)}</p>
 ${quoteBlock()}</div>
 <figure class="heroart"><img src="krishna.jpg" alt="Sri Krishna playing the flute, an oleograph print" width="480" height="640" fetchpriority="high"></figure></section>`;
@@ -268,6 +269,20 @@ for (const v of verses) write(`d/${v.id}/index.html`, versePage(v));
 write('index.html', homePage());
 chapterInfo.forEach((ch, i) => write(`chapter/${ch.c}/index.html`, chapterPage(ch, chapterInfo[i - 1], chapterInfo[i + 1])));
 write('today/index.html', todayPage());
+// A repeating 6 AM IST calendar event, one per shloka day, for readers to add to their own calendar.
+const ymd = config.launchDate.replaceAll('-', '');
+write('nitya-gita-6am.ics', [
+  'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nitya Gita//EN', 'CALSCALE:GREGORIAN',
+  'BEGIN:VTIMEZONE', 'TZID:Asia/Kolkata', 'BEGIN:STANDARD', 'DTSTART:19450101T000000', 'TZOFFSETFROM:+0530', 'TZOFFSETTO:+0530', 'TZNAME:IST', 'END:STANDARD', 'END:VTIMEZONE',
+  'BEGIN:VEVENT', 'UID:daily-6am@nitya-gita', `DTSTAMP:${ymd}T000000Z`,
+  `DTSTART;TZID=Asia/Kolkata:${ymd}T060000`, `DTEND;TZID=Asia/Kolkata:${ymd}T061500`,
+  `RRULE:FREQ=DAILY;COUNT=${all.length}`,
+  `SUMMARY:${config.title}: today's shloka`,
+  `DESCRIPTION:One Bhagavad Gita shloka, 5 to 10 minutes. Open ${config.siteUrl}today/`,
+  `URL:${config.siteUrl}today/`,
+  'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${config.title}: today's shloka`, 'TRIGGER:PT0M', 'END:VALARM',
+  'END:VEVENT', 'END:VCALENDAR', '',
+].join('\r\n'));
 // The feed the morning-email script reads (docs/apps-script/daily-post-email.gs).
 const readyRun = (() => { let i = 0; while (all[i]?.reviewed) i++; return i; })(); // leading run of approved shlokas
 write('daily-posts.json', JSON.stringify({
