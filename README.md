@@ -58,6 +58,23 @@ Posts for each day are written to `posts/<chapter>-<verse>.txt` and the pictures
 `config.json` holds the name, site address, launch date and unlock time. `siteUrl` must match the repository
 name, or link previews and the links in posts will be wrong.
 
+## License
+
+Copyright © 2026 Vidyadheesh Pandurangi.
+
+- **Code** (everything in `src/`, `tools/`, `docs/` and the build): [GNU AGPL-3.0](LICENSE). You may use, study, change
+  and share it. If you run a modified copy as a public website, you must publish your changes under the same licence.
+- **The Sanskrit text of the verses** comes from the open dataset [gita/gita](https://github.com/gita/gita)
+  (Unlicense, public domain), corrected for typing glitches by `tools/import_text.mjs`.
+- **The English and Kannada meanings** and the other writing in `content/` were drafted with AI assistance and edited
+  by the owner. A licence for them has **not been chosen yet**, so for now they stay all rights reserved: please ask
+  before reusing them. (To make them open too, add a content licence here, for example CC BY-SA 4.0.)
+- **The logo** was drawn for this project and is covered by the same licence as the code.
+
 ## Credits
 
-Chant audio: [Vāgdhenu](https://github.com/prathoshap/vagdhenu) by Prof. Prathosh A P (Apache-2.0).
+- Chant: [Vāgbodhinī](https://prathosh.in/vagbodhini/) (chant practice) and [Vāgdhenu](https://github.com/prathoshap/vagdhenu)
+  (chant synthesis, Apache-2.0), both by Prof. Prathosh A P, Indian Institute of Science, Bengaluru. This site only links
+  to them; it does not copy their code.
+- Banner picture: Sri Venugopala Krishna, oleograph print by the Ravi Varma Press, c. 1930s, listed as public domain on
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VenugopalKrishna-CGRamanujam-RaviVarmaPressOleographPrint-IndianPainting_976d929e-9cb4-472a-94a2-9dfd59cff9b2_(1).jpg).
