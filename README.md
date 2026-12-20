@@ -66,9 +66,9 @@ Copyright © 2026 Vidyadheesh Pandurangi.
   and share it. If you run a modified copy as a public website, you must publish your changes under the same licence.
 - **The Sanskrit text of the verses** comes from the open dataset [gita/gita](https://github.com/gita/gita)
   (Unlicense, public domain), corrected for typing glitches by `tools/import_text.mjs`.
-- **The English and Kannada meanings** and the other writing in `content/` were drafted with AI assistance and edited
-  by the owner. A licence for them has **not been chosen yet**, so for now they stay all rights reserved: please ask
-  before reusing them. (To make them open too, add a content licence here, for example CC BY-SA 4.0.)
+- **The English and Kannada meanings** and the other writing in `content/` were drafted with AI assistance and edited by
+  the owner. They are licensed under [CC BY-SA 4.0](content/LICENSE.md): reuse, adapt and translate them freely, give
+  credit, and share your version under the same licence.
 - **The logo** was drawn for this project and is covered by the same licence as the code.
 
 ## Credits

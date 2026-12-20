@@ -55,7 +55,7 @@ ${body}
 </main>
 <footer>
   <p>The chant is made by <a href="https://prathosh.in/vagbodhini/">Vāgbodhinī</a> and <a href="https://github.com/prathoshap/vagdhenu">Vāgdhenu</a>, by Prof. Prathosh A P, IISc Bengaluru.</p>
-  <p>© ${esc(config.author)} · No login, no tracking · <a href="${config.repoUrl}" target="_blank" rel="noopener">Open source (AGPL-3.0)</a></p>
+  <p>© ${esc(config.author)} · No login, no tracking · <a href="${config.repoUrl}" target="_blank" rel="noopener">Open source</a>: code AGPL-3.0, meanings <a href="${config.repoUrl}/blob/main/content/LICENSE.md" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
 </footer>
 </body>
 </html>
