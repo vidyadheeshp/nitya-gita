@@ -41,6 +41,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitt
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif+Kannada:wght@400;600&display=swap">
 <link rel="stylesheet" href="${root}style.css">
 <script src="${root}app.js" defer></script>
+${preview ? '' : '<script data-goatcounter="https://nitya-gita.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'}
 </head>
 <body${wide ? ' class="wide"' : ''}>
 ${preview ? `<p class="draft">${review ? 'Review copy, not for sharing: drafts are visible.' : 'Preview build: drafts are visible and nothing is locked.'}</p>` : ''}
@@ -55,7 +56,7 @@ ${body}
 </main>
 <footer>
   <p>The chant is made by <a href="https://prathosh.in/vagbodhini/">Vāgbodhinī</a> and <a href="https://github.com/prathoshap/vagdhenu">Vāgdhenu</a>, by Prof. Prathosh A P, IISc Bengaluru.</p>
-  <p>© ${esc(config.author)} · No login, no tracking · <a href="${config.repoUrl}" target="_blank" rel="noopener">Open source</a>: code AGPL-3.0, meanings <a href="${config.repoUrl}/blob/main/content/LICENSE.md" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+  <p>© ${esc(config.author)} · No login, no cookies · visits are counted anonymously (<a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>) · <a href="${config.repoUrl}" target="_blank" rel="noopener">Open source</a>: code AGPL-3.0, meanings <a href="${config.repoUrl}/blob/main/content/LICENSE.md" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
 </footer>
 </body>
 </html>
@@ -223,6 +224,7 @@ ${quoteBlock()}</div>
 <div class="chapters">
 ${chapterInfo.map(chapterCard).join('\n')}
 </div>
+${review || preview ? '' : '<p id="visits" class="credit" hidden data-min="100"></p>'}
 ${review ? '' : `<p class="credit">Image: Sri Venugopala Krishna, oleograph print by the Ravi Varma Press, c. 1930s. Listed as public domain on <a href="https://commons.wikimedia.org/wiki/File:VenugopalKrishna-CGRamanujam-RaviVarmaPressOleographPrint-IndianPainting_976d929e-9cb4-472a-94a2-9dfd59cff9b2_(1).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>`}`,
   });
 }

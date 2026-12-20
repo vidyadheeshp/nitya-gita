@@ -120,3 +120,18 @@ for (const b of document.querySelectorAll('[data-copy]')) {
     } catch { prompt('Copy the shloka', b.dataset.copy); }
   });
 }
+
+// Total visits from GoatCounter (needs "Allow adding visitor counts" in its settings). Shown only once it passes data-min.
+const visits = document.getElementById('visits');
+if (visits) {
+  fetch('https://nitya-gita.goatcounter.com/counter/TOTAL.json')
+    .then((r) => r.json())
+    .then((d) => {
+      const n = Number(String(d.count).replace(/\D/g, ''));
+      if (n >= Number(visits.dataset.min)) {
+        visits.textContent = n.toLocaleString('en-IN') + ' visits so far · ' + n.toLocaleString('kn-IN') + ' ಭೇಟಿಗಳು';
+        visits.hidden = false;
+      }
+    })
+    .catch(() => {});
+}
