@@ -23,6 +23,11 @@ This keeps the repository small and uses the author's own tool. Shloka 1.1 still
 The Sanskrit text comes from the open dataset at github.com/gita/gita (Unlicense), corrected for typing glitches by
 `tools/import_text.mjs`. The meanings were drafted by Claude and are **not yet checked by a scholar**.
 
+## Daily email
+
+A Google Apps Script mails you each morning the WhatsApp, LinkedIn, X and Instagram posts with the share
+pictures attached. Set-up and details: [docs/DAILY-EMAIL.md](docs/DAILY-EMAIL.md).
+
 ## Review a shloka
 
 1. `node src/build.mjs --preview`

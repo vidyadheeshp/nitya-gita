@@ -28,5 +28,19 @@ export function messages(v) {
     'Listen and practise: link in bio.',
     '#BhagavadGita #GitaJayanti #Sanskrit #Kannada #DailyShloka',
   ].join('\n');
-  return { url, whatsapp, x, instagram };
+  const linkedin = [
+    `🪔 Bhagavad Gita ${v.chapter}.${v.verse} | Day ${v.day} of ${config.title}`,
+    '',
+    shloka,
+    '',
+    v.meaning.en,
+    '',
+    v.meaning.kn,
+    '',
+    'Read, understand and chant one shloka a day in 5 to 10 minutes. Free, no login, nothing to install:',
+    url,
+    '',
+    '#BhagavadGita #Gita #Sanskrit #Kannada #DailyShloka #NityaGita',
+  ].join('\n');
+  return { url, whatsapp, linkedin, x, instagram };
 }

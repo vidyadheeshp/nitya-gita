@@ -268,7 +268,19 @@ for (const v of verses) write(`d/${v.id}/index.html`, versePage(v));
 write('index.html', homePage());
 chapterInfo.forEach((ch, i) => write(`chapter/${ch.c}/index.html`, chapterPage(ch, chapterInfo[i - 1], chapterInfo[i + 1])));
 write('today/index.html', todayPage());
-write('daily-posts.json', JSON.stringify(verses.map((v) => ({ day: v.day, date: v.date, id: v.id, ...messages(v), card: `${config.siteUrl}cards/${v.id}-tall.png` })), null, 2));
+// The feed the morning-email script reads (docs/apps-script/daily-post-email.gs).
+const readyRun = (() => { let i = 0; while (all[i]?.reviewed) i++; return i; })(); // leading run of approved shlokas
+write('daily-posts.json', JSON.stringify({
+  siteUrl: config.siteUrl,
+  launchDate: config.launchDate,
+  readyCount: readyRun,
+  readyThrough: readyRun ? all[readyRun - 1].date : null,
+  posts: verses.map((v) => ({
+    day: v.day, date: v.date, id: v.id, chapter: v.chapter, verse: v.verse, reviewed: v.reviewed,
+    meaning: v.meaning, ...messages(v),
+    cards: [`${config.siteUrl}cards/${v.id}-tall.png`, `${config.siteUrl}cards/${v.id}-wide.png`],
+  })),
+}, null, 2));
 for (const v of verses) write(`posts/${v.id}.txt`, Object.entries(messages(v)).map(([k, t]) => `--- ${k} ---\n${t}`).join('\n\n') + '\n');
 if (!process.argv.includes('--no-cards')) await drawCards(verses, out);
 
