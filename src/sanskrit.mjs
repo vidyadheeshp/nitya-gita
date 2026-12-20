@@ -27,7 +27,10 @@ export function toIAST(text) {
 }
 
 // Kannada and Devanagari blocks are laid out in parallel, 0x380 apart. Dandas stay as they are.
+// Kannada usage writes a nasal before a consonant of its own class as an anusvara (ಪಾಂಡವ, ಸಂಜಯ, not ಪಾಣ್ಡವ, ಸಞ್ಜಯ).
+const NASAL_BEFORE = /[ङ]्(?=[कखगघ])|[ञ]्(?=[चछजझ])|[ण]्(?=[टठडढ])|[न]्(?=[तथदध])|[म]्(?=[पफबभ])/g;
 export function toKannada(text) {
+  text = text.replace(NASAL_BEFORE, 'ं');
   return [...text].map((c) => {
     const code = c.codePointAt(0);
     return code >= 0x0901 && code <= 0x094d ? String.fromCodePoint(code + 0x380) : c;
