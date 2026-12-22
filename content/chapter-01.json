@@ -40,7 +40,7 @@
     },
     {
       "verse": 3,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "पश्यैतां पाण्डुपुत्राणा-",
@@ -55,7 +55,7 @@
     },
     {
       "verse": 4,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "अत्र शूरा महेष्वासा",
@@ -70,7 +70,7 @@
     },
     {
       "verse": 5,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "धृष्टकेतुश्चेकितानः",
@@ -85,7 +85,7 @@
     },
     {
       "verse": 6,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "युधामन्युश्च विक्रान्त",
@@ -100,7 +100,7 @@
     },
     {
       "verse": 7,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "अस्माकं तु विशिष्टा ये",
