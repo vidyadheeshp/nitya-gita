@@ -131,11 +131,24 @@ function feedback(v) {
 </section>`;
 }
 
+// Back and forward between the shlokas that are built; app.js hides the next one until its 6 AM.
+function verseNav(v) {
+  const i = verses.findIndex((x) => x.id === v.id);
+  const link = (x, dir) => {
+    if (!x) return '<span></span>';
+    const label = `${x.chapter}.${x.verse}`;
+    const at = dir === 'next' ? ` data-at="${preview ? 0 : x.unlockAt}"` : '';
+    return `<a class="button ghost" href="../${x.id}/"${at}>${dir === 'prev' ? '← ' : ''}${label}${dir === 'next' ? ' →' : ''}</a>`;
+  };
+  return `<nav class="chnav versenav" aria-label="Other shlokas">${link(verses[i - 1], 'prev')}<a class="button ghost" href="../../chapter/${v.chapter}/">${both('All shlokas', 'ಎಲ್ಲ ಶ್ಲೋಕಗಳು')}</a>${link(verses[i + 1], 'next')}</nav>`;
+}
+
 function versePage(v) {
   const card = `${config.siteUrl}cards/${v.id}-wide.png`;
   const body = `${!v.reviewed ? '<p class="draft">Draft: not yet reviewed.</p>' : ''}
 <div id="locked" hidden><p>${both(`This shloka opens at 6:00 AM IST on ${longDate(v.date)}.`, `ಈ ಶ್ಲೋಕ ${longDate(v.date)} ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ (IST) ತೆರೆಯುತ್ತದೆ.`)}</p></div>
 <article>
+${verseNav(v)}
 <p class="meta">${both(`Day ${v.day} · Chapter ${v.chapter}, Shloka ${v.verse}`, `ದಿನ ${v.day} · ಅಧ್ಯಾಯ ${v.chapter}, ಶ್ಲೋಕ ${v.verse}`)} · ${longDate(v.date)}</p>
 <h1>${sa(v.chapterName.sa)}</h1>
 ${shlokaBlock(v)}
@@ -145,6 +158,7 @@ ${v.meaning.en && v.meaning.kn ? `<p class="meaning">${both(v.meaning.en, v.mean
 </section>
 ${practice(v)}
 ${preview ? feedback(v) : ''}
+${verseNav(v)}
 </article>`;
   return page({
     title: `Bhagavad Gita ${v.chapter}.${v.verse} · ${config.title}`,

@@ -89,6 +89,8 @@ a.tile:hover { transform: translateY(-2px); border-color: var(--accent); }
 .legend .tile { width: 1.7rem; aspect-ratio: 1; font-size: .85rem; border-radius: .45rem; }
 .hero .legend { color: #dfe2fb; }
 .chnav { display: flex; justify-content: space-between; margin-top: 2rem; }
+.versenav { margin: 0 0 1rem; gap: .5rem; align-items: center; }
+.versenav:last-child { margin: 2rem 0 0; }
 @media (max-width: 30rem) { .chapters { grid-template-columns: 1fr; } .tiles { grid-template-columns: repeat(auto-fill, minmax(3.1rem, 1fr)); gap: .5rem; } }
 @media (prefers-reduced-motion: reduce) { .ch, .tile { transition: none; } }
 

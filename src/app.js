@@ -57,6 +57,11 @@ for (const tile of document.querySelectorAll('.tile[data-at]')) {
   else if (at > 0 && now - at < DAY) tile.classList.add('today');
 }
 
+// Shloka page: the link to the next shloka stays hidden until that shloka opens.
+for (const link of document.querySelectorAll('.versenav [data-at]')) {
+  if (Number(link.dataset.at) > now) link.style.visibility = 'hidden';
+}
+
 const forward = document.getElementById('forward');
 if (forward) {
   const open = JSON.parse(forward.dataset.list).filter(([, at]) => at <= Date.now());
