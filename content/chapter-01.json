@@ -175,7 +175,7 @@
     },
     {
       "verse": 12,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "तस्य संजनयन्हर्षं",
@@ -190,7 +190,7 @@
     },
     {
       "verse": 13,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "ततः शङ्खाश्च भेर्यश्च",
@@ -205,7 +205,7 @@
     },
     {
       "verse": 14,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "ततः श्वेतैर्हयैर्युक्ते",
@@ -220,7 +220,7 @@
     },
     {
       "verse": 15,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "पाञ्चजन्यं हृषीकेशो",
@@ -235,7 +235,7 @@
     },
     {
       "verse": 16,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "अनन्तविजयं राजा",
