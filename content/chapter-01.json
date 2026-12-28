@@ -115,7 +115,7 @@
     },
     {
       "verse": 8,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "भवान्भीष्मश्च कर्णश्च",
@@ -130,7 +130,7 @@
     },
     {
       "verse": 9,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "अन्ये च बहवः शूरा",
@@ -145,7 +145,7 @@
     },
     {
       "verse": 10,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "अपर्याप्तं तदस्माकं",
@@ -160,7 +160,7 @@
     },
     {
       "verse": 11,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "अयनेषु च सर्वेषु",
