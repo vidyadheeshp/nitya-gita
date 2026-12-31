@@ -356,7 +356,7 @@
     },
     {
       "verse": 24,
-      "reviewed": false,
+      "reviewed": true,
       "speaker": "सञ्जय उवाच",
       "chandas": "anushtubh",
       "padas": [
@@ -372,7 +372,7 @@
     },
     {
       "verse": 25,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "भीष्मद्रोणप्रमुखतः",
@@ -387,7 +387,7 @@
     },
     {
       "verse": 26,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "तत्रापश्यत्स्थितान्पार्थः",
@@ -402,7 +402,7 @@
     },
     {
       "verse": 27,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "श्वशुरान्सुहृदश्चैव",
@@ -417,7 +417,7 @@
     },
     {
       "verse": 28,
-      "reviewed": false,
+      "reviewed": true,
       "speaker": "अर्जुन उवाच",
       "chandas": "anushtubh",
       "padas": [
@@ -433,7 +433,7 @@
     },
     {
       "verse": 29,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "सीदन्ति मम गात्राणि",
@@ -448,7 +448,7 @@
     },
     {
       "verse": 30,
-      "reviewed": false,
+      "reviewed": true,
       "chandas": "anushtubh",
       "padas": [
         "गाण्डीवं स्रंसते हस्ता-",
